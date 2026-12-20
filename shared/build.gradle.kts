@@ -21,7 +21,7 @@ val iosTargetsEnabled = providers.gradleProperty("quietgrid.ios").orNull == "tru
 kotlin {
     android {
         namespace = "com.quietgrid.shared"
-        compileSdk = 37
+        compileSdk = 36
         minSdk = 26
         withHostTest { }
         androidResources { enable = true }
