@@ -1,0 +1,99 @@
+package com.quietgrid.app.games.starbattle
+
+import com.quietgrid.app.platform.BundledFiles
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.quietgrid.app.core.Difficulty
+import com.quietgrid.app.core.GameId
+import com.quietgrid.app.data.PlayHistoryStore
+import com.quietgrid.app.data.StatsStore
+import com.quietgrid.app.session.AppForeground
+import com.quietgrid.app.session.ChallengerRunController
+import com.quietgrid.app.session.challengerTierAfterSolve
+import com.quietgrid.app.session.creditSolve
+import com.quietgrid.app.session.tick
+import kotlinx.coroutines.launch
+
+class StarBattleChallengerViewModel(
+    private val files: BundledFiles,
+    statsStore: StatsStore,
+    historyStore: PlayHistoryStore,
+    appForeground: AppForeground,
+    private val puzzles: StarBattlePuzzles = StarBattlePuzzleBank,
+) : ViewModel() {
+
+    private val controller = ChallengerRunController<StarBattleChallengerSession>(
+        scope = viewModelScope,
+        gameId = GameId.STARBATTLE,
+        statsStore = statsStore,
+        historyStore = historyStore,
+        appForeground = appForeground,
+        tick = { it.tick() },
+    )
+
+    val session get() = controller.session
+    val result = controller.result
+
+    var lastOpenEvent by mutableStateOf<StarBattleOpenEvent?>(null)
+        private set
+
+    init {
+        viewModelScope.launch {
+            val firstPuzzle = puzzles.randomPuzzle(files, Difficulty.EASY)
+            if (firstPuzzle != null) {
+                controller.start(createInitialStarBattleChallengerSession(firstPuzzle))
+            }
+        }
+    }
+
+    fun onCellTap(row: Int, col: Int) {
+        if (controller.isFinalized) return
+        val current = session ?: return
+        val next = applyStarBattleTap(current.puzzleSession, row, col) ?: return
+        controller.session = current.copy(puzzleSession = next)
+    }
+
+    fun onCellDrag(markAll: Boolean, visited: List<Pair<Int, Int>>) {
+        if (controller.isFinalized) return
+        val current = session ?: return
+        val next = applyStarBattleDrag(current.puzzleSession, markAll, visited) ?: return
+        controller.session = current.copy(puzzleSession = next)
+    }
+
+    fun onCellDoubleTap(row: Int, col: Int) {
+        if (controller.isFinalized) return
+        val current = session ?: return
+        val opened = applyStarBattleOpen(current.puzzleSession, row, col) ?: return
+        lastOpenEvent = StarBattleOpenEvent(row, col, opened.wasCorrect)
+
+        when (opened.session.status) {
+            StarBattleStatus.WON -> {
+                val withOpen = current.copy(puzzleSession = opened.session)
+                controller.session = withOpen
+                val (nextTier, nextSolvesInTier) = challengerTierAfterSolve(STARBATTLE_CHALLENGER_CONFIG, current.tier, current.solvesInTier)
+                viewModelScope.launch {
+                    val nextPuzzle = puzzles.randomPuzzle(files, nextTier, withOpen.servedPuzzleIds)
+                    if (nextPuzzle == null) {
+                        val credited = withOpen.creditSolve(starBattleChallengerPuzzleScore(withOpen))
+                        controller.finalizeRun(credited, "bank_exhausted")
+                    } else {
+                        controller.session = advanceStarBattleChallengerAfterSolve(withOpen, nextTier, nextSolvesInTier, nextPuzzle)
+                    }
+                }
+            }
+            StarBattleStatus.LOST -> {
+                val withOpen = current.copy(puzzleSession = opened.session)
+                controller.session = withOpen
+                controller.finalizeRun(withOpen, "hearts_exhausted")
+            }
+            StarBattleStatus.PLAYING -> {
+                controller.session = current.copy(puzzleSession = opened.session)
+            }
+        }
+    }
+
+    fun endRun() = controller.endRun()
+}

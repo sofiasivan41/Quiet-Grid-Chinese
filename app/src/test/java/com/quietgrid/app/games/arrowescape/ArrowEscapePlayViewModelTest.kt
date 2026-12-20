@@ -1,0 +1,93 @@
+package com.quietgrid.app.games.arrowescape
+
+import com.quietgrid.app.MainDispatcherRule
+import com.quietgrid.app.core.Difficulty
+import com.quietgrid.app.data.AppSettings
+import com.quietgrid.app.data.SettingsRepository
+import com.quietgrid.app.platform.BundledFiles
+import com.quietgrid.app.platform.MotionSettings
+import com.quietgrid.app.session.AppForeground
+import com.quietgrid.app.testutil.FakeBadgeStore
+import com.quietgrid.app.testutil.FakeHistoryStore
+import com.quietgrid.app.testutil.FakeJourneyStore
+import com.quietgrid.app.testutil.FakeSessionStore
+import com.quietgrid.app.testutil.FakeStatsStore
+import com.quietgrid.engine.arrowescape.ArrowEscapePieceData
+import com.quietgrid.engine.arrowescape.ArrowEscapePuzzleEntry
+import io.mockk.every
+import io.mockk.mockk
+import kotlin.test.assertFalse
+import kotlin.test.assertNull
+import kotlin.test.assertTrue
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.test.StandardTestDispatcher
+import org.junit.Assert.assertEquals
+import org.junit.Rule
+import org.junit.Test
+
+private fun twoPiecePuzzle() = ArrowEscapePuzzleEntry(
+    id = "test-arrowescape",
+    difficulty = Difficulty.EASY.key,
+    rows = 2,
+    cols = 1,
+    pieces = listOf(
+        ArrowEscapePieceData(cells = listOf(listOf(0, 0)), headDirection = "down"),
+        ArrowEscapePieceData(cells = listOf(listOf(1, 0)), headDirection = "down"),
+    ),
+)
+
+class ArrowEscapePlayViewModelTest {
+
+    @get:Rule
+    val mainDispatcherRule = MainDispatcherRule()
+
+    private val puzzleEntry = twoPiecePuzzle()
+
+    private fun newViewModel(sessionStore: FakeSessionStore = FakeSessionStore(), statsStore: FakeStatsStore = FakeStatsStore()): ArrowEscapePlayViewModel {
+        val settingsRepository = mockk<SettingsRepository>(relaxed = true)
+        every { settingsRepository.settings } returns MutableStateFlow(AppSettings())
+        return ArrowEscapePlayViewModel(
+            mockk<BundledFiles>(relaxed = true), sessionStore, statsStore, FakeHistoryStore(), settingsRepository, FakeJourneyStore(),
+            FakeBadgeStore(), AppForeground { false }, MotionSettings { false }, Difficulty.EASY, resume = false, journey = null,
+            puzzles = FakeArrowEscapePuzzles(listOf(puzzleEntry)),
+        )
+    }
+
+    @OptIn(ExperimentalCoroutinesApi::class)
+    @Test
+    fun `requesting a hint computes asynchronously and ignores re-entrant taps while pending`() {
+        val viewModel = newViewModel()
+        viewModel.hintDispatcher = StandardTestDispatcher(mainDispatcherRule.dispatcher.scheduler)
+
+        viewModel.onHint()
+        assertTrue(viewModel.isComputingHint)
+        assertNull(viewModel.session?.selectedIndex)
+
+        viewModel.onHint()
+        assertTrue(viewModel.isComputingHint)
+
+        mainDispatcherRule.dispatcher.scheduler.runCurrent()
+
+        assertFalse(viewModel.isComputingHint)
+    }
+
+    @OptIn(ExperimentalCoroutinesApi::class)
+    @Test
+    fun `tapping a piece while the hint is computing cancels it instead of applying a stale result`() {
+        val viewModel = newViewModel()
+        viewModel.hintDispatcher = StandardTestDispatcher(mainDispatcherRule.dispatcher.scheduler)
+
+        viewModel.onHint()
+        assertTrue(viewModel.isComputingHint)
+
+        viewModel.onPieceTap(1)
+        assertFalse(viewModel.isComputingHint)
+        val selectedAfterTap = viewModel.session?.selectedIndex
+
+        mainDispatcherRule.dispatcher.scheduler.runCurrent()
+
+        assertFalse(viewModel.isComputingHint)
+        assertEquals(selectedAfterTap, viewModel.session?.selectedIndex)
+    }
+}

@@ -1,0 +1,58 @@
+<p>Quiet Grid ist eine ruhige Sammlung von Logikrätseln und Wortspielen: Sudoku, Nonogramm, Takuzu, Minesweeper, Star Battle, Wortsuche, 2048 und mehr. Keine Werbung, kein Konto, kein Internet. Alles bleibt auf deinem Gerät.</p>
+
+<p><b>JEDEN TAG EIN NEUES RÄTSEL</b><br>
+Wähle, welche Spiele dir täglich ein neues Rätsel geben, in jeder Stufe. Teile dein Ergebnis und erhalte auf Wunsch eine Erinnerung.</p>
+
+<p><b>REISE</b><br>
+Arbeite dich durch Kapitel mit Rätseln, die langsam schwerer werden, und hol dir bis zu drei Sterne pro Station. In 14 Spielen.</p>
+
+<p><b>FAIRE RÄTSEL</b></p>
+<ul>
+<li>Vier Stufen von Leicht bis Experte, eingestuft nach der Logik, die ein Rätsel verlangt, nicht nach der Zahl leerer Felder.</li>
+<li>Nicht weiter? Ein Hinweis zeigt dir den nächsten Schritt.</li>
+<li>Challenger-Modus: Löse so viele Rätsel wie möglich, bevor die Zeit abläuft.</li>
+<li>Stelle Mixe aus Lieblingsspielen und Stufen zusammen und spiele sie nacheinander.</li>
+<li>Verfolge Siege, Streaks und Punkte für jedes Spiel und jede Stufe, mit Verlauf aller Rätsel.</li>
+</ul>
+
+<p><b>LOGIKRÄTSEL</b></p>
+<ul>
+<li><b>Sudoku</b> — Jede Ziffer 1–9 einmal pro Zeile, Spalte und 3×3-Block.</li>
+<li><b>Killer Sudoku</b> — Keine Startziffern: Die Summen in den Käfigen zeigen, was wohin gehört.</li>
+<li><b>Mini Sudoku</b> — Schnelle 4×4- und 6×6-Sudokus für eine kurze Pause.</li>
+<li><b>Takuzu (Binairo)</b> — Fülle das Raster mit Nullen und Einsen, nie drei in Folge, keine gleichen Zeilen.</li>
+<li><b>Nonogramm (Hanjie)</b> — Decke mit den Zahlenhinweisen ein verborgenes Bild auf.</li>
+<li><b>Minesweeper</b> — Decke alle sicheren Felder auf, ohne eine Mine zu treffen. Nie raten, plus Endlos-Modus.</li>
+<li><b>Hex-Minesweeper</b> — Minesweeper auf sechseckigen Feldern.</li>
+<li><b>Star Battle</b> — Setze Sterne in jede Zeile, Spalte und Region, ohne dass sich zwei berühren.</li>
+<li><b>Animal Doku</b> — Ein Tier pro Zeile, Spalte und farbiger Region, die sich nie berühren, auch nicht diagonal.</li>
+<li><b>Verbinden</b> — Verbinde jedes Punktepaar und fülle das Gitter.</li>
+<li><b>Stromkreis</b> — Drehe die Kacheln, bis jeder Draht Strom führt.</li>
+<li><b>Hashi</b> — Verbinde die Inseln zu einem Netz.</li>
+</ul>
+
+<p><b>WORTSPIELE</b></p>
+<ul>
+<li><b>Wortsuche</b> — Finde versteckte Wörter in thematischen Rastern.</li>
+<li><b>Wort erraten</b> — Errate das verborgene Wort in sechs Versuchen.</li>
+<li><b>Zahlenraten</b> — Errate das Wort in zehn Versuchen, mit zwei Zahlen als Hilfe.</li>
+<li><b>Thema Leeren</b> — Bilde Wörter aus einem Thema, bis jeder Buchstabe verwendet ist.</li>
+<li><b>Worttausch</b> — Tausche Buchstabenkacheln, bis jede Zeile ein Wort ergibt.</li>
+</ul>
+
+<p><b>GEDÄCHTNIS, ZAHLEN UND BLÖCKE</b></p>
+<ul>
+<li><b>Chimp Test</b> — Tippe die Zahlen der Reihe nach an, bevor sie verschwinden.</li>
+<li><b>Sequenzgedächtnis</b> — Sieh zu, wie die Felder aufleuchten, und tippe die wachsende Folge nach.</li>
+<li><b>2048</b> — Schiebe und verbinde Kacheln, bis du 2048 erreichst.</li>
+<li><b>Block Fill</b> — Ziehe Teile aufs Feld und räume volle Reihen und Spalten. Mit Endlos-Modus.</li>
+<li><b>Pfeilflucht</b> — Tippe einen Pfeil an. Er fliegt nur raus, wenn nichts im Weg ist.</li>
+<li><b>Blockflucht</b> — Schiebe die Blöcke beiseite und befreie den korallenroten Block.</li>
+<li><b>Paare finden</b> — Decke immer zwei Karten auf und finde jedes Paar.</li>
+</ul>
+
+<p><b>GANZ NACH DEINEM GESCHMACK</b><br>
+Sieben Farbthemen, darunter Bleistift in papierartigen Graustufen, gut für Farbenblinde. Lieblingsspiele, Einstellungen pro Spiel und ein Widget für den Startbildschirm. Spiele in 8 Sprachen, mit eigener Sprache für Worträtsel.</p>
+
+<p><b>RUHIG, PRIVAT UND OPEN SOURCE</b><br>
+Gemacht für ruhige Rätselzeit: Zeitdruck gibt es nur, wenn du selbst den Challenger-Modus startest. Keine Werbung, kein Tracking, kein Konto und keine Internetberechtigung. Einzige Berechtigung: Benachrichtigungen für optionale Erinnerungen. Open Source unter GPLv3.</p>

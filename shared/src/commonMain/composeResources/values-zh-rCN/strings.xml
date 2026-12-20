@@ -1,0 +1,2453 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="loss_abandoned_title">游戏未完成</string>
+    <string name="loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_medium">中等</string>
+    <string name="difficulty_hard">困难</string>
+    <string name="difficulty_expert">专家</string>
+    <string name="tab_games">游戏</string>
+    <string name="tab_mixes">游戏组合</string>
+    <string name="tab_stats">统计</string>
+    <string name="common_go_home">返回游戏主页</string>
+    <string name="common_back">返回</string>
+    <string name="common_close">关闭</string>
+    <string name="common_play">开始游戏</string>
+    <string name="common_rules">规则</string>
+    <string name="common_play_again">再玩一次</string>
+    <string name="common_settings">设置</string>
+    <string name="common_support">支持</string>
+    <string name="common_stats">统计</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_clear">清除</string>
+    <string name="common_system_default">跟随系统</string>
+    <string name="common_end_puzzle">结束游戏</string>
+    <string name="common_continue_puzzle">继续游戏</string>
+    <string name="game_page_tile_progress">已解开 %1$d · 最佳 %2$d</string>
+    <string name="game_page_tile_not_played">尚未游玩</string>
+    <string name="game_page_mode_best">最佳 %1$d</string>
+    <string name="common_start_new_puzzle">开始新游戏</string>
+    <string name="play_full_rules">完整规则</string>
+    <string name="play_all_words">全部单词</string>
+    <string name="play_words_left">剩余 %1$d 个</string>
+    <string name="play_words_to_find">待查找（%1$d）</string>
+    <string name="play_words_found">已找到（%1$d）</string>
+    <string name="replace_dialog_message">你已有正在进行的游戏，可以继续游戏或开始新游戏。</string>
+    <string name="games_subtitle">选择谜题，随时继续当前游戏。</string>
+    <string name="games_coming_soon">即将推出</string>
+    <string name="games_beta_disclaimer">这些游戏仍在测试中，可能存在一些问题。</string>
+    <string name="games_category_logic">逻辑</string>
+    <string name="games_category_word">文字</string>
+    <string name="games_category_memory">记忆</string>
+    <string name="games_category_spatial">空间</string>
+    <string name="games_badge_new">新游戏</string>
+    <string name="games_favorite">收藏</string>
+    <string name="replace_sheet_title">游戏进行中</string>
+    <string name="replace_sheet_time_played">已用时 %1$s</string>
+    <string name="games_active_puzzle_waiting">你的游戏正在等待你</string>
+    <string name="mix_play_button">开始</string>
+    <string name="mix_edit_content_description">编辑组合</string>
+    <string name="mix_empty_state">暂无组合。将喜欢的游戏和难度添加到组合中。</string>
+    <string name="mix_new_content_description">新建组合</string>
+    <string name="mix_empty_title">畅玩不停</string>
+    <string name="mix_empty_body">将喜欢的游戏加入组合，无需反复选择，轻点即可开始下一局。</string>
+    <string name="mix_empty_create">创建组合</string>
+    <string name="mix_empty_add_hint">也可以在任意游戏结束后打开菜单，选择添加到组合。</string>
+    <string name="mix_empty_example_name">晨间组合</string>
+    <string name="mix_empty_example_label">示例</string>
+    <string name="mix_empty_next_up">下一局：%1$s，%2$s</string>
+    <string name="mix_default_name">我的组合 #%1$d</string>
+    <string name="game_takuzu_name">二进制谜题</string>
+    <string name="game_nonogram_name">数织</string>
+    <string name="game_minesweeper_name">扫雷</string>
+    <string name="game_sudoku_name">数独</string>
+    <string name="game_wordsearch_name">单词搜索</string>
+    <string name="settings_title">设置</string>
+    <string name="account_menu_content_description">菜单</string>
+    <string name="account_preferences_section">偏好设置</string>
+    <string name="settings_subtitle">选择主题、语言和计时器显示方式。</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_language_ai_disclaimer">语言文本由人工智能生成，可能存在少量错误。</string>
+    <string name="settings_dark">深色</string>
+    <string name="settings_light">浅色</string>
+    <string name="settings_pencil">铅笔</string>
+    <string name="settings_silk">丝绸</string>
+    <string name="settings_nord">北欧</string>
+    <string name="settings_coffee">咖啡</string>
+    <string name="settings_dracula">德古拉</string>
+    <string name="settings_puzzle_language">谜题语言</string>
+    <string name="settings_puzzle_language_dropdown_detail">文字谜题使用的词典。</string>
+    <string name="settings_show_timer_in_play_label">游戏中显示计时器</string>
+    <string name="settings_show_hints_label">显示提示按钮</string>
+    <string name="settings_show_hints_detail">关闭后可在无提示的情况下游戏。</string>
+    <string name="settings_screen_rotation_label">屏幕旋转</string>
+    <string name="settings_screen_rotation_auto">跟随设备</string>
+    <string name="settings_screen_rotation_portrait">始终竖屏</string>
+    <string name="settings_screen_rotation_landscape">始终横屏</string>
+    <string name="settings_reduce_motion_label">减少动画</string>
+    <string name="settings_left_handed_label">左手布局</string>
+    <string name="settings_pinch_zoom_label">双指缩放</string>
+    <string name="settings_pinch_zoom_detail">使用双指放大较大的棋盘。</string>
+    <string name="settings_confirm_end_label">结束游戏前确认</string>
+    <string name="settings_keep_screen_on_label">保持屏幕常亮</string>
+    <string name="settings_haptics_label">振动</string>
+    <string name="settings_beta_games_label">启用测试版游戏</string>
+    <string name="puzzle_picker_heading">选择谜题类型</string>
+    <string name="puzzle_choose_difficulty">选择难度</string>
+    <string name="how_to_play_goal_title">目标</string>
+    <string name="how_to_play_controls_title">操作</string>
+    <string name="how_to_play_wrong_move_title">错误</string>
+    <string name="how_to_play_rules_title">规则</string>
+    <string name="how_to_play_techniques_title">技巧</string>
+    <string name="how_to_play_tips_title">小贴士</string>
+    <string name="how_to_play_scoring_title">计分</string>
+    <string name="how_to_play_in_game_icons_title">游戏图标</string>
+    <string name="how_to_play_icon_hint_label">提示</string>
+    <string name="how_to_play_icon_hint_description">在棋盘上显示下一步有效操作。</string>
+    <string name="how_to_play_icon_forfeit_label">放弃</string>
+    <string name="how_to_play_icon_forfeit_description">结束当前未解开的谜题。</string>
+    <string name="sudoku_title">数独</string>
+    <string name="sudoku_tagline">填入1至9，使每行、每列和每宫符合规则。</string>
+    <string name="sudoku_difficulty_desc_easy">适合轻松入门的题目。</string>
+    <string name="sudoku_difficulty_desc_medium">需要多一点思考，难度适中。</string>
+    <string name="sudoku_difficulty_desc_hard">已知数字较少，需要仔细推理。</string>
+    <string name="sudoku_difficulty_desc_expert">适合想挑战高难度的玩家。</string>
+    <string name="sudoku_size_label">尺寸</string>
+    <string name="sudoku_normal_mode_label">普通</string>
+    <string name="sudoku_candidate_mode_label">候选数</string>
+    <string name="sudoku_undo">撤销</string>
+    <string name="sudoku_clear_cell">清空格子</string>
+    <string name="sudoku_auto_candidates">自动候选数</string>
+    <string name="sudoku_quickrule_row">每行数字不重复</string>
+    <string name="sudoku_quickrule_column">每列数字不重复</string>
+    <string name="sudoku_quickrule_box">每宫数字不重复</string>
+    <string name="sudoku_hint_show">显示下一步提示</string>
+    <string name="sudoku_hint_hide">隐藏下一步提示</string>
+    <string name="sudoku_hint_row">第%1$d行</string>
+    <string name="sudoku_hint_column">第%1$d列</string>
+    <string name="sudoku_hint_box">第%1$d宫</string>
+    <string name="sudoku_hint_cell">第%1$d行，第%2$d列</string>
+    <string name="sudoku_hint_unsupported_title">暂无可用的下一步提示</string>
+    <string name="sudoku_hint_unsupported_body">当前局面可能需要 Quiet Grid 尚未提供的高级数独技巧。</string>
+    <string name="sudoku_hint_invalid_conflict_title">请先修正棋盘</string>
+    <string name="sudoku_hint_invalid_conflict_body">%1$s中数字%2$d重复出现。请先消除冲突再请求提示。</string>
+    <string name="sudoku_hint_invalid_dead_cell_title">请先修正棋盘</string>
+    <string name="sudoku_hint_invalid_dead_cell_body">%1$s没有合法候选数。请先修正周围的数字再请求提示。</string>
+    <string name="sudoku_hint_placement_title">%1$s：填入%2$d</string>
+    <string name="sudoku_hint_naked_single_body">检查所在行、列和宫后，%2$s只能填入数字%1$d。</string>
+    <string name="sudoku_hint_hidden_single_body">数字%1$d在%2$s中只能填入一个格子，因此填在%3$s。</string>
+    <string name="sudoku_hint_elimination_title">%1$s：排除%2$s</string>
+    <string name="sudoku_hint_locked_candidates_body">数字%1$s被锁定在%2$s中，因此可从%3$s的其他高亮格子中排除它们。</string>
+    <string name="sudoku_hint_elimination_body">利用%1$s从%3$s排除%2$s。高亮格子使这些候选数无法在该处成立。</string>
+    <string name="sudoku_hint_technique_naked_single">显性唯一数</string>
+    <string name="sudoku_hint_technique_hidden_single">隐性唯一数</string>
+    <string name="sudoku_hint_technique_naked_pair">显性数对</string>
+    <string name="sudoku_hint_technique_hidden_pair">隐性数对</string>
+    <string name="sudoku_hint_technique_pointing_pair_triple">宫内指向数对或三数组</string>
+    <string name="sudoku_hint_technique_box_line_reduction">行列区块排除</string>
+    <string name="sudoku_hint_technique_x_wing">矩形排除（X-wing）</string>
+    <string name="sudoku_hint_technique_swordfish">剑鱼</string>
+    <string name="sudoku_hint_technique_xy_wing">XY翼</string>
+    <string name="sudoku_hint_technique_xyz_wing">XYZ翼</string>
+    <string name="sudoku_hint_technique_coloring">简单染色法</string>
+    <string name="sudoku_hint_technique_chains">强制链</string>
+    <string name="sudoku_how_to_play_goal">在每行、每列和每个3×3宫中恰好填入一次数字1至9。</string>
+    <string name="sudoku_how_to_play_controls">点击格子选中，再点击数字填入。切换笔记模式可记录候选数。</string>
+    <string name="sudoku_how_to_play_wrong_move">同一行、列或宫中的重复数字会高亮显示为冲突。</string>
+    <string name="sudoku_rule_1_title">填满棋盘</string>
+    <string name="sudoku_rule_1_body">同一行、列或宫内不得出现重复数字。</string>
+    <string name="sudoku_rule_2_title">保留已知数字</string>
+    <string name="sudoku_rule_2_body">预填的数字固定不变，无法修改。</string>
+    <string name="sudoku_rule_3_title">不确定时使用笔记</string>
+    <string name="sudoku_rule_3_body">切换笔记模式记录可能的数字，随着推理逐步排除。</string>
+    <string name="sudoku_technique_1_title">显性唯一数</string>
+    <string name="sudoku_technique_1_body">排除所在行、列和宫中已有的数字后，若只剩一个合法数字，就填入它。</string>
+    <string name="sudoku_technique_2_title">隐性唯一数</string>
+    <string name="sudoku_technique_3_title">笔记模式</string>
+    <string name="sudoku_technique_3_body">记录所有可能数字，随着周围行、列和宫逐渐填满，逐一排除，直到只剩一个。</string>
+    <string name="sudoku_tip_1_title">逐个检查行、列或宫</string>
+    <string name="sudoku_tip_2_title">用笔记辅助困难格子的推理</string>
+    <string name="sudoku_loss_abandoned_title">数独已结束</string>
+    <string name="sudoku_loss_abandoned_body">你在解完棋盘前结束了本次数独。</string>
+    <string name="sudoku_quickstep_1_title">数字不重复</string>
+    <string name="sudoku_quickstep_1_body">每行、每列和每宫都需要数字1至9。填满所有格子即可完成。</string>
+    <string name="sudoku_quickstart_goal">用1至9填满所有格子。</string>
+    <string name="sudoku_quickstart_bullet_1">每行、每列和每宫的每个数字只出现一次。</string>
+    <string name="sudoku_quickstart_bullet_2">行、列、宫内均不得重复。</string>
+    <string name="sudoku_quickstart_hook">准确快速地完成以获得最高分。</string>
+    <string name="minesweeper_title">扫雷</string>
+    <string name="minesweeper_tagline">清空棋盘，不触碰地雷。</string>
+    <string name="minesweeper_size_label">尺寸</string>
+    <string name="minesweeper_mines_left_count">剩余%1$d颗雷</string>
+    <string name="minesweeper_how_to_play_goal">不触雷，翻开所有安全格子。</string>
+    <string name="minesweeper_how_to_play_controls">点击翻开格子，长按添加或移除旗帜。</string>
+    <string name="minesweeper_how_to_play_flag_mode">选择棋盘旁的标旗模式，点击即可添加或移除旗帜，此时长按可翻开格子。</string>
+    <string name="minesweeper_input_mode_reveal">翻开</string>
+    <string name="minesweeper_input_mode_flag">标旗</string>
+    <string name="minesweeper_how_to_play_chord">当数字周围的雷全部标记后，点击该数字可翻开其余相邻格子。错误标旗可能触雷。</string>
+    <string name="minesweeper_how_to_play_wrong_move">翻开地雷会立即结束游戏。</string>
+    <string name="minesweeper_rule_1_title">翻开安全格子</string>
+    <string name="minesweeper_rule_1_body">点击你认为安全的隐藏格子将其翻开。</string>
+    <string name="minesweeper_rule_2_title">观察数字</string>
+    <string name="minesweeper_rule_2_body">每个已翻开的数字表示周围八个格子中的地雷数量，包括对角线。</string>
+    <string name="minesweeper_rule_3_title">标记疑似地雷</string>
+    <string name="minesweeper_rule_3_body">长按隐藏格子可添加或取消地雷标记。</string>
+    <string name="minesweeper_rule_4_title">清除所有安全格子</string>
+    <string name="minesweeper_rule_4_body">翻开所有安全格子即可完成游戏。</string>
+    <string name="minesweeper_technique_1_title">必然是雷</string>
+    <string name="minesweeper_technique_1_body">当数字周围剩余隐藏格子数等于尚未标记的雷数时，这些格子都是雷，应全部标旗。</string>
+    <string name="minesweeper_technique_2_title">安全翻开</string>
+    <string name="minesweeper_technique_2_body">当数字周围所有雷均已标记，其余隐藏格子即可安全翻开。</string>
+    <string name="minesweeper_technique_3_title">比较线索</string>
+    <string name="minesweeper_hint_show">显示下一步提示</string>
+    <string name="minesweeper_hint_hide">隐藏下一步提示</string>
+    <string name="minesweeper_hint_cell">第%1$d行，第%2$d列</string>
+    <string name="minesweeper_hint_tile_one">格子</string>
+    <string name="minesweeper_hint_tile_other">格子</string>
+    <string name="minesweeper_hint_mine_one">地雷</string>
+    <string name="minesweeper_hint_mine_other">地雷</string>
+    <string name="minesweeper_hint_guess_title">暂无确定的下一步</string>
+    <string name="minesweeper_hint_title_only_one_possible_mine">唯一可能的雷位</string>
+    <string name="minesweeper_hint_title_guaranteed_safe_tile">确定安全的格子</string>
+    <string name="minesweeper_hint_title_single_mine_logic">单雷推理</string>
+    <string name="minesweeper_hint_title_full_clue_resolution">完整线索推理</string>
+    <string name="minesweeper_hint_title_all_mines_accounted_for">所有雷均已确定</string>
+    <string name="minesweeper_hint_title_clue_pair">重叠线索</string>
+    <string name="minesweeper_hint_title_mines_left">剩余雷数</string>
+    <string name="minesweeper_hint_title_forced_mines">剩余格子均为雷</string>
+    <string name="minesweeper_how_to_play_scoring">初始分数为10,000，计时期间逐渐减少。完成越快，得分越高。</string>
+    <string name="minesweeper_quickstart_goal">不触雷，清空棋盘。</string>
+    <string name="minesweeper_quickstart_bullet_1">点击格子将其翻开。</string>
+    <string name="minesweeper_quickstart_bullet_2">数字表示相邻格子中的雷数。</string>
+    <string name="minesweeper_quickstart_bullet_3">标记你认为藏有地雷的格子。</string>
+    <string name="minesweeper_quickstart_hook">快速完成以保持高分。</string>
+    <string name="minesweeper_endless_label">无尽模式</string>
+    <string name="minesweeper_endless_description">无尽雷区。清除区域以解锁新区域。每局有三颗爱心。</string>
+    <string name="minesweeper_endless_best_value">最佳%1$d</string>
+    <string name="minesweeper_endless_cleared_count">已清除%1$d</string>
+    <string name="minesweeper_endless_result_out_of_hearts_title">生命耗尽</string>
+    <string name="minesweeper_endless_result_ended_title">本局结束</string>
+    <string name="minesweeper_endless_result_out_of_hearts_body">你触碰了第三颗雷。</string>
+    <string name="minesweeper_endless_result_ended_body">你结束了本局游戏。</string>
+    <string name="minesweeper_endless_result_new_best_body">你打破了自己的纪录。</string>
+    <string name="minesweeper_endless_result_first_run_body">这是你的首次无尽模式游戏。</string>
+    <string name="minesweeper_endless_result_new_best">新纪录！</string>
+    <string name="minesweeper_endless_result_short_of_best">距最佳纪录还差%1$d</string>
+    <string name="minesweeper_endless_result_over_best">超出最佳纪录%1$d</string>
+    <string name="minesweeper_endless_result_sections">已清除区域</string>
+    <string name="minesweeper_endless_result_ring">最远环数</string>
+    <string name="minesweeper_endless_result_time">时间</string>
+    <string name="minesweeper_endless_play_again">再玩一次</string>
+    <string name="minesweeper_endless_back">返回</string>
+    <string name="minesweeper_endless_stats_title">无尽模式</string>
+    <string name="minesweeper_endless_stats_best_score">最多清除区域数</string>
+    <string name="minesweeper_endless_stats_best_ring">最远环数</string>
+    <string name="minesweeper_endless_rules_goal">清除无尽雷区中的区域。</string>
+    <string name="minesweeper_endless_rules_bullet_1">翻开区域内所有安全格子以清除该区域，并解锁相邻区域。</string>
+    <string name="minesweeper_endless_rules_bullet_2">空白格的自动翻开会跨越区域，翻开所到之处的格子。</string>
+    <string name="minesweeper_endless_rules_bullet_3">你有三颗爱心，每次触雷消耗一颗。</string>
+    <string name="minesweeper_endless_rules_hook">尽可能清除更多区域。</string>
+    <string name="settings_daily_reminder">每日提醒</string>
+    <string name="settings_daily_reminder_detail">订阅的每日谜题未完成时通知我</string>
+    <string name="settings_daily_reminder_time">提醒时间</string>
+    <string name="settings_daily_reminder_ok">确定</string>
+    <string name="settings_haptics_detail">点击、正确或错误操作以及完成游戏时短暂振动。</string>
+    <string name="settings_keep_screen_on_detail">游戏期间保持屏幕常亮。N-Back 始终保持常亮。</string>
+    <string name="settings_reduce_motion_detail">跳过棋盘入场、旋转、抖动、彩纸和结束动画。</string>
+    <string name="settings_left_handed_detail">横屏时将控制按钮放在左侧。</string>
+    <string name="settings_show_mistakes_label">实时检查行列</string>
+    <string name="settings_play_defaults_note">这些设置适用于所有游戏。如需单独调整，请打开该游戏的设置页。</string>
+    <string name="app_name">Quiet Grid</string>
+    <string name="mix_more_games">+%1$d</string>
+    <string name="settings_dark_detail">棋盘和菜单采用较深的配色。</string>
+    <string name="settings_light_detail">整个应用采用较明亮的配色。</string>
+    <string name="settings_pencil_detail">整个应用采用纸张般的灰度配色。</string>
+    <string name="settings_silk_detail">采用暖奶油色配色，搭配鲜明的霓虹色点缀。</string>
+    <string name="settings_nord_detail">整个应用采用冷调冰蓝色配色。</string>
+    <string name="settings_coffee_detail">整个应用采用温暖的深烘咖啡色配色。</string>
+    <string name="settings_dracula_detail">采用深色配色，搭配粉色和紫色点缀。</string>
+    <string name="settings_language_system_detail">跟随系统</string>
+    <string name="settings_language_english_detail">以英语显示应用。</string>
+    <string name="settings_language_dutch_detail">以荷兰语显示应用。</string>
+    <string name="settings_language_german_detail">以德语显示应用。</string>
+    <string name="settings_language_french_detail">以法语显示应用。</string>
+    <string name="settings_language_spanish_detail">以西班牙语显示应用。</string>
+    <string name="settings_language_italian_detail">以意大利语显示应用。</string>
+    <string name="settings_language_polish_detail">以波兰语显示应用。</string>
+    <string name="settings_language_portuguese_detail">以葡萄牙语显示应用。</string>
+    <string name="settings_puzzle_language_system_detail">跟随应用语言</string>
+    <string name="settings_puzzle_language_english_detail">英语</string>
+    <string name="settings_puzzle_language_dutch_detail">荷兰语</string>
+    <string name="settings_puzzle_language_german_detail">德语</string>
+    <string name="settings_puzzle_language_french_detail">法语</string>
+    <string name="settings_puzzle_language_spanish_detail">西班牙语</string>
+    <string name="settings_puzzle_language_italian_detail">意大利语</string>
+    <string name="settings_puzzle_language_polish_detail">波兰语</string>
+    <string name="settings_puzzle_language_portuguese_detail">葡萄牙语</string>
+    <string name="settings_show_timer_in_play_detail">挑战模式始终显示倒计时。</string>
+    <string name="settings_show_mistakes_detail">填完一行后，正确时旋转，错误时抖动。关闭后仅在整道题完成时检查，错误的行不会降低分数。适用于数独、迷你数独、二进制数独和杀手数独。</string>
+    <string name="settings_confirm_end_detail">结束谜题并将其计为未完成前，先询问确认。</string>
+    <string name="settings_beta_games_detail">解锁仍在测试中的游戏，可能存在一些问题。</string>
+    <string name="how_to_play_icon_shuffle_label">打乱</string>
+    <string name="how_to_play_icon_shuffle_description">重新排列网格中的字母。</string>
+    <string name="how_to_play_quick_play">快速开始</string>
+    <string name="how_to_play_choose_difficulty">选择难度</string>
+    <string name="quick_start_title">玩法说明</string>
+    <string name="quick_start_next">下一步</string>
+    <string name="quick_start_step_of">第 %1$d 步，共 %2$d 步</string>
+    <string name="minisudoku_quickstep_1_body">每行、每列和每宫中，每个数字必须恰好出现一次：4×4 网格使用 1 至 4，6×6 网格使用 1 至 6。填满所有格子即完成谜题。</string>
+    <string name="killersudoku_quickstep_1_title">数独规则</string>
+    <string name="killersudoku_quickstep_1_body">每行、每列和每宫都需要包含数字 1 至 9。初始网格为空。</string>
+    <string name="killersudoku_quickstep_2_title">虚线区域</string>
+    <string name="killersudoku_quickstep_2_body">每个虚线区域内的数字之和等于标注的小数字，且区域内数字不能重复。填满所有格子即完成谜题。</string>
+    <string name="takuzu_quickstep_1_body">每格填入 0 或 1。横向或纵向均不能连续出现三个相同数字。</string>
+    <string name="takuzu_quickstep_2_body">每行和每列中的 0 和 1 数量相等。</string>
+    <string name="takuzu_quickstep_3_body">任意两行不能完全相同，任意两列也不能完全相同。填满所有格子即完成谜题。</string>
+    <string name="nonogram_quickstep_1_body">行旁或列上方的数字按顺序表示各组连续填色格子的数量。</string>
+    <string name="nonogram_quickstep_2_title">留出间隔</string>
+    <string name="nonogram_quickstep_2_body">同一行或列中的各组之间至少有一个空格。所有行列均符合提示时即完成谜题，填色格子将组成一幅图案。</string>
+    <string name="starbattle_quickstep_1_title">每行、每列及每个区域的星星数量</string>
+    <string name="starbattle_quickstep_1_body">每行、每列及每个彩色区域都需要相同数量的星星：2 颗或 3 颗，具体数量显示在谜题上。双击格子放置星星。</string>
+    <string name="starbattle_quickstep_2_body">星星不能相邻，包括对角线方向。放置所有星星即完成谜题。</string>
+    <string name="animaldoku_quickstep_1_title">每行、每列及每个区域各一个</string>
+    <string name="animaldoku_quickstep_1_body">每行、每列及每个彩色区域都藏有一只动物。双击格子将其打开。</string>
+    <string name="animaldoku_quickstep_2_body">动物不能相邻，包括对角线方向。找到所有动物即完成谜题。</string>
+    <string name="hashi_quickstep_1_body">岛屿上的数字表示与它相连的桥梁数量。两个岛屿之间可以有一座或两座桥。</string>
+    <string name="hashi_quickstep_2_title">直线连接，不可交叉</string>
+    <string name="hashi_quickstep_2_body">桥梁必须为直线且不能交叉。所有岛屿的桥梁数量符合数字要求，且所有岛屿连通时即完成谜题。</string>
+    <string name="links_quickstep_1_body">从一个圆点拖动到与其匹配的圆点。管线不能交叉。</string>
+    <string name="links_quickstep_2_body">连接所有配对圆点，且每个格子都被管线覆盖时即完成谜题。</string>
+    <string name="minesweeper_quickstep_1_body">点击格子将其翻开。数字表示周围 8 个格子中藏有地雷的数量。</string>
+    <string name="minesweeper_quickstep_2_title">找出地雷</string>
+    <string name="minesweeper_quickstep_2_body">找出所有地雷且不要引爆任何一颗。长按格子可标旗。翻开所有安全格子即完成谜题。</string>
+    <string name="hexminesweeper_quickstep_1_body">点击格子将其翻开。数字表示周围 6 个格子中藏有地雷的数量。</string>
+    <string name="chimp_quickstep_1_body">网格中会出现数字。记住每个数字的位置。</string>
+    <string name="chimp_quickstep_2_title">点击 1 后隐藏数字</string>
+    <string name="chimp_quickstep_2_body">点击 1 后，其余数字都会变成空白方块。</string>
+    <string name="chimp_quickstep_3_body">从 2 开始按数字递增顺序点击空白方块。每轮增加一个数字。点错一次即失败。</string>
+    <string name="whodidit_quickstep_1_body">阅读每条线索。点击方格一次标记 X，表示不匹配。</string>
+    <string name="whodidit_quickstep_2_body">点击方格两次，用圆圈标记匹配项。标记圆圈后，同一行和列的其余格子会被划掉。每名嫌疑人都有圆圈时即破案。</string>
+    <string name="circuit_quickstep_1_body">点击方块使其旋转。线路连接到电源方块后会亮起。</string>
+    <string name="circuit_quickstep_2_title">没有断头，也没有回路</string>
+    <string name="circuit_quickstep_2_body">每个线路端点都必须与另一个端点相连，线路不能形成闭环。所有方块亮起即完成谜题。</string>
+    <string name="blockescape_quickstep_1_title">解救高亮方块</string>
+    <string name="blockescape_quickstep_1_body">滑动其他方块让出通道，将高亮方块移至出口。</string>
+    <string name="blockescape_quickstep_2_body">拖动方块使其滑动。方块只能沿直线滑动，不能相互穿过。高亮方块离开棋盘即完成谜题。</string>
+    <string name="arrowescape_quickstep_1_body">点击箭头，它会沿指向滑出棋盘。</string>
+    <string name="arrowescape_quickstep_2_body">只有路径上没有障碍物时，箭头才能离开。所有箭头离开后即完成谜题。</string>
+    <string name="blockfill_quickstep_1_body">将拼块拖到棋盘上。填满一行或一列即可消除。</string>
+    <string name="blockfill_quickstep_2_body">每次持有 3 个拼块，全部放置后会获得新拼块。同时消除多行或多列可获得额外分数。所有剩余拼块都无法放入时，游戏结束。</string>
+    <string name="game2048_quickstep_1_body">向上、下、左或右滑动。所有方块都会尽可能向该方向移动。</string>
+    <string name="game2048_quickstep_2_body">两个相同数字的方块相遇时会合并为数值翻倍的方块。每次滑动后会出现新方块，通常是 2。合成 2048 即获胜（专家难度为 1024）。</string>
+    <string name="wordguess_quickstep_1_title">猜单词</string>
+    <string name="wordguess_quickstep_1_body">输入一个有效单词并按回车键。你有 6 次猜测机会。</string>
+    <string name="wordguess_quickstep_2_body">绿色：字母和位置均正确。黄色：单词包含该字母，但位置错误。灰色：单词不包含该字母。猜出单词即获胜。</string>
+    <string name="guessbynumbers_quickstep_1_body">输入一个有效单词并按回车键。匹配数表示你的单词与目标单词共有的字母数量，不考虑位置。</string>
+    <string name="guessbynumbers_quickstep_2_body">精确匹配数表示字母及其位置均正确的数量。在 10 次猜测内猜出单词即获胜。</string>
+    <string name="wordsearch_quickstep_1_body">拖过字母，找出列表中的每个单词。单词沿任意方向的直线排列，也可能倒序排列。</string>
+    <string name="wordsearch_quickstep_2_title">隐藏单词</string>
+    <string name="wordsearch_quickstep_2_body">剩余字母从左到右、从上到下阅读，会组成另一个单词。按此顺序点击它们。找到所有单词即完成谜题。</string>
+    <string name="wordswap_quickstep_1_body">先点击一个方块，再点击另一个，即可交换它们。</string>
+    <string name="wordswap_quickstep_2_body">每条由三个或更多方块组成的直线都对应列表中的一个单词。完成的单词会亮起。所有单词就位即完成谜题。</string>
+    <string name="themeclear_quickstep_1_title">拼出主题单词</string>
+    <string name="themeclear_quickstep_1_body">点击任意位置的字母，拼出符合主题的单词。字母不必相邻。主题单词会被消除，上方字母随之下落。</string>
+    <string name="themeclear_quickstep_2_title">用完所有字母</string>
+    <string name="themeclear_quickstep_2_body">点击已找到单词旁的 x 可恢复其字母。用完所有字母即完成谜题。</string>
+    <string name="nback_quickstep_1_title">每次亮起一个方格</string>
+    <string name="nback_quickstep_1_body">每隔几秒，网格中的一个方格会亮起。</string>
+    <string name="nback_quickstep_2_body">N 表示向前比较的步数。简单难度下 N 为 1，即与上一个方格比较；中等难度为 2，依此类推。</string>
+    <string name="nback_quickstep_3_body">如果当前方格与 N 步之前的位置相同，点击匹配。结束后会显示正确率。</string>
+    <string name="sequencememory_quickstep_1_title">观察后复现</string>
+    <string name="sequencememory_quickstep_1_body">按键依次亮起。请从头按相同顺序点击。</string>
+    <string name="sequencememory_quickstep_2_title">每轮增加一步</string>
+    <string name="sequencememory_quickstep_2_body">每轮在末尾增加一步。按错一次即失败，完整复现全部序列即可通关。</string>
+    <string name="matchingpairs_quickstep_1_body">点击两张卡片将其翻开。配对成功的卡片保持翻开，其余翻回。</string>
+    <string name="matchingpairs_quickstep_2_body">错过已经见过的配对算一次失误。翻开所有配对即可通关。</string>
+    <string name="chimp_quickstart_goal">按正确顺序点击数字。</string>
+    <string name="chimp_quickstart_bullet_1">失误一次即失败。</string>
+    <string name="chimp_quickstart_bullet_2">速度至关重要。</string>
+    <string name="chimp_quickstart_hook">速度越快，得分越高。</string>
+    <string name="wordguess_quickstart_goal">在六次机会内猜出秘密单词。</string>
+    <string name="wordguess_quickstart_bullet_1">每次输入都必须是真实单词。</string>
+    <string name="wordguess_quickstart_bullet_2">方块颜色表示猜测的接近程度。</string>
+    <string name="wordguess_quickstart_hook">猜测次数越少、解题越快，得分越高。</string>
+    <string name="takuzu_quickstart_goal">用 0 和 1 填满网格。</string>
+    <string name="takuzu_quickstart_bullet_1">每行每列的 0 和 1 数量相等。</string>
+    <string name="takuzu_quickstart_bullet_2">相同数字不能连续相邻超过两个。</string>
+    <string name="takuzu_quickstart_bullet_3">任意两行或两列均不能完全相同。</string>
+    <string name="takuzu_quickstart_hook">快速且无误地解题可获得最高分。</string>
+    <string name="nonogram_quickstart_goal">填充格子以显示图案。</string>
+    <string name="nonogram_quickstart_bullet_1">行列数字按顺序表示连续填充格子的组数及长度。</string>
+    <string name="nonogram_quickstart_bullet_2">各组之间至少留一个空格。</string>
+    <string name="nonogram_quickstart_bullet_3">标记确定为空的格子以记录进度。</string>
+    <string name="nonogram_quickstart_hook">解题越快，得分越高。</string>
+    <string name="game2048_quickstart_goal">滑动合并相同方块，直到达到 2048。</string>
+    <string name="game2048_quickstart_bullet_1">向上、下、左或右滑动，使所有方块移动。</string>
+    <string name="game2048_quickstart_bullet_2">相同数字的两个方块相撞时会合并。</string>
+    <string name="game2048_quickstart_bullet_3">每次有效滑动后都会出现一个新方块。</string>
+    <string name="game2048_quickstart_hook">无路可走时游戏结束，请提前规划。</string>
+    <string name="wordsearch_quickstart_goal">找出网格中所有隐藏单词。</string>
+    <string name="wordsearch_quickstart_bullet_1">拖过字母以选中单词。</string>
+    <string name="wordsearch_quickstart_bullet_2">单词可以沿任意方向排列，包括反向。</string>
+    <string name="wordsearch_quickstart_bullet_3">剩余字母按从左到右、从上到下的顺序组成隐藏单词。</string>
+    <string name="wordsearch_quickstart_hook">快速找到所有单词，再猜出隐藏单词即可获得额外分数。</string>
+    <string name="blockfill_quickstart_goal">放置方块以消除整行或整列。</string>
+    <string name="blockfill_quickstart_bullet_1">将托盘中的方块拖到棋盘上。</string>
+    <string name="blockfill_quickstart_bullet_2">填满一行或一列即可消除并得分。</string>
+    <string name="blockfill_quickstart_bullet_3">所有剩余方块都无法放置时游戏结束。</string>
+    <string name="blockfill_quickstart_hook">连续消除可获得大量额外分数。</string>
+    <string name="animaldoku_quickstart_goal">找出每行、每列及每个区域中隐藏的一只动物。</string>
+    <string name="animaldoku_quickstart_bullet_1">同一行、列或区域不能有两只动物。</string>
+    <string name="animaldoku_quickstart_bullet_2">两只动物不能相邻，包括斜向。</string>
+    <string name="animaldoku_quickstart_bullet_3">猜错会损失一条生命，三条生命耗尽后游戏结束。</string>
+    <string name="animaldoku_quickstart_hook">剩余生命越多，得分越高。</string>
+    <string name="arrowescape_quickstart_goal">清除棋盘上的所有箭头。</string>
+    <string name="arrowescape_quickstart_bullet_1">点击箭头，使其沿指向移出棋盘。</string>
+    <string name="arrowescape_quickstart_bullet_2">路径上的所有格子均为空时才能移出。</string>
+    <string name="arrowescape_quickstart_bullet_3">点击受阻箭头会损失一条生命，三条生命耗尽后结束。</string>
+    <string name="arrowescape_quickstart_hook">清空棋盘越快，得分越高。</string>
+    <string name="starbattle_quickstart_goal">在每行、每列和每个区域放置规定数量的星星。</string>
+    <string name="starbattle_quickstart_bullet_1">点击格子进行标记，再次点击取消标记。</string>
+    <string name="starbattle_quickstart_bullet_2">拖过多个格子可批量标记或清除标记。</string>
+    <string name="starbattle_quickstart_bullet_3">双击放置星星，猜错会损失生命。</string>
+    <string name="starbattle_quickstart_hook">任意两颗星星均不能相邻，包括斜向。</string>
+    <string name="guessbynumbers_quickstart_goal">十次机会猜出秘密单词，没有颜色提示，只有两个数字。</string>
+    <string name="guessbynumbers_quickstart_bullet_1">每次输入都必须是真实单词。</string>
+    <string name="guessbynumbers_quickstart_bullet_2">匹配数表示共有字母数，准确数表示位置正确的字母数。</string>
+    <string name="guessbynumbers_quickstart_hook">猜测次数越少、解题越快，得分越高。</string>
+    <string name="nback_quickstart_goal">当亮起的方格与 N 步之前的位置相同时，点击匹配。</string>
+    <string name="nback_quickstart_bullet_1">每隔一段时间，网格中会亮起一个方格。</string>
+    <string name="nback_quickstart_bullet_2">仅当位置与 N 轮之前相同时点击匹配。</string>
+    <string name="nback_quickstart_bullet_3">游戏进行固定轮数后显示正确率。</string>
+    <string name="nback_quickstart_hook">难度越高，需要记忆的间隔越长，反应时间越短。</string>
+    <string name="starbattle_stars_per_group">每行、每列及每个区域 %1$d 个</string>
+    <string name="tutorial_host_unavailable_title">暂无教程</string>
+    <string name="tutorial_host_unavailable_body">此类游戏暂未提供教程。</string>
+    <string name="puzzle_play_loading">正在加载谜题…</string>
+    <string name="puzzle_play_end_dialog_title">结束此谜题？</string>
+    <string name="puzzle_play_end_dialog_message">当前进度不会保存，谜题将结束。</string>
+    <string name="puzzle_play_end_dialog_confirm">结束谜题</string>
+    <string name="completion_new_high_score_eyebrow">新纪录</string>
+    <string name="completion_new_high_score_title">精彩解答！</string>
+    <string name="completion_new_high_score_body">你刷新了此难度的最高分。</string>
+    <string name="completion_first_score_eyebrow">首次得分</string>
+    <string name="completion_first_score_title">做得好！</string>
+    <string name="completion_first_score_body">你首次记录了此难度的通关分数。</string>
+    <string name="completion_solved_eyebrow">谜题已解开</string>
+    <string name="completion_solved_title">解题成功！</string>
+    <string name="completion_solved_body">恭喜完成此谜题。</string>
+    <string name="completion_score">得分</string>
+    <string name="completion_elapsed_time">用时</string>
+    <string name="completion_accuracy">正确率</string>
+    <string name="completion_best_tile">最大方块</string>
+    <string name="completion_try_another_game">尝试其他游戏</string>
+    <string name="completion_other_difficulty">其他难度</string>
+    <string name="completion_play_again">再玩一次</string>
+    <string name="mix_next_puzzle">下一道谜题</string>
+    <string name="mix_add_to_mix">添加到组合</string>
+    <string name="add_to_mix_new_mix">新建组合</string>
+    <string name="add_to_mix_done">完成</string>
+    <string name="add_to_mix_create">创建</string>
+    <string name="completion_flawless_badge">完美通关</string>
+    <string name="completion_bounced_back_badge">逆转成功</string>
+    <string name="loss_difficulty">难度</string>
+    <string name="loss_elapsed_time">用时</string>
+    <string name="loss_try_again">再试一次</string>
+    <string name="loss_other_difficulty">其他难度</string>
+    <string name="loss_try_another_game">尝试其他游戏</string>
+    <string name="walk_through_solve">查看解题过程</string>
+    <string name="report_puzzle_problem">报告问题</string>
+    <string name="result_more_options">更多选项</string>
+    <string name="result_game_page">游戏页面</string>
+    <string name="common_all">全部</string>
+    <string name="stats_header_subtitle">此类谜题的统计数据</string>
+    <string name="stats_solved">已解开</string>
+    <string name="stats_streak">连胜</string>
+    <string name="stats_win_rate">胜率</string>
+    <string name="stats_by_difficulty">按难度</string>
+    <string name="stats_best_score">最高分</string>
+    <string name="stats_privacy">隐私</string>
+    <string name="stats_privacy_text">所有统计数据仅保存在本设备，无需账号，不会向外发送数据。</string>
+    <string name="stats_clear_data">清除数据</string>
+    <string name="stats_clear_data_title">清除数据</string>
+    <string name="stats_clear_data_message">删除所有已保存的统计数据及当前谜题？此操作无法撤销。</string>
+    <string name="tab_logs">日志</string>
+    <string name="stats_view_overview">概览</string>
+    <string name="tab_daily">每日挑战</string>
+    <string name="daily_title">今日谜题</string>
+    <string name="daily_streak">🔥 %1$d</string>
+    <string name="daily_manage">选择每日游戏</string>
+    <string name="daily_empty_title">选择每日挑战的游戏</string>
+    <string name="daily_empty_body">选择每天在各个难度提供新谜题的游戏。</string>
+    <string name="daily_empty_action">选择游戏</string>
+    <string name="daily_subscriptions_title">每日游戏</string>
+    <string name="daily_share">分享结果</string>
+    <string name="daily_back_to_daily">返回每日挑战</string>
+    <string name="daily_play_next">下一项每日挑战</string>
+    <string name="daily_back_to_games">游戏</string>
+    <string name="daily_banner">每日挑战 · %1$s</string>
+    <string name="daily_share_header">Quiet Grid 每日挑战 · %1$s · %2$s</string>
+    <string name="daily_share_solved">%1$s · ✅ %2$s</string>
+    <string name="daily_share_lost">%1$s · ❌</string>
+    <string name="daily_share_streak">🔥 连续 %1$d 天</string>
+    <string name="daily_share_chooser">分享结果</string>
+    <string name="daily_not_subscribed">未订阅</string>
+    <string name="daily_subscribe_tiers">选择每天获得的谜题难度。</string>
+    <string name="daily_section_today">今天</string>
+    <string name="daily_section_lineup">每日挑战列表</string>
+    <string name="daily_section_games">设置每日挑战</string>
+    <string name="daily_section_games_hint">点击游戏以添加或修改难度。</string>
+    <string name="daily_all_done">今日全部完成，明天将有新谜题。</string>
+    <string name="daily_today_empty">选择下方游戏，每天获取新谜题。</string>
+    <string name="daily_progress">今日已完成 %1$d/%2$d</string>
+    <string name="daily_resume">继续</string>
+    <string name="daily_stat_streak_desc">连续天数</string>
+    <string name="daily_stat_today_desc">已完成谜题</string>
+    <string name="daily_stat_solved_desc">累计每日挑战</string>
+    <string name="stat_desc_played">共玩过 %1$d 局</string>
+    <string name="stat_desc_wins_in_row">连续获胜</string>
+    <string name="stat_desc_all_difficulties">所有难度</string>
+    <string name="logs_day_today">今天</string>
+    <string name="logs_day_yesterday">昨天</string>
+    <string name="logs_day_undated">更早</string>
+    <string name="logs_day_summary">已玩 %1$d 局 · 获胜 %2$d 局</string>
+    <string name="daily_replace_dialog_message">正在进行的每日谜题将计为失败。仍要开始新谜题吗？</string>
+    <string name="logs_mode_solo">单人</string>
+    <string name="logs_mode_challenger">挑战者</string>
+    <string name="logs_game_chip_prefix">游戏：%1$s</string>
+    <string name="logs_empty">尚未玩过游戏。</string>
+    <string name="crash_title">Quiet Grid 意外关闭</string>
+    <string name="crash_progress_kept">未完成的谜题已保留，你可以继续之前的进度。</string>
+    <string name="crash_progress_lost">之前的谜题未能保存，很抱歉。</string>
+    <string name="crash_startup_body">应用打开后再次关闭。不加载已保存谜题重新启动可能解决问题，统计数据和设置不会改变。</string>
+    <string name="crash_report_body">你可以发送报告以帮助修复问题。报告仅包含错误和设备型号等技术信息，发送前可查看。</string>
+    <string name="crash_send_report">发送报告</string>
+    <string name="crash_not_now">暂不</string>
+    <string name="crash_start_fresh">重新开始</string>
+    <string name="crash_share_title">发送崩溃报告</string>
+    <string name="stats_empty_title">暂无统计数据</string>
+    <string name="stats_empty_body">完成一道谜题后，%1$s 各难度的解题数、连胜和胜率将在此显示。</string>
+    <string name="stats_empty_play">开始解题</string>
+    <string name="stats_empty_example_name">你的统计数据</string>
+    <string name="stats_empty_example_label">示例</string>
+    <string name="logs_result_won">获胜</string>
+    <string name="logs_result_lost">失败</string>
+    <string name="logs_challenger_summary">得分 %1$d · 已解开 %2$d 道</string>
+    <string name="logs_detail_title">游戏详情</string>
+    <string name="logs_detail_tier_reached">达到等级</string>
+    <string name="logs_detail_ended_by">结束原因</string>
+    <string name="logs_reason_time_up">时间耗尽</string>
+    <string name="logs_reason_lives_exhausted">生命耗尽</string>
+    <string name="logs_reason_bank_exhausted">谜题耗尽</string>
+    <string name="logs_reason_abandoned">提前结束</string>
+    <string name="logs_reason_rule_failure">违反规则</string>
+    <string name="logs_reason_generic">失败</string>
+    <string name="support_title">支持</string>
+    <string name="support_subtitle">提供关于问题、反馈和可信度信息的实用帮助。</string>
+    <string name="support_support_section">支持</string>
+    <string name="support_trust_section">可信度</string>
+    <string name="support_about_section">关于</string>
+    <string name="support_report_bug">报告错误</string>
+    <string name="support_request_feature">请求功能</string>
+    <string name="support_contact">联系</string>
+    <string name="support_version">版本</string>
+    <string name="support_opens_github_issues">打开 GitHub 问题页面</string>
+    <string name="support_privacy">隐私</string>
+    <string name="support_source_code">GitHub／源代码</string>
+    <string name="support_opens_github">打开 GitHub</string>
+    <string name="support_licenses">开源许可证</string>
+    <string name="trust_clear_data">清除数据</string>
+    <string name="trust_clear_data_title">清除数据</string>
+    <string name="support_info_back">返回</string>
+    <string name="support_info_privacy_title">隐私</string>
+    <string name="support_info_licenses_title">开源许可证</string>
+    <string name="chimp_loss_abandoned_title">游戏未完成</string>
+    <string name="chimp_loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="takuzu_hint_show">显示下一步提示</string>
+    <string name="takuzu_hint_hide">隐藏下一步提示</string>
+    <string name="takuzu_hint_line_row">第%1$d行</string>
+    <string name="takuzu_hint_line_column">第%1$d列</string>
+    <string name="analyzer_title">查看解题过程</string>
+    <string name="nonogram_hint_show">显示下一步提示</string>
+    <string name="nonogram_hint_hide">隐藏下一步提示</string>
+    <string name="minesweeper_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="minesweeper_loss_abandoned_title">游戏未完成</string>
+    <string name="minesweeper_loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="game2048_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="game2048_loss_abandoned_title">游戏未完成</string>
+    <string name="game2048_loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="game2048_endless_label">无尽模式</string>
+    <string name="game2048_endless_result_abandoned_title">本局结束</string>
+    <string name="game2048_endless_result_abandoned_body">你结束了本局游戏。</string>
+    <string name="game2048_endless_result_new_best_body">你打破了自己的纪录。</string>
+    <string name="game2048_endless_result_first_run_body">这是你的首次无尽模式游戏。</string>
+    <string name="game2048_endless_result_new_best">新纪录！</string>
+    <string name="game2048_endless_result_short_of_best">距最佳纪录还差%1$d</string>
+    <string name="game2048_endless_result_over_best">超出最佳纪录%1$d</string>
+    <string name="game2048_endless_play_again">再玩一次</string>
+    <string name="game2048_endless_back">返回</string>
+    <string name="game2048_endless_stats_title">无尽模式</string>
+    <string name="game2048_endless_stats_best_score">最高分</string>
+    <string name="minisudoku_quickstart_bullet_1">每行、每列和每宫的每个数字只出现一次。</string>
+    <string name="wordsearch_title">单词搜索</string>
+    <string name="wordsearch_size_label">尺寸</string>
+    <string name="blockfill_score_label">得分</string>
+    <string name="blockfill_endless_label">无尽模式</string>
+    <string name="blockfill_endless_result_abandoned_title">本局结束</string>
+    <string name="blockfill_endless_result_new_best">新纪录！</string>
+    <string name="blockfill_endless_result_abandoned_body">你结束了本局游戏。</string>
+    <string name="blockfill_endless_result_new_best_body">你打破了自己的纪录。</string>
+    <string name="blockfill_endless_result_first_run_body">这是你的首次无尽模式游戏。</string>
+    <string name="blockfill_endless_result_short_of_best">距最佳纪录还差%1$d</string>
+    <string name="blockfill_endless_result_over_best">超出最佳纪录%1$d</string>
+    <string name="blockfill_endless_play_again">再玩一次</string>
+    <string name="blockfill_endless_back">返回</string>
+    <string name="blockfill_endless_stats_title">无尽模式</string>
+    <string name="blockfill_endless_stats_best_score">最高分</string>
+    <string name="blockfill_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="blockfill_loss_abandoned_title">游戏未完成</string>
+    <string name="blockfill_loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="wordguess_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="wordguess_loss_abandoned_title">游戏未完成</string>
+    <string name="wordguess_loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="animaldoku_hint_show">显示下一步提示</string>
+    <string name="animaldoku_hint_hide">隐藏下一步提示</string>
+    <string name="animaldoku_hint_row">第%1$d行</string>
+    <string name="animaldoku_hint_column">第%1$d列</string>
+    <string name="animaldoku_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="animaldoku_loss_abandoned_title">游戏未完成</string>
+    <string name="animaldoku_loss_rule_failure_title">生命耗尽</string>
+    <string name="challenger_label">挑战者</string>
+    <string name="challenger_solved_label">已解开</string>
+    <string name="challenger_result_abandoned_title">本局结束</string>
+    <string name="challenger_result_score">得分</string>
+    <string name="challenger_play_again">再玩一次</string>
+    <string name="challenger_try_another_game">尝试其他游戏</string>
+    <string name="challenger_stats_title">挑战者</string>
+    <string name="arrowescape_how_to_play_goal">清除棋盘上的所有箭头。</string>
+    <string name="arrowescape_loss_rule_failure_eyebrow">生命耗尽</string>
+    <string name="starbattle_how_to_play_goal">在每行、每列和每个区域放置规定数量的星星。</string>
+    <string name="starbattle_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="starbattle_loss_rule_failure_title">生命耗尽</string>
+    <string name="starbattle_hint_show">显示下一步提示</string>
+    <string name="starbattle_hint_hide">隐藏下一步提示</string>
+    <string name="starbattle_hint_row">第%1$d行</string>
+    <string name="starbattle_hint_column">第%1$d列</string>
+    <string name="guessbynumbers_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="guessbynumbers_loss_abandoned_title">游戏未完成</string>
+    <string name="guessbynumbers_loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="analyzer_step_of">第 %1$d 步，共 %2$d 步</string>
+    <string name="mix_entry_challenger_chip">挑战者</string>
+    <string name="themeclear_loss_abandoned_title">游戏未完成</string>
+    <string name="theme_fallback">主题</string>
+    <string name="game_settings_themes_col_easy">简单</string>
+    <string name="game_settings_themes_col_hard">困难</string>
+    <string name="whodidit_trait_item_light_label">浅色</string>
+    <string name="whodidit_undo">撤销</string>
+    <string name="quick_play_widget_label">快速开始</string>
+    <string name="mix_widget_create">创建组合</string>
+    <string name="sequencememory_loss_abandoned_eyebrow">游戏已结束</string>
+    <string name="sequencememory_loss_abandoned_title">游戏未完成</string>
+    <string name="sequencememory_loss_abandoned_body">你在解开谜题之前结束了游戏。</string>
+    <string name="killersudoku_quickstart_bullet_1">每行、每列和每宫的每个数字只出现一次。</string>
+    <string name="links_rule_3_title">填满棋盘</string>
+    <string name="milestones_group_games">游戏</string>
+    <string name="milestones_new">新游戏</string>
+    <string name="tip_done_eyebrow">完成</string>
+    <string name="tip_undo">撤销</string>
+    <string name="tip_reduce_motion_action">减少动画</string>
+    <string name="journey_stop_not_played">尚未游玩</string>
+    <string name="journey_goal_chip_clear">清除</string>
+    <string name="journey_done">完成</string>
+    <string name="blockescape_undo">撤销</string>
+    <string name="wordswap_all_words">全部单词</string>
+    <string name="wordswap_undo">撤销</string>
+    <string name="cryptarithm_undo">撤销</string>
+    <string name="trust_clear_data_message">删除所有已保存的统计数据、记录和当前游戏进度？此操作无法撤销。</string>
+    <string name="support_about_quiet_grid">关于 Quiet Grid</string>
+    <string name="support_contributors">贡献者</string>
+    <string name="support_show_your_support">支持我们</string>
+    <string name="support_show_your_support_subtitle">你的支持比想象中更有帮助。</string>
+    <string name="support_rate_on_play_store">在 Play 商店评分</string>
+    <string name="support_rate_on_app_store">在 App Store 评分</string>
+    <string name="support_star_on_github">在 GitHub 点亮星标</string>
+    <string name="support_info_privacy_intro">Quiet Grid 完全离线运行，不会向设备外发送任何数据。</string>
+    <string name="support_info_privacy_heading_1">Quiet Grid 收集哪些数据</string>
+    <string name="support_info_privacy_body_1">Quiet Grid 不收集、传输、出售或共享个人数据。应用无需账号，也不会向我们或第三方发送数据。</string>
+    <string name="support_info_privacy_heading_2">保存在本设备上的数据</string>
+    <string name="support_info_privacy_body_2">Quiet Grid 在本地保存少量应用数据，以确保正常运行，包括主题偏好、本地统计数据和当前游戏进度。</string>
+    <string name="support_info_privacy_heading_3">广告、分析与追踪</string>
+    <string name="support_info_privacy_body_3">Quiet Grid 不使用广告、数据分析、追踪、崩溃报告服务或第三方在线服务。</string>
+    <string name="support_info_about_title">关于 Quiet Grid</string>
+    <string name="support_info_about_intro">Quiet Grid 是一款注重隐私、帮助你安静专注的益智应用。</string>
+    <string name="support_info_about_heading_1">应用的宗旨</string>
+    <string name="support_info_about_body_1">Quiet Grid 提供轻量、完全离线、无广告且免费的逻辑游戏。目标很简单：规则清晰、节奏舒适、不受干扰。</string>
+    <string name="support_info_about_heading_2">Quiet Grid 包含什么</string>
+    <string name="support_info_about_body_2">Quiet Grid 目前包含多种益智游戏，支持本地统计、深色和浅色主题，无需账号。</string>
+    <string name="support_info_licenses_intro">Quiet Grid 是开源软件。</string>
+    <string name="support_info_licenses_heading_1">项目许可证</string>
+    <string name="support_info_licenses_body_1">Quiet Grid 源代码采用 GNU 通用公共许可证 v3.0 发布。</string>
+    <string name="support_info_licenses_heading_2">第三方软件包</string>
+    <string name="support_info_licenses_body_2">Quiet Grid 也使用遵循各自许可证的开源软件包。你可以在项目仓库查看完整源代码和软件包列表。</string>
+    <string name="support_info_licenses_heading_3">猜单词词表</string>
+    <string name="contributors_title">贡献者</string>
+    <string name="contributors_intro">感谢每一位贡献者，让 Quiet Grid 变得更好。</string>
+    <string name="contributors_cta_title">想在这里看到你的名字吗？</string>
+    <string name="contributors_cta_body">Quiet Grid 是开源软件。欢迎修复问题、贡献翻译或提出新的游戏创意，请在 GitHub 提交拉取请求。</string>
+    <string name="community_heading">社区</string>
+    <string name="community_note">在 GitHub 与其他玩家交流。发帖需要免费账号。</string>
+    <string name="community_asking_detail">我们正在征求意见 · 在 GitHub 回答</string>
+    <string name="community_ask_difficulty">你最常玩的游戏难度如何？</string>
+    <string name="community_browse">浏览全部讨论</string>
+    <string name="community_browse_detail">创意、问题与益智游戏交流</string>
+    <string name="chimp_title">黑猩猩记忆测试</string>
+    <string name="chimp_short_title">记忆测试</string>
+    <string name="chimp_tagline">在数字消失前按顺序点击。</string>
+    <string name="chimp_difficulty_desc_easy">4×4 网格，最多记住 7 个数字。</string>
+    <string name="chimp_difficulty_desc_medium">5×5 网格，最多记住 9 个数字。</string>
+    <string name="chimp_difficulty_desc_hard">6×6 网格，最多记住 11 个数字。</string>
+    <string name="chimp_difficulty_desc_expert">7×7 网格，最多记住 13 个数字。</string>
+    <string name="chimp_how_to_play_goal">按升序点击所有数字，并记住数字的位置。</string>
+    <string name="chimp_how_to_play_controls">点击序列中的下一个数字。每次正确点击后，该数字立即消失，因此需要记住剩余数字的位置。</string>
+    <string name="chimp_how_to_play_wrong_move">点击任何不是下一个数字的格子都会立即结束游戏。</string>
+    <string name="chimp_rule_1_title">观察网格</string>
+    <string name="chimp_rule_1_body">每轮数字随机出现。点击前先观察整个网格。</string>
+    <string name="chimp_rule_2_title">按顺序点击</string>
+    <string name="chimp_rule_2_body">始终先点击 1，再点击 2、3，依此类推。数字可见时没有时间限制。</string>
+    <string name="chimp_rule_3_title">点击后数字消失</string>
+    <string name="chimp_rule_3_body">每次正确点击都会移除该数字。你必须凭记忆找到剩余数字的位置。</string>
+    <string name="chimp_rule_4_title">逐轮增加难度</string>
+    <string name="chimp_rule_4_body">每成功完成一轮，就增加一个数字。达到最大数量即可通关。</string>
+    <string name="chimp_tip_scan_title">先观察再点击</string>
+    <string name="chimp_tip_scan_body">点击 1 前，先在脑中规划经过所有数字的路线，比中途寻找更快。</string>
+    <string name="chimp_tip_group_title">将相邻数字分组</string>
+    <string name="chimp_tip_group_body">留意位置接近的连续数字。依次点击相邻格子比跨越网格更快。</string>
+    <string name="chimp_how_to_play_scoring">得分取决于所有轮次的总用时，点击越快，得分越高。</string>
+    <string name="chimp_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="chimp_loss_rule_failure_title">游戏失败</string>
+    <string name="chimp_loss_rule_failure_body">你点击了错误的格子。</string>
+    <string name="takuzu_tagline">通过逻辑推理在网格中填入 0 和 1。</string>
+    <string name="takuzu_difficulty_desc_easy">初始数字较多，推理较简单。</string>
+    <string name="takuzu_difficulty_desc_medium">初始布局均衡，需要进一步观察网格。</string>
+    <string name="takuzu_difficulty_desc_hard">初始信息较少，需要更深入地分析规律。</string>
+    <string name="takuzu_difficulty_desc_expert">初始数字稀少，整个解题过程都需要持续推理。</string>
+    <string name="takuzu_cell_label">格子</string>
+    <string name="takuzu_how_to_play_goal">遵循三条规则，在每个格子中填入 0 或 1。</string>
+    <string name="takuzu_how_to_play_controls">点击任意格子，在空白 → 0 → 1 → 空白之间循环切换。</string>
+    <string name="takuzu_how_to_play_wrong_move">填满违反规则的行或列时，该行或列会闪烁，并扣除 500 分。</string>
+    <string name="takuzu_rule_1_title">禁止三个相同数字连续出现</string>
+    <string name="takuzu_rule_1_body">同一行或列中不能连续出现三个相同数字。</string>
+    <string name="takuzu_rule_2_title">数量相等</string>
+    <string name="takuzu_rule_2_body">每行和每列中的 0 与 1 数量必须相等。</string>
+    <string name="takuzu_rule_3_title">各行各列互不重复</string>
+    <string name="takuzu_rule_3_body">任意两行不能完全相同，任意两列也不能完全相同。</string>
+    <string name="takuzu_rules_equal_halves_caption">两个 0，两个 1</string>
+    <string name="takuzu_technique_1_title">寻找相邻数对</string>
+    <string name="takuzu_technique_1_body">两个相同数字相邻时，其两侧的格子必须填入另一种数字。</string>
+    <string name="takuzu_technique_2_title">避免三个连续数字</string>
+    <string name="takuzu_technique_2_body">空格两侧的数字相同时，该空格必须填入另一种数字。</string>
+    <string name="takuzu_technique_3_title">补全行与列</string>
+    <string name="takuzu_technique_3_body">某行或列的 0（或 1）达到数量上限后，其余格子必须填入另一种数字。</string>
+    <string name="takuzu_technique_4_title">根据已完成的行列排除</string>
+    <string name="takuzu_technique_4_body">某行或列不能与已完成的另一行或列完全相同。如果会重复，就填入另一种数字。</string>
+    <string name="takuzu_technique_5_title">排除不可能的组合</string>
+    <string name="takuzu_technique_5_body">如果某个数字最终会导致三个相同数字连续出现，此处就必须填入另一种数字。</string>
+    <string name="takuzu_hint_kind_row">行</string>
+    <string name="takuzu_hint_kind_column">列</string>
+    <string name="takuzu_hint_kind_rows">行</string>
+    <string name="takuzu_hint_kind_columns">列</string>
+    <string name="takuzu_hint_paused_title">暂时没有明确的下一步</string>
+    <string name="takuzu_hint_paused_body">当前区域暂时没有明确的下一步。请尝试其他行或列，再请求提示。</string>
+    <string name="takuzu_hint_find_pairs_body">在高亮格填入 %1$d。原因：%3$s 中已有两个相邻的 %2$d，再填一个 %2$d 就会形成三个连续相同数字。</string>
+    <string name="takuzu_hint_avoid_trios_body">在高亮格填入 %1$d。原因：%2$s 中已有 %3$d _ %3$d，中间必须填 %1$d，避免三个相同数字连续出现。</string>
+    <string name="takuzu_hint_complete_lines_body">在高亮格填入 %1$d。原因：%2$s 已有 %3$d 个 %4$d%5$s，剩余空格必须填 %1$d 才能保持平衡。</string>
+    <string name="takuzu_hint_eliminate_filled_lines_body">在高亮格填入 %1$d。原因：如果 %2$s 与 %3$s 相同，完成后的 %4$s 就不再唯一。</string>
+    <string name="takuzu_hint_repair_title">%1$s — 需要修正</string>
+    <string name="takuzu_hint_reveal_title">下一步</string>
+    <string name="takuzu_hint_reveal_body">在高亮格填入 %1$d。</string>
+    <string name="takuzu_hint_repair_avoid_trios_body">修改 %1$s 中的一个高亮格。原因：三个连续的 %2$d 违反规则。</string>
+    <string name="takuzu_hint_repair_complete_lines_body">修改 %1$s 中的一个高亮格。原因：%1$s 已有 %2$d 个 %3$d%4$s，但上限为 %5$d。</string>
+    <string name="takuzu_hint_repair_eliminate_filled_lines_body">修改一个高亮格。原因：%2$s 与 %3$s 相同，但完成后的 %1$s 必须保持唯一。</string>
+    <string name="takuzu_hint_digit_plural_suffix">""</string>
+    <string name="takuzu_how_to_play_scoring">初始分数为 10,000，随计时减少。每完成一条错误的行或列扣除 500 分。难度越高，分数下降越慢。</string>
+    <string name="takuzu_tip_watch_flashes_title">留意闪烁提示</string>
+    <string name="takuzu_tip_watch_flashes_body">正确完成一行或一列时，该行或列的所有格子会短暂闪烁以示确认。</string>
+    <string name="analyzer_load_failed">无法加载此谜题的解法。</string>
+    <string name="analyzer_already_solved">此谜题已经完全解开。</string>
+    <string name="analyzer_solved_title">解题成功！</string>
+    <string name="analyzer_solved_body">这是完成后的棋盘。</string>
+    <string name="nonogram_tagline">填充格子，使其符合行列提示。</string>
+    <string name="nonogram_difficulty_desc_easy">提示模式简单，起步容易。</string>
+    <string name="nonogram_difficulty_desc_medium">难度均衡，需要持续推理。</string>
+    <string name="nonogram_difficulty_desc_hard">提示条件更紧，需要深入分析重叠区域。</string>
+    <string name="nonogram_difficulty_desc_expert">棋盘密集，必然落点更难发现。</string>
+    <string name="nonogram_how_to_play_goal">填充格子，形成每行每列提示所指定的连续区块。</string>
+    <string name="nonogram_how_to_play_controls">点击格子可循环切换：未标记 → 填充 → 空白。滑过多个格子可将它们设为相同状态。</string>
+    <string name="nonogram_how_to_play_wrong_move">如果某行或某列已无法满足提示，就会被标记为无效。</string>
+    <string name="nonogram_rule_1_title">读取提示</string>
+    <string name="nonogram_rule_1_body">提示数字按从左到右（或从上到下）的顺序表示区块长度，各区块之间至少隔一个空格。</string>
+    <string name="nonogram_rule_2_title">利用重叠</string>
+    <string name="nonogram_rule_2_body">如果某个区块的所有合法位置都覆盖同一格，该格就必须填充。</string>
+    <string name="nonogram_rule_3_title">确定空格</string>
+    <string name="nonogram_rule_3_body">无法被任何合法区块覆盖的格子必须留空。</string>
+    <string name="nonogram_rule_4_title">完成每行每列</string>
+    <string name="nonogram_rule_4_body">一行或一列完成后，其余格子必须留空。</string>
+    <string name="nonogram_technique_1_title">重叠填充</string>
+    <string name="nonogram_technique_1_body">将区块在最左和最右的合法位置之间移动，两端位置均覆盖的格子必须填充。</string>
+    <string name="nonogram_technique_2_title">必然为空</string>
+    <string name="nonogram_technique_2_body">如果任何合法排列中的区块都无法覆盖某格，就将其标记为空。</string>
+    <string name="nonogram_technique_3_title">完成行列</string>
+    <string name="nonogram_technique_3_body">一行或一列的所有区块确定后，其余格子必须留空。</string>
+    <string name="nonogram_hint_line_row">第 %1$d 行</string>
+    <string name="nonogram_hint_line_col">第 %1$d 列</string>
+    <string name="nonogram_hint_invalid_title">无效行列</string>
+    <string name="nonogram_hint_invalid_body">%1$s 已无法满足提示。</string>
+    <string name="nonogram_hint_overlap_fill_title">重叠填充</string>
+    <string name="nonogram_hint_overlap_fill_body_one">填充 %1$s 中的 1 个重叠格。</string>
+    <string name="nonogram_hint_overlap_fill_body_other">填充 %1$s 中的 %2$d 个重叠格。</string>
+    <string name="nonogram_hint_forced_empty_title">必然为空</string>
+    <string name="nonogram_hint_forced_empty_body_one">将 %1$s 中的 1 个格子标记为空。</string>
+    <string name="nonogram_hint_forced_empty_body_other">将 %1$s 中的 %2$d 个格子标记为空。</string>
+    <string name="nonogram_hint_complete_line_title">完成行列</string>
+    <string name="nonogram_hint_complete_line_body_one">将 %1$s 中剩余的 1 个格子标记为空，以完成该行或列。</string>
+    <string name="nonogram_hint_complete_line_body_other">将 %1$s 中剩余的 %2$d 个格子标记为空，以完成该行或列。</string>
+    <string name="nonogram_hint_contradiction_title">假设推理</string>
+    <string name="nonogram_hint_contradiction_fill_body">如果高亮格为空，%1$s 就无法满足提示。因此应填充该格。</string>
+    <string name="nonogram_hint_contradiction_empty_body">如果填充高亮格，%1$s 就无法满足提示。因此应将该格标记为空。</string>
+    <string name="nonogram_hint_reveal_title">下一步</string>
+    <string name="nonogram_hint_reveal_fill_body">填充高亮格。</string>
+    <string name="nonogram_hint_reveal_empty_body">将高亮格标记为空。</string>
+    <string name="nonogram_how_to_play_scoring">初始分数为 10,000，随计时减少。解题越快，得分越高。</string>
+    <string name="nonogram_input_mode_fill">填充</string>
+    <string name="nonogram_input_mode_cross">标记为空</string>
+    <string name="nonogram_mistake_title">%1$s 已无法满足提示</string>
+    <string name="nonogram_mistake_too_many_filled">已填充的格子数量超过提示数字之和。</string>
+    <string name="nonogram_mistake_block_too_long">某个连续填充区块比提示中的任何数字都长。</string>
+    <string name="nonogram_mistake_no_fit">当前填充和空白标记使提示区块无法合法排列。</string>
+    <string name="minesweeper_difficulty_desc_easy">初期有更多空间，便于观察和逐步推理。</string>
+    <string name="minesweeper_difficulty_desc_medium">棋盘难度均衡，地雷更多，安全起点更少。</string>
+    <string name="minesweeper_difficulty_desc_hard">空间更紧，需要谨慎标旗并追踪数字提示。</string>
+    <string name="minesweeper_difficulty_desc_expert">雷区密集，从一开始就几乎没有余地。</string>
+    <string name="minesweeper_technique_3_body">两个数字提示若共享未翻开的格子，结合分析可获得更多信息，从重叠区域判断安全格和地雷。</string>
+    <string name="minesweeper_hint_guess_body">目前没有数字提示能确定安全格。这里可能需要猜测，请根据棋盘作出最佳判断，翻开后再请求提示。</string>
+    <string name="minesweeper_hint_single_mine_logic_body">翻开高亮的%1$s。此处数字提示只剩一个地雷位置，因此其他未翻开的%1$s是安全的。</string>
+    <string name="minesweeper_hint_all_mines_accounted_for_body">翻开高亮的%1$s。%2$s 周围已确定的地雷位置满足全部 %3$d 个%4$s。</string>
+    <string name="minesweeper_hint_full_clue_resolution_body">翻开高亮的%1$s。该数字所需的地雷已全部确定，因此其余未翻开的%1$s是安全的。</string>
+    <string name="minesweeper_hint_only_one_possible_mine_body">翻开高亮的%1$s。结合 %2$s 和 %3$s 判断，剩余地雷只有一个合法位置。</string>
+    <string name="minesweeper_hint_guaranteed_safe_tile_body">翻开高亮的%1$s。如果此格有雷，附近数字提示的地雷数量就会超出限制。</string>
+    <string name="minesweeper_hint_clue_pair_body">翻开高亮的%1$s。结合 %2$s 和 %3$s 判断，所有合法地雷排列都表明高亮的%1$s没有地雷。</string>
+    <string name="minesweeper_hint_mines_left_body">翻开高亮的%1$s。所有地雷均已在其他位置确定，因此高亮的%1$s下没有地雷。</string>
+    <string name="minesweeper_hint_forced_mines_body">给高亮的%1$s标旗。该数字仍需的地雷数量恰好等于剩余未翻开的格数，因此这些格子全是地雷。</string>
+    <string name="minesweeper_hint_clue_pair_mines_body">给高亮的%1$s标旗。结合 %2$s 和 %3$s 判断，所有合法地雷排列都表明高亮的%1$s下有地雷。</string>
+    <string name="minesweeper_hint_mines_left_mines_body">给高亮的%1$s标旗。剩余地雷数量等于未翻开的格数，因此这些格子全是地雷。</string>
+    <string name="minesweeper_tip_1_title">从空白区域开始</string>
+    <string name="minesweeper_tip_1_body">大片空白区域会一次翻开多个安全格，通常能提供最初的明确线索。</string>
+    <string name="minesweeper_tip_2_title">计算共同邻格</string>
+    <string name="minesweeper_tip_2_body">两个已翻开的数字若接触相同的未翻开格子，请先比较各自剩余地雷数量，再标旗。</string>
+    <string name="minesweeper_tip_3_title">谨慎标旗</string>
+    <string name="minesweeper_tip_3_body">标旗是否可靠取决于推理依据。除非数字提示能够证实，否则不要把标旗格视为已确认的地雷。</string>
+    <string name="minesweeper_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="minesweeper_loss_rule_failure_title">游戏失败</string>
+    <string name="minesweeper_loss_rule_failure_body">由于翻开了地雷，本局结束。随时可以开始新的一局。</string>
+    <string name="hexminesweeper_title">六边形扫雷</string>
+    <string name="hexminesweeper_tagline">六条边，地雷规则不变。</string>
+    <string name="hexminesweeper_difficulty_desc_easy">地雷较少，首次翻开区域较大，适合学习六边形线索。</string>
+    <string name="hexminesweeper_difficulty_desc_medium">地雷更多，首次翻开区域较小。</string>
+    <string name="hexminesweeper_difficulty_desc_hard">地雷密集，起始安全区域较小。</string>
+    <string name="hexminesweeper_difficulty_desc_expert">地雷最密集，起始空间极小。</string>
+    <string name="hexminesweeper_quickstart_bullet_2">数字表示相邻六格中藏有多少颗地雷。</string>
+    <string name="hexminesweeper_rule_2_body">每个翻开的数字表示其相邻六格中藏有多少颗地雷。</string>
+    <string name="game2048_title">2048</string>
+    <string name="game2048_tagline">合并方块，达到2048。</string>
+    <string name="game2048_difficulty_desc_easy">较大的5×5棋盘，操作空间更充足。</string>
+    <string name="game2048_difficulty_desc_medium">经典4×4棋盘，采用原版2048布局。</string>
+    <string name="game2048_difficulty_desc_hard">同样是4×4棋盘，但更容易出现难处理的数字4方块。</string>
+    <string name="game2048_difficulty_desc_expert">小型3×3棋盘，目标为1024，即此尺寸能容纳的最大方块。</string>
+    <string name="game2048_score_value">得分 %1$d</string>
+    <string name="game2048_how_to_play_goal">合并相同数字的方块，直到其中一个达到2048。</string>
+    <string name="game2048_how_to_play_controls">向上、下、左或右滑动，使所有方块朝该方向移动。</string>
+    <string name="game2048_rule_1_title">移动所有方块</string>
+    <string name="game2048_rule_1_body">滑动时，所有方块都会尽可能朝该方向移动。</string>
+    <string name="game2048_rule_2_title">相遇即合并</string>
+    <string name="game2048_rule_2_body">两个数字相同的方块合并成一个数值翻倍的方块。</string>
+    <string name="game2048_rule_3_title">每次滑动仅合并一次</string>
+    <string name="game2048_rule_3_body">刚合并的方块必须等到下一次滑动才能再次合并。</string>
+    <string name="game2048_rule_4_title">每步产生新方块</string>
+    <string name="game2048_rule_4_body">每次有效滑动后，都会出现一个数字2或4的新方块。</string>
+    <string name="game2048_how_to_play_scoring">每次合并都会将新方块的数值计入得分。</string>
+    <string name="game2048_tip_1_title">将最大方块留在角落</string>
+    <string name="game2048_tip_1_body">围绕一个角落排列方块，避免大数字方块被困住。</string>
+    <string name="game2048_tip_2_title">优先使用固定滑动方向</string>
+    <string name="game2048_tip_2_body">优先向一两个方向滑动，可以让棋盘更长时间保持整齐。</string>
+    <string name="game2048_tip_3_title">不要急于每次都合并</string>
+    <string name="game2048_tip_3_body">有时暂不合并任何方块反而更安全。</string>
+    <string name="game2048_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="game2048_loss_rule_failure_title">无可用操作</string>
+    <string name="game2048_loss_rule_failure_body">棋盘已无空格，也没有可合并的相同方块。</string>
+    <string name="game2048_endless_description">经典4×4棋盘，无目标方块，尽可能持续合并。</string>
+    <string name="game2048_endless_best_value">最高分 %1$d</string>
+    <string name="game2048_endless_rules_goal">尽可能持续合并方块，没有目标方块。</string>
+    <string name="game2048_endless_rules_hook">任何方向的滑动都无法移动方块时，游戏结束。</string>
+    <string name="game2048_endless_result_no_moves_title">无可用操作</string>
+    <string name="game2048_endless_result_no_moves_body">棋盘已无空格，也没有可合并的相同方块。</string>
+    <string name="game2048_endless_result_moves">步数</string>
+    <string name="sudoku_technique_2_body">当某个数字在一行、一列或一宫中只能填入唯一一格时，即使该格还有其他候选数，也应填入该数字。</string>
+    <string name="sudoku_how_to_play_scoring">初始得分为10000，随计时递减。每填错一行、一列或一宫扣500分。难度越高，得分下降越慢。</string>
+    <string name="sudoku_tip_1_body">选择一行、一列或一宫，检查还缺哪些数字。局部检查比大范围猜测更可靠。</string>
+    <string name="sudoku_tip_2_body">如果某格仍有多个合法数字，请切换到笔记模式而非猜测。记录候选数更容易发现隐性唯一数及其他必填数字。</string>
+    <string name="minisudoku_title">迷你数独</string>
+    <string name="minisudoku_tagline">小型数独：4×4热身，6×6进阶。</string>
+    <string name="minisudoku_difficulty_desc_easy">4×4网格，2×2宫，使用数字1至4。</string>
+    <string name="minisudoku_difficulty_desc_medium">6×6网格，每一步都有仅剩一个候选数的格子。</string>
+    <string name="minisudoku_difficulty_desc_hard">6×6网格，需要寻找某个数字唯一可填的位置。</string>
+    <string name="minisudoku_difficulty_desc_expert">6×6网格，需要笔记和进阶逻辑推理。</string>
+    <string name="minisudoku_quickstart_goal">在4×4网格填入1至4，或在6×6网格填入1至6。</string>
+    <string name="minisudoku_quickstart_bullet_2">4×4网格采用2×2宫，6×6网格采用2×3宫。</string>
+    <string name="minisudoku_quickstart_hook">不想挑战完整数独时，可以快速玩一局。</string>
+    <string name="minisudoku_how_to_play_goal">每个数字在每行、每列及每宫恰好出现一次。简单难度采用4×4网格、数字1至4及2×2宫；中等、困难和专家难度采用6×6网格、数字1至6及2×3宫。</string>
+    <string name="wordsearch_tagline">沿直线找出列表中的单词，并从网格中解出隐藏奖励单词。</string>
+    <string name="wordsearch_difficulty_desc_easy">单词横向或纵向正序排列，间距较宽。</string>
+    <string name="wordsearch_difficulty_desc_medium">增加斜向正序单词，排列更紧密。</string>
+    <string name="wordsearch_difficulty_desc_hard">包含反向在内的所有方向，单词重叠更多。</string>
+    <string name="wordsearch_difficulty_desc_expert">最大网格，单词方向不限且大量重叠。</string>
+    <string name="wordsearch_words_found">%1$d / %2$d 个单词</string>
+    <string name="wordsearch_hidden_word_solved_title">找到隐藏单词了！</string>
+    <string name="wordsearch_hidden_word_enter_mode">解答隐藏单词</string>
+    <string name="wordsearch_hidden_word_exit_mode">退出隐藏单词模式</string>
+    <string name="wordsearch_reset_zoom">重置缩放</string>
+    <string name="wordsearch_next_move_show">显示下一个单词提示</string>
+    <string name="wordsearch_next_move_hide">隐藏下一个单词提示</string>
+    <string name="wordsearch_next_move_title">寻找“%1$s”</string>
+    <string name="wordsearch_next_move_body">从高亮字母开始，沿一条直线划出完整单词。</string>
+    <string name="wordsearch_hidden_word_next_letter_title">隐藏单词：%1$s</string>
+    <string name="wordsearch_hidden_word_theme_title">隐藏单词主题：%1$s</string>
+    <string name="wordsearch_hidden_word_next_letter_body">字母始终按阅读顺序排列：从左到右，再从上到下。接下来点击高亮字母。</string>
+    <string name="wordsearch_hidden_word_order_prompt">按阅读顺序点击剩余字母。</string>
+    <string name="wordsearch_how_to_play_goal">找出列表中的所有单词，再拼出隐藏单词即可完成谜题。</string>
+    <string name="wordsearch_how_to_play_controls">拖动划过单词，或先点击首字母再点击末字母。拼写隐藏单词时，逐个点击字母。</string>
+    <string name="wordsearch_how_to_play_wrong_move">无效的单词选择会被忽略，划错路径不会受罚。但猜隐藏单词时，点错字母会重置进度并降低准确率。</string>
+    <string name="wordsearch_rule_1_title">沿直线寻找</string>
+    <string name="wordsearch_rule_1_body">列表中的每个单词都沿一条直线排列，根据难度可为横向、纵向或斜向。</string>
+    <string name="wordsearch_rule_2_title">剩余字母组成隐藏单词</string>
+    <string name="wordsearch_rule_2_body">找到所有列表单词后，未被使用的字母组成隐藏单词，它始终符合谜题主题。</string>
+    <string name="wordsearch_rule_3_title">始终按阅读顺序排列</string>
+    <string name="wordsearch_rule_3_body">隐藏单词的字母始终按从左到右、从上到下的阅读顺序排列。第一个剩余字母就是单词的首字母。</string>
+    <string name="wordsearch_rule_4_title">提前解答可获得奖励</string>
+    <string name="wordsearch_rule_4_body">点击钥匙图标，无需找齐所有单词即可拼写隐藏单词。每跳过一个单词都可获得额外分数。再次点击可返回找词模式。</string>
+    <string name="wordsearch_tip_1_title">从少见的首字母入手</string>
+    <string name="wordsearch_tip_1_body">先在网格中寻找不常见的首字母，再沿所有允许的方向查找。</string>
+    <string name="wordsearch_tip_2_title">每次确认一条直线</string>
+    <string name="wordsearch_tip_2_body">开始选择后拖动至终点并确认。开始新的选择会替换临时选区。</string>
+    <string name="wordsearch_how_to_play_scoring">初始得分为15000，随计时递减。解出隐藏单词时，每个尚未找到的单词奖励300分。每点错一个隐藏单词字母扣500分，准确率降低10%。</string>
+    <string name="wordsearch_loss_abandoned_title">找词游戏已结束</string>
+    <string name="wordsearch_loss_abandoned_body">你在找齐列表单词并解出隐藏单词之前结束了本局游戏。</string>
+    <string name="blockfill_endless_best_value">最佳%1$d</string>
+    <string name="blockfill_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="wordguess_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="animaldoku_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="starbattle_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="guessbynumbers_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="quick_play_play">开始</string>
+    <string name="sequencememory_loss_rule_failure_eyebrow">游戏失败</string>
+    <string name="sequencememory_loss_rule_failure_title">游戏失败</string>
+    <string name="journey_play">开始</string>
+    <string name="cryptarithm_technique_what_if">假设推理</string>
+    <string name="blockfill_title">方块填充</string>
+    <string name="blockfill_tagline">将方块拖入网格，消除填满的行或列。</string>
+    <string name="blockfill_difficulty_desc_easy">初始图案较小，方块容易摆放。尝试获得1000分。</string>
+    <string name="blockfill_difficulty_desc_medium">初始图案稍大，方块形状更加多样。尝试获得1500分。</string>
+    <string name="blockfill_difficulty_desc_hard">初始图案较大，方块形状较复杂，需要提前规划。尝试获得2000分。</string>
+    <string name="blockfill_difficulty_desc_expert">初始图案最大，方块不规则，摆放空间紧张。尝试获得2500分。</string>
+    <string name="blockfill_how_to_play_goal">将托盘中的方块拖入8×8网格。填满整行或整列即可消除并得分，达到目标分数即可通关。</string>
+    <string name="blockfill_how_to_play_controls">将棋盘下方托盘中的方块拖到网格上。方块的每一格都必须落在空格中。托盘中的3个方块全部放置后，将出现新的一组3个方块。</string>
+    <string name="blockfill_how_to_play_wrong_move">没有可以撤销的错误操作。如果当前3个方块都无法放入棋盘，游戏立即结束。</string>
+    <string name="blockfill_rule_1_title">消除整行或整列</string>
+    <string name="blockfill_rule_1_body">填满一行或一列的所有格子，即可消除该行或列并得分。</string>
+    <string name="blockfill_rule_2_title">提前规划</string>
+    <string name="blockfill_rule_2_body">每次有3个方块，全部放置后才会出现下一组。因此放置第一个之前，请先考虑三个方块的位置。每组方块都可以放下，但有时必须采用正确的顺序。</string>
+    <string name="blockfill_rule_3_title">组合消除获得额外分数</string>
+    <string name="blockfill_rule_3_body">一次消除多行或多列，或连续放置方块时均产生消除，都能在基础消除分数之外获得额外奖励。</string>
+    <string name="blockfill_rule_4_title">无有效操作时游戏结束</string>
+    <string name="blockfill_rule_4_body">如果当前3个方块都无法放入棋盘，游戏结束。尽量避免棋盘空位过于零碎。</string>
+    <string name="blockfill_tip_1_title">优先保留整齐的空间</string>
+    <string name="blockfill_tip_1_body">规则方块（正方形、长方形、直条）更容易规划消除。不规则方块容易留下无法利用的小空隙，趁棋盘空间充足时优先放置它们。</string>
+    <string name="blockfill_tip_2_title">保留直条方块完成最后一击</string>
+    <string name="blockfill_tip_2_body">先将棋盘填到接近满格，再放入长直条完成消除，是获得高分的可靠方法。</string>
+    <string name="blockfill_how_to_play_scoring">仅放置方块不会得分，消除整行或整列才会得分。同时消除多条线或连续消除可获得额外奖励。清空整个棋盘可获得最高奖励，并使本局后续的得分倍率增加1。通关还会根据操作次数另行计分：难度越高，初始分数越高，每次操作扣除500分，因此不必着急。</string>
+    <string name="blockfill_target_label">目标</string>
+    <string name="blockfill_target_value">目标 %1$d</string>
+    <string name="blockfill_multiplier_value">×%1$d</string>
+    <string name="blockfill_endless_description">在同一棋盘上尽可能坚持更久。清空棋盘可提高倍率。</string>
+    <string name="blockfill_endless_result_stuck_title">无可用操作</string>
+    <string name="blockfill_endless_result_stuck_body">所有方块都无法放入棋盘。</string>
+    <string name="blockfill_endless_result_level">最高倍率</string>
+    <string name="blockfill_endless_result_lines">消除行列数</string>
+    <string name="blockfill_endless_result_moves">操作次数</string>
+    <string name="blockfill_endless_stats_best_level">最佳倍率</string>
+    <string name="blockfill_endless_crown_description">刷新最高分</string>
+    <string name="blockfill_loss_rule_failure_title">无可用操作</string>
+    <string name="blockfill_loss_rule_failure_body">剩余方块均无法放入棋盘。</string>
+    <string name="wordguess_title">猜单词</string>
+    <string name="wordguess_tagline">在六次尝试内猜出隐藏单词。</string>
+    <string name="wordguess_difficulty_desc_easy">5个字母的常用单词。</string>
+    <string name="wordguess_difficulty_desc_medium">5个字母的单词，词汇范围更广，包括较少见的单词。</string>
+    <string name="wordguess_difficulty_desc_hard">6个字母的常用单词。</string>
+    <string name="wordguess_difficulty_desc_expert">6个字母的单词，词汇范围更广，包括较少见的单词。</string>
+    <string name="wordguess_how_to_play_goal">在六次尝试内猜出隐藏单词。每次猜测后，字母会以不同颜色显示猜测结果。</string>
+    <string name="wordguess_how_to_play_controls">使用屏幕键盘输入单词并提交。输入内容必须是长度正确的真实单词。</string>
+    <string name="wordguess_rule_1_title">识别颜色</string>
+    <string name="wordguess_rule_1_body">绿色表示字母位置正确。黄色表示单词包含该字母，但位置不正确。灰色表示单词不包含该字母。</string>
+    <string name="wordguess_rule_2_title">六次猜测机会</string>
+    <string name="wordguess_rule_2_body">你有六次机会猜出单词。如果用完机会仍未猜中，游戏失败。</string>
+    <string name="wordguess_rule_3_title">必须输入真实单词</string>
+    <string name="wordguess_rule_3_body">每次输入都会通过词典验证。无效单词将被拒绝，不消耗猜测次数。</string>
+    <string name="wordguess_tip_1_title">扩大初次猜测的覆盖范围</string>
+    <string name="wordguess_tip_1_body">先选择包含多个不同常用字母的单词，可以最快缩小可能范围。</string>
+    <string name="wordguess_tip_2_title">利用已知信息</string>
+    <string name="wordguess_tip_2_body">屏幕键盘会记录每个字母目前已知的最佳状态，方便快速判断哪些字母仍值得尝试。</string>
+    <string name="wordguess_how_to_play_scoring">通关得分取决于难度、猜测次数和完成速度。</string>
+    <string name="wordguess_invalid_word_message">无效单词</string>
+    <string name="wordguess_reveal_word_label">正确单词为</string>
+    <string name="wordguess_guess_count">第 %1$d 次猜测，共 %2$d 次</string>
+    <string name="wordguess_quickrule_correct">位置正确</string>
+    <string name="wordguess_quickrule_present">包含该字母，但位置错误</string>
+    <string name="wordguess_quickrule_absent">不包含该字母</string>
+    <string name="wordguess_loss_rule_failure_title">猜测次数已用完</string>
+    <string name="wordguess_loss_rule_failure_body">六次猜测均未猜中单词。</string>
+    <string name="animaldoku_title">动物数独</string>
+    <string name="animaldoku_tagline">在每行、每列及每个彩色区域中放置一只动物。</string>
+    <string name="animaldoku_difficulty_desc_easy">小型网格，通过简单的行、列和区域检查即可解答。</string>
+    <string name="animaldoku_difficulty_desc_medium">稍大的网格，需要比较成对的可能位置。</string>
+    <string name="animaldoku_difficulty_desc_hard">更大、更紧凑的网格，需要短推理链才能放置所有动物。</string>
+    <string name="animaldoku_difficulty_desc_expert">最大的网格，需要深入的多步链式推理。</string>
+    <string name="animaldoku_how_to_play_goal">在每行、每列及每个彩色区域中放置一只动物。任意两只动物不得相邻，包括斜向相邻。</string>
+    <string name="animaldoku_how_to_play_controls">点击空格进行标记，再次点击取消标记。滑过多个格子可批量标记或取消。双击格子放置动物。</string>
+    <string name="animaldoku_how_to_play_wrong_move">双击错误格子会将其锁定为叉号，并扣除一条生命。失去全部3条生命后游戏结束。</string>
+    <string name="animaldoku_rule_1_title">每行每列各一只动物</string>
+    <string name="animaldoku_rule_1_body">每行和每列必须恰好有一只动物。</string>
+    <string name="animaldoku_rule_2_title">每个区域一只动物</string>
+    <string name="animaldoku_rule_2_body">每个彩色区域必须恰好有一只动物。</string>
+    <string name="animaldoku_rule_3_title">动物不得相邻</string>
+    <string name="animaldoku_rule_3_body">动物不能放在彼此相邻的格子中，包括斜向相邻。</string>
+    <string name="animaldoku_rule_4_title">放置后不可更改</string>
+    <string name="animaldoku_rule_4_body">双击格子后，无论正确还是错误，都不能再次更改。</string>
+    <string name="animaldoku_hint_rows">第 %1$s 行</string>
+    <string name="animaldoku_hint_columns">第 %1$s 列</string>
+    <string name="animaldoku_hint_list_and">%1$s 和 %2$s</string>
+    <string name="animaldoku_hint_highlighted_region">高亮区域</string>
+    <string name="animaldoku_hint_highlighted_regions">这 %1$d 个高亮区域</string>
+    <string name="animaldoku_technique_last_spot">最后一个可用位置</string>
+    <string name="animaldoku_technique_confinement">位置限制</string>
+    <string name="animaldoku_technique_pairing">配对推理</string>
+    <string name="animaldoku_technique_triple">三组配对</string>
+    <string name="animaldoku_technique_group">多组配对</string>
+    <string name="starbattle_rule_4_title">动物不得相邻</string>
+    <string name="starbattle_hint_rows">第 %1$s 行</string>
+    <string name="starbattle_hint_columns">第 %1$s 列</string>
+    <string name="starbattle_hint_list_and">%1$s 和 %2$s</string>
+    <string name="starbattle_hint_highlighted_region">高亮区域</string>
+    <string name="starbattle_hint_highlighted_regions">这 %1$d 个高亮区域</string>
+    <string name="starbattle_technique_confinement">位置限制</string>
+    <string name="starbattle_technique_pairing">配对推理</string>
+    <string name="starbattle_technique_triple">三组配对</string>
+    <string name="starbattle_technique_group">多组配对</string>
+    <string name="guessbynumbers_difficulty_desc_easy">5个字母的常用单词。</string>
+    <string name="guessbynumbers_difficulty_desc_medium">5个字母的单词，词汇范围更广，包括较少见的单词。</string>
+    <string name="guessbynumbers_difficulty_desc_hard">6个字母的常用单词。</string>
+    <string name="guessbynumbers_difficulty_desc_expert">6个字母的单词，词汇范围更广，包括较少见的单词。</string>
+    <string name="guessbynumbers_how_to_play_controls">使用屏幕键盘输入单词并提交。输入内容必须是长度正确的真实单词。</string>
+    <string name="guessbynumbers_rule_4_title">必须输入真实单词</string>
+    <string name="guessbynumbers_rule_4_body">每次输入都会通过词典验证。无效单词将被拒绝，不消耗猜测次数。</string>
+    <string name="guessbynumbers_how_to_play_scoring">通关得分取决于难度、猜测次数和完成速度。</string>
+    <string name="guessbynumbers_invalid_word_message">无效单词</string>
+    <string name="guessbynumbers_loss_rule_failure_title">猜测次数已用完</string>
+    <string name="badge_game2048_2048_name">2048</string>
+    <string name="animaldoku_technique_chain">猜想推理链</string>
+    <string name="animaldoku_hint_wrong_mark_title">错误的叉号</string>
+    <string name="animaldoku_hint_reveal_title">下一个动物</string>
+    <string name="animaldoku_hint_last_spot_body">%1$s 中只剩一个格子可以放置动物。双击该格子。</string>
+    <string name="animaldoku_hint_confined_to_line_body">%1$s 中所有空格都位于 %2$s，因此该区域的动物必定位于这些格子中。将 %2$s 中其余格子标记为 X。</string>
+    <string name="animaldoku_hint_line_confined_to_region_body">%1$s 中所有空格都属于 %2$s，因此该区域的动物必定位于 %1$s。将该区域其余格子标记为 X。</string>
+    <string name="animaldoku_hint_regions_fill_lines_body">%1$s 中的空格都位于 %2$s，因此这些行列只能供这些区域使用。将 %2$s 中其余格子标记为 X。</string>
+    <string name="animaldoku_hint_lines_fill_regions_body">%1$s 中的空格都属于 %2$s，因此这些区域的动物必定位于这些行列中。将这些区域其余格子标记为 X。</string>
+    <string name="animaldoku_hint_chain_body">假设放置淡色动物：这会导致 %1$s 中没有可用空格。因此将该动物所在格子标记为 X。</string>
+    <string name="animaldoku_hint_chain_long_body">假设放置淡色动物：这会迫使其他动物放在特定位置，并导致 %1$s 中没有可用空格。因此将该格子标记为 X。</string>
+    <string name="animaldoku_chain_suppose_title">假设这里有一只动物</string>
+    <string name="animaldoku_chain_suppose_body">尝试放置淡色动物。其他动物不能与它同处一行、一列或同一区域，也不能与它相邻。观察由此产生的推论。</string>
+    <string name="animaldoku_chain_forced_title">由此确定一只动物</string>
+    <string name="animaldoku_chain_forced_again_title">又确定一只动物</string>
+    <string name="animaldoku_chain_forced_body">淡色动物使 %1$s 中只剩一个可用空格，因此必须在那里放置一只动物。</string>
+    <string name="animaldoku_chain_stuck_title">出现矛盾</string>
+    <string name="animaldoku_chain_stuck_body">淡色动物现在堵住了 %1$s 中所有可用空格。每行、每列和每个区域都必须有一只动物，因此这种情况不可能成立。</string>
+    <string name="animaldoku_chain_conclusion_title">因此假设错误</string>
+    <string name="animaldoku_chain_conclusion_body">尝试的格子不能放置动物。将其标记为 X。</string>
+    <string name="animaldoku_hint_wrong_mark_body">这个格子被标记为 X，但这里应该放置动物。点击以清除标记。</string>
+    <string name="animaldoku_hint_reveal_body">目前没有简单的推理步骤可用。高亮格子中应该放置一只动物。</string>
+    <string name="animaldoku_loss_abandoned_body">你选择在解开谜题之前退出。</string>
+    <string name="animaldoku_loss_rule_failure_body">三次错误翻开耗尽了所有生命，游戏结束。</string>
+    <string name="challenger_tier_label">等级</string>
+    <string name="challenger_result_time_up_title">时间到！</string>
+    <string name="challenger_result_time_up_body">倒计时结束。以下是本次挑战的成绩。</string>
+    <string name="challenger_result_abandoned_body">你提前结束了挑战。</string>
+    <string name="challenger_result_lives_exhausted_title">生命耗尽！</string>
+    <string name="challenger_result_new_high_score">刷新最高分！</string>
+    <string name="challenger_result_puzzles_solved">已解谜题</string>
+    <string name="challenger_result_fastest_solve">最快解题</string>
+    <string name="challenger_result_off_best">距离最佳成绩还差 %1$d 分</string>
+    <string name="challenger_back_to_puzzles">返回谜题列表</string>
+    <string name="challenger_stats_best_run">最佳挑战成绩</string>
+    <string name="challenger_description">在倒计时结束前尽可能多地解开谜题。</string>
+    <string name="animaldoku_challenger_result_lives_exhausted_body">三次错误翻开结束了本次挑战。</string>
+    <string name="wordguess_challenger_description">在倒计时结束前尽可能多地猜出单词。</string>
+    <string name="wordguess_challenger_result_lives_exhausted_body">三次未猜出单词结束了本次挑战。</string>
+    <string name="wordguess_challenger_result_puzzles_solved">已猜出单词</string>
+    <string name="starbattle_challenger_result_hearts_exhausted_title">生命耗尽！</string>
+    <string name="starbattle_challenger_result_hearts_exhausted_body">三次错误翻开结束了本次挑战。</string>
+    <string name="sudoku_challenger_result_lives_exhausted_body">三次错误结束了本次挑战。</string>
+    <string name="chimp_challenger_description">在倒计时结束前尽可能多地记住并点击正确的序列。</string>
+    <string name="challenger_result_puzzle_breakdown_heading">谜题成绩明细</string>
+    <string name="chimp_challenger_result_lives_exhausted_body">三次错误点击结束了本次挑战。</string>
+    <string name="arrowescape_title">箭头逃脱</string>
+    <string name="arrowescape_tagline">逐个移除箭头，清空棋盘。</string>
+    <string name="arrowescape_difficulty_desc_easy">入门棋盘，受阻的路径较少。</string>
+    <string name="arrowescape_difficulty_desc_medium">部分箭头互相阻挡，需要提前规划几步。</string>
+    <string name="arrowescape_difficulty_desc_hard">多个箭头同时阻挡其他箭头。点击前仔细观察。</string>
+    <string name="arrowescape_difficulty_desc_expert">箭头形成贯穿棋盘的长阻挡链。</string>
+    <string name="arrowescape_how_to_play_controls">点击箭头，使其沿指向滑出棋盘。只有路径上没有障碍时才能移除。</string>
+    <string name="arrowescape_how_to_play_wrong_move">点击受阻箭头会消耗一次生命，并将其标记为错误。箭头会撞上阻挡物，让你看清障碍所在。错误箭头不能再次点击，路径畅通后会自动滑出。</string>
+    <string name="arrowescape_arrows_cleared">%1$d / %2$d 个箭头</string>
+    <string name="arrowescape_hint_content_description">显示提示</string>
+    <string name="arrowescape_rule_1_title">单一方向</string>
+    <string name="arrowescape_rule_1_body">每支箭头只能沿箭头所指的方向移出。</string>
+    <string name="arrowescape_rule_2_title">清空路径</string>
+    <string name="arrowescape_rule_2_body">只有箭头与棋盘边缘之间的所有格子都为空时，才能移出箭头。</string>
+    <string name="arrowescape_rule_3_title">生命有限</string>
+    <string name="arrowescape_rule_3_body">初始有 3 条生命，全部耗尽后本局结束。</string>
+    <string name="arrowescape_loss_abandoned_eyebrow">已暂停</string>
+    <string name="arrowescape_loss_abandoned_title">已放弃本局</string>
+    <string name="arrowescape_loss_abandoned_body">你在完成棋盘之前退出了。</string>
+    <string name="arrowescape_loss_rule_failure_title">棋盘未清空</string>
+    <string name="arrowescape_loss_rule_failure_body">你在移出所有箭头之前耗尽了生命。</string>
+    <string name="starbattle_title">星星大战</string>
+    <string name="starbattle_tagline">放置星星，让它们彼此分开</string>
+    <string name="starbattle_difficulty_desc_easy">每行、每列和每个区域各有两颗星星</string>
+    <string name="starbattle_difficulty_desc_medium">放置每颗星星前需要排除更多格子</string>
+    <string name="starbattle_difficulty_desc_hard">需要假设放置星星并逐步推理，有时每行或每列有三颗星星</string>
+    <string name="starbattle_difficulty_desc_expert">最长的假设推理链，每行或每列有两颗或三颗星星</string>
+    <string name="starbattle_how_to_play_controls">轻点格子进行标记，再次轻点可清除标记。拖动可连续标记或清除多个格子。双击放置星星，猜错会损失一条生命。</string>
+    <string name="starbattle_how_to_play_wrong_move">错误的双击会将格子锁定为错放的星星，并扣除一条生命。耗尽 3 条生命后，本题结束。</string>
+    <string name="starbattle_rule_1_title">每行的星星数</string>
+    <string name="starbattle_rule_1_body">每行的星星数量必须恰好符合题目要求。</string>
+    <string name="starbattle_rule_2_title">每列的星星数</string>
+    <string name="starbattle_rule_2_body">每列的星星数量必须恰好符合题目要求。</string>
+    <string name="starbattle_rule_3_title">每个区域的星星数</string>
+    <string name="starbattle_rule_3_body">每个彩色区域的星星数量必须恰好符合题目要求。</string>
+    <string name="starbattle_rule_4_body">星星不能相邻，包括对角相邻。</string>
+    <string name="starbattle_loss_abandoned_title">已放弃本题</string>
+    <string name="starbattle_loss_abandoned_body">你在解完本题之前结束了游戏。</string>
+    <string name="whodidit_loss_abandoned_eyebrow">案件已结束</string>
+    <string name="whodidit_loss_abandoned_title">案件尚未侦破</string>
+    <string name="whodidit_loss_abandoned_body">你在侦破案件之前结束了本局。</string>
+    <string name="whodidit_completion_case_label">案件已侦破</string>
+    <string name="starbattle_loss_rule_failure_body">太多星星被放在了错误的位置。</string>
+    <string name="starbattle_technique_forced">必然星星</string>
+    <string name="starbattle_technique_cover">覆盖检查</string>
+    <string name="starbattle_technique_room">空间检查</string>
+    <string name="starbattle_technique_blocks">2×2 方块</string>
+    <string name="starbattle_technique_band">带状区域计数</string>
+    <string name="starbattle_technique_chain">假设推理链</string>
+    <string name="starbattle_hint_wrong_mark_title">错误的 X 标记</string>
+    <string name="starbattle_hint_wrong_mark_body">此格被标记为 X，但这里应该放置星星。轻点清除标记。</string>
+    <string name="starbattle_hint_reveal_title">下一颗星星</string>
+    <string name="starbattle_hint_reveal_body">目前已无简单的推理步骤。高亮格子中应放置一颗星星。</string>
+    <string name="starbattle_hint_forced_body">%1$s 中剩余可用格子的数量恰好等于还需放置的星星数，因此每个格子都应放置星星。双击半透明星星。</string>
+    <string name="starbattle_hint_confined_to_line_body">%1$s 的所有可用格子都位于 %2$s 中，且两者还需放置的星星数相同。因此这些星星占满了 %2$s 的剩余名额，将其中其他格子标记为 X。</string>
+    <string name="starbattle_hint_line_confined_to_region_body">%1$s 中的所有可用格子都属于 %2$s，且两者还需放置的星星数相同。因此该区域剩余的星星都在 %1$s 中，将该区域其余格子标记为 X。</string>
+    <string name="starbattle_hint_regions_fill_lines_body">%1$s 的所有可用格子都位于 %2$s 中，且所需星星数等于这些行或列剩余的星星数。因此这些行或列的剩余名额都归它们所有，将 %2$s 中其他格子标记为 X。</string>
+    <string name="starbattle_hint_lines_fill_regions_body">%1$s 的所有可用格子都属于 %2$s，且这些行或列所需星星数等于这些区域剩余的星星数。因此这些区域剩余的星星都在其中，将 %2$s 的其余格子标记为 X。</string>
+    <string name="starbattle_hint_cover_body">若在半透明格子放置星星，将排除标有 X 的格子，使 %1$s 剩余可用格子少于所需星星数。因此将半透明格子标记为 X。</string>
+    <string name="starbattle_hint_room_body">若在半透明格子放置星星，将排除标有 X 的格子。%1$s 剩余的可用格子无法在星星互不相邻的条件下容纳所需星星。因此将半透明格子标记为 X。</string>
+    <string name="starbattle_hint_blocks_place_body">%1$s 的可用格子可以划分为若干 2×2 方块，数量恰好等于还需放置的星星数，因此每个方块恰有一颗星星。其中一个方块仅剩一个可用格子，双击半透明星星。</string>
+    <string name="starbattle_hint_blocks_out_body">%1$s 的可用格子可以划分为若干 2×2 方块，数量恰好等于还需放置的星星数，因此每个方块恰有一颗星星。这就排除了标有 X 的格子。</string>
+    <string name="starbattle_hint_band_empty_body">完全位于 %1$s 内的区域需要占用其中所有剩余星星名额。因此 %2$s 不能在 %1$s 内放置星星，将这些格子标记为 X。</string>
+    <string name="starbattle_hint_band_full_body">完全位于 %1$s 内的区域无法占满其中所有剩余星星名额，因此跨入其中的区域必须尽可能填满剩余名额。%2$s 的所有星星都位于 %1$s 内，将 %2$s 的其余格子标记为 X。</string>
+    <string name="starbattle_hint_chain_body">假设放置半透明星星，这会迫使另一颗星星就位，随后 %1$s 将没有足够空间容纳所需星星。因此将该格标记为 X。</string>
+    <string name="starbattle_hint_chain_long_body">假设放置半透明星星，这会迫使多颗星星就位，随后 %1$s 将没有足够空间容纳所需星星。因此将该格标记为 X。</string>
+    <string name="starbattle_chain_suppose_title">假设这里有一颗星星</string>
+    <string name="starbattle_chain_suppose_body">假设放置半透明星星。其他星星均不能与它相邻，且它所在的行、列和区域各少需一颗星星。继续观察由此产生的必然结果。</string>
+    <string name="starbattle_chain_forced_title">这迫使一颗星星就位</string>
+    <string name="starbattle_chain_forced_again_title">又一颗星星</string>
+    <string name="starbattle_chain_forced_body">半透明星星排除了标有 X 的格子，因此 %1$s 剩余可用格子数恰好等于所需星星数。这里必须放置一颗星星。</string>
+    <string name="starbattle_chain_stuck_title">出现矛盾</string>
+    <string name="starbattle_chain_stuck_few_body">半透明星星使 %1$s 剩余可用格子少于所需星星数，因此该假设不成立。</string>
+    <string name="starbattle_chain_stuck_room_body">%1$s 中剩余的空格无法容纳所需的星星而不让两颗星相邻，因此这种情况不可能发生。</string>
+    <string name="starbattle_chain_conclusion_title">所以假设错误</string>
+    <string name="starbattle_chain_conclusion_body">你尝试的格子不能放置星星，请标记为 X。</string>
+    <string name="starbattle_blocks_intro_title">数一数方块</string>
+    <string name="starbattle_blocks_intro_body">%1$s 的空格可以划分为与剩余所需星星数量相同的 2×2 方块。同一方块内的两颗星必然相邻，因此每个方块恰好有一颗星。</string>
+    <string name="starbattle_blocks_square_title">此方块中有一颗星</string>
+    <string name="starbattle_blocks_square_body">此方块包含 %1$s 的一颗星。</string>
+    <string name="starbattle_blocks_square_out_body">此方块包含 %1$s 的一颗星。无论星星放在哪里，标有 X 的格子都会与其相邻或位于同一方块内，因此可以排除。</string>
+    <string name="starbattle_blocks_square_star_body">此方块包含 %1$s 的一颗星，且只有一个格子可以放置它。双击淡色星星。</string>
+    <string name="starbattle_blocks_shared_title">重叠格子</string>
+    <string name="starbattle_blocks_shared_body">这些格子同时属于两个方块。如果在这里放置星星，就会同时占用两个方块，导致剩余方块不足以容纳 %1$s 所需的星星。将它们标记为 X。</string>
+    <string name="guessbynumbers_title">数字猜词</string>
+    <string name="guessbynumbers_tagline">仅凭两个数字破解隐藏单词。</string>
+    <string name="guessbynumbers_how_to_play_goal">在十次尝试内猜出隐藏单词。每次猜测后，两个数字会告诉你有多接近答案。</string>
+    <string name="guessbynumbers_rule_1_title">匹配数</string>
+    <string name="guessbynumbers_rule_1_body">匹配数表示猜测单词中有多少字母也出现在目标单词中，无论位置是否正确。</string>
+    <string name="guessbynumbers_rule_2_title">位置正确数</string>
+    <string name="guessbynumbers_rule_2_body">位置正确数表示这些字母中有多少位于正确位置。当该数字等于单词长度时，你就获胜了。</string>
+    <string name="guessbynumbers_rule_3_title">十次猜测机会</string>
+    <string name="guessbynumbers_rule_3_body">你有十次机会找出单词。如果用完机会仍未猜中，游戏失败。</string>
+    <string name="guessbynumbers_matches_label">匹配数</string>
+    <string name="guessbynumbers_exact_label">位置正确数</string>
+    <string name="guessbynumbers_loss_rule_failure_body">你已用完十次机会，仍未猜出单词。</string>
+    <string name="analyzer_back">上一步</string>
+    <string name="analyzer_next">下一步</string>
+    <string name="analyzer_auto_play">自动播放</string>
+    <string name="analyzer_show_steps">显示每一步</string>
+    <string name="analyzer_hide_steps">隐藏步骤</string>
+    <string name="analyzer_detail_progress">第 %1$d 步，共 %2$d 步</string>
+    <string name="mix_editor_title_edit">编辑游戏组合</string>
+    <string name="mix_name_label">组合名称</string>
+    <string name="mix_rename_content_description">重命名组合</string>
+    <string name="mix_entry_increase_content_description">提高出现概率</string>
+    <string name="mix_entry_decrease_content_description">降低出现概率</string>
+    <string name="mix_share_percent">%1$d%</string>
+    <string name="mix_in_this_mix">此组合中的游戏</string>
+    <string name="mix_pick_games_hint">点击游戏即可将其加入此组合。</string>
+    <string name="mix_game_share_of_mix">占此组合的 %1$d%</string>
+    <string name="mix_sheet_not_in_mix">尚未加入此组合</string>
+    <string name="mix_sheet_hint">启用你想玩的益智游戏。使用 + 和 - 调整游戏出现的频率。</string>
+    <string name="mix_remove_game">从组合中移除</string>
+    <string name="mix_delete_button">删除组合</string>
+    <string name="mix_delete_confirm_title">删除此组合？</string>
+    <string name="mix_delete_confirm_body">此操作无法撤销。</string>
+    <string name="mix_delete_confirm_button">删除</string>
+    <string name="nback_title">N-back 记忆训练</string>
+    <string name="nback_tagline">观察网格，当位置与 N 步前相同时点击匹配。</string>
+    <string name="nback_difficulty_desc_easy">1-back，节奏较慢：匹配上一步的位置。</string>
+    <string name="nback_difficulty_desc_medium">2-back，节奏较快：匹配两步前的位置。</string>
+    <string name="nback_difficulty_desc_hard">3-back，节奏更快：匹配三步前的位置。</string>
+    <string name="nback_difficulty_desc_expert">4-back，节奏最快：匹配四步前的位置。</string>
+    <string name="nback_how_to_play_goal">观察网格，每当亮起的方格与 N 步前的位置相同时，点击匹配。</string>
+    <string name="nback_how_to_play_controls">如果你认为当前位置匹配，请在当前时间间隔内点击匹配按钮。</string>
+    <string name="nback_rule_1_title">每次只亮起一个方格</string>
+    <string name="nback_rule_1_body">每个时间间隔内，3×3 网格中会亮起一个格子。同一时刻只有一个方格亮起。</string>
+    <string name="nback_rule_2_title">回溯 N 步</string>
+    <string name="nback_rule_2_body">将当前亮起的方格与 N 步前亮起的方格比较，而不是与紧邻的上一步比较。</string>
+    <string name="nback_rule_3_title">仅在匹配时点击</string>
+    <string name="nback_rule_3_body">如果位置匹配，请在当前时间间隔内点击匹配；否则无需操作。</string>
+    <string name="nback_rule_4_title">固定回合数</string>
+    <string name="nback_rule_4_body">游戏始终进行完全部回合，漏点或误点不会提前结束游戏。</string>
+    <string name="nback_how_to_play_scoring">得分主要取决于准确率，正确匹配时反应越快，还可获得少量额外分数。</string>
+    <string name="nback_tip_1_title">说出方格位置</string>
+    <string name="nback_tip_1_body">每次出现方格时说出其位置（也可以默念），有助于与 N 步前的位置进行比较。</string>
+    <string name="hashi_hint_content_description">显示提示</string>
+    <string name="circuit_hint_show">显示提示</string>
+    <string name="milestones_progress">第 %1$d 步，共 %2$d 步</string>
+    <string name="stats_badges_count">第 %1$d 步，共 %2$d 步</string>
+    <string name="cryptarithm_hint_content_description">显示提示</string>
+    <string name="cryptarithm_challenger_result_hearts_exhausted_title">生命耗尽！</string>
+    <string name="nback_tip_2_title">从简单难度开始</string>
+    <string name="nback_tip_2_body">先通过 1-back 熟悉节奏，再增加回溯步数或缩短反应时间。</string>
+    <string name="nback_tip_3_title">不要每轮都猜</string>
+    <string name="nback_tip_3_body">只有约四分之一的轮次真正匹配，每次都点击反而会降低得分。</string>
+    <string name="nback_match_button">匹配</string>
+    <string name="nback_n_label">%1$d 步回溯</string>
+    <string name="nback_progress_label">%1$d / %2$d</string>
+    <string name="nback_completion_hits">正确匹配</string>
+    <string name="nback_completion_misses">漏判</string>
+    <string name="nback_completion_false_positives">误判</string>
+    <string name="nback_completion_avg_reaction_time">平均反应时间</string>
+    <string name="daily_reminder_channel_name">每日谜题提醒</string>
+    <string name="daily_reminder_channel_description">订阅的每日谜题尚未完成时，每天发送提醒。</string>
+    <string name="daily_reminder_title">每日谜题</string>
+    <string name="daily_reminder_text">今日谜题已就绪：%1$s</string>
+    <string name="themeclear_title">主题消词</string>
+    <string name="themeclear_tagline">用同一主题的单词清空网格</string>
+    <string name="themeclear_difficulty_desc_easy">小网格，单词较少</string>
+    <string name="themeclear_difficulty_desc_medium">字母更多，存在一些容易误选的单词</string>
+    <string name="themeclear_difficulty_desc_hard">网格更大，单词之间可能相互阻碍</string>
+    <string name="themeclear_difficulty_desc_expert">大型网格，多数看似可行的单词会导致死局</string>
+    <string name="themeclear_quickstart_goal">使用网格中的所有字母拼出符合主题的单词。</string>
+    <string name="themeclear_quickstart_bullet_1">按任意顺序点击字母拼词，字母无需相邻。</string>
+    <string name="themeclear_quickstart_bullet_2">符合主题的单词会自动确认，上方字母随之下落。</string>
+    <string name="themeclear_quickstart_bullet_3">点击已找到单词旁的 ×，可将其字母放回网格。</string>
+    <string name="themeclear_quickstart_hook">只要用完所有字母，任何符合主题的单词组合都有效。</string>
+    <string name="themeclear_how_to_play_goal">拼出符合谜题主题的单词，清空整个网格。必须用完所有字母。</string>
+    <string name="themeclear_how_to_play_controls">按任意顺序点击字母拼词。再次点击已选字母可取消选择，点击网格下方的单词可清空当前选择。符合主题的单词会自动确认。如果还能拼出更长的主题单词，系统会等待两秒；点击该单词可立即确认。使用打乱功能重新排列字母。</string>
+    <string name="themeclear_rule_1_title">任意顺序</string>
+    <string name="themeclear_rule_1_body">字母无需相邻，可从网格任意位置选取。</string>
+    <string name="themeclear_rule_2_title">仅限主题单词</string>
+    <string name="themeclear_rule_2_body">只有符合谜题主题、采用常见词形且至少包含三个字母的单词才有效。</string>
+    <string name="themeclear_rule_3_title">撤回单词</string>
+    <string name="themeclear_rule_3_body">点击已找到单词旁的 ×，将字母放回网格中的随机位置。找到的每个单词仍计入得分。</string>
+    <string name="themeclear_tip_1_title">留意陷阱</string>
+    <string name="themeclear_tip_1_body">有些主题单词虽然可以拼出，却会留下无法组成单词的字母。遇到死局时，可撤回一个单词。</string>
+    <string name="themeclear_tip_2_title">其他答案也有效</string>
+    <string name="themeclear_tip_2_body">谜题由特定单词构成，但任何能用完所有字母的主题单词组合都可以获胜。</string>
+    <string name="themeclear_tip_3_title">打乱字母，换个思路</string>
+    <string name="themeclear_tip_3_body">卡住了？试试打乱字母。新的排列方式可能让你发现遗漏的单词。</string>
+    <string name="themeclear_reveal_words_label">本题预设单词为</string>
+    <string name="themeclear_hint_show">显示提示</string>
+    <string name="themeclear_hint_hide">隐藏提示</string>
+    <string name="themeclear_shuffle">打乱字母</string>
+    <string name="themeclear_remove_word">移除 %1$s</string>
+    <string name="themeclear_dead_end">这些字母无法全部消除，请撤回一个单词。</string>
+    <string name="theme_animals">动物</string>
+    <string name="theme_food">食物</string>
+    <string name="theme_nature">自然</string>
+    <string name="theme_weather">天气</string>
+    <string name="theme_sports">运动</string>
+    <string name="theme_clothing">服饰</string>
+    <string name="theme_transport">交通</string>
+    <string name="theme_home">家居</string>
+    <string name="theme_professions">职业</string>
+    <string name="theme_emotions">情绪</string>
+    <string name="theme_space">太空</string>
+    <string name="theme_art">艺术</string>
+    <string name="theme_bodyparts">身体部位</string>
+    <string name="theme_school">学校</string>
+    <string name="theme_music">音乐</string>
+    <string name="theme_technology">科技</string>
+    <string name="theme_geography">地理</string>
+    <string name="theme_fantasy">奇幻</string>
+    <string name="theme_halloween">万圣节</string>
+    <string name="game_settings_play_title">游戏中</string>
+    <string name="game_settings_play_note">为此游戏单独设置，或沿用应用的全局默认设置。</string>
+    <string name="game_settings_play_default">默认（%1$s）</string>
+    <string name="game_settings_play_on">开启</string>
+    <string name="game_settings_play_off">关闭</string>
+    <string name="game_settings_play_reset">恢复默认设置</string>
+    <string name="game_settings_play_portrait_only">手机始终使用竖屏。</string>
+    <string name="game_settings_play_start_mode_label">新谜题的初始模式</string>
+    <string name="game_settings_play_start_mode_detail">游戏过程中仍可切换模式。</string>
+    <string name="game_settings_themes_title">主题</string>
+    <string name="game_settings_themes_all">全部主题</string>
+    <string name="game_settings_themes_selected">已选 %1$d / %2$d</string>
+    <string name="game_settings_themes_select_all">全选</string>
+    <string name="game_settings_themes_note">红色总数表示谜题少于 30 道，容易重复。某难度的数量为 0 时，将使用全部主题。</string>
+    <string name="game_settings_themes_selected_row">已选</string>
+    <string name="game_settings_themes_col_total">总计</string>
+    <string name="game_settings_themes_col_medium">中等</string>
+    <string name="game_settings_themes_col_expert">专家</string>
+    <string name="game_settings_themes_words_hint">点击主题即可查看其中的单词并提出修改建议。</string>
+    <string name="theme_words_count">%1$d 个单词</string>
+    <string name="theme_words_search">搜索单词</string>
+    <string name="theme_words_report_hint">点击单词可举报错误或不合适的内容。</string>
+    <string name="theme_words_no_results">没有符合搜索条件的单词。</string>
+    <string name="theme_words_suggest">推荐单词</string>
+    <string name="theme_words_suggest_with_reports">建议修改（已举报 %1$d 个）</string>
+    <string name="theme_words_rules_title">提交建议前请阅读</string>
+    <string name="theme_words_rule_single">使用 %1$s 的单个单词，至少 3 个字母，不含空格或连字符</string>
+    <string name="theme_words_rule_common">选择多数玩家熟悉且明显符合主题的常用词</string>
+    <string name="theme_words_rule_brands">不得包含品牌名、商标或真实人物姓名</string>
+    <string name="theme_words_rule_safe">不得包含武器、暴力、毒品、酒精或成人内容</string>
+    <string name="theme_words_rule_kids">适合儿童：不得包含粗俗、血腥或冒犯性内容</string>
+    <string name="theme_words_input_label">新单词</string>
+    <string name="theme_words_input_supporting">用逗号或换行分隔单词</string>
+    <string name="theme_words_input_summary">%1$d 个新词，%2$d 个已收录，%3$d 个无效</string>
+    <string name="theme_words_too_many">每个议题最多提交 %1$d 个单词</string>
+    <string name="theme_words_reported_title">举报并建议移除</string>
+    <string name="theme_words_unreport">从举报列表中移除 %1$s</string>
+    <string name="theme_words_github_note">将在浏览器中打开 GitHub 议题。提交需要免费的 GitHub 账号。</string>
+    <string name="theme_words_open_issue">打开 GitHub 议题</string>
+    <string name="whodidit_theme_bakery_title">面包店恶作剧</string>
+    <string name="whodidit_theme_bakery_case1_title">蛋糕失窃案</string>
+    <string name="whodidit_theme_bakery_case1_question">谁偷走了生日蛋糕？</string>
+    <string name="whodidit_theme_bakery_case1_culprit">肇事者</string>
+    <string name="whodidit_theme_bakery_case1_crime_place">蛋糕从%2$s消失了</string>
+    <string name="whodidit_theme_bakery_case1_crime_item">蛋糕是用%1$s偷走的</string>
+    <string name="whodidit_theme_bakery_case1_crime_motive">肇事者的动机是%1$s</string>
+    <string name="whodidit_theme_bakery_case1_reveal">%1$s使用%4$s从%3$s偷走了生日蛋糕。</string>
+    <string name="whodidit_theme_bakery_case1_reveal_motive">%1$s出于%5$s，使用%4$s从%3$s偷走了生日蛋糕。</string>
+    <string name="whodidit_theme_farm_title">农场恶作剧</string>
+    <string name="whodidit_theme_farm_case1_title">母鸡大逃亡</string>
+    <string name="whodidit_theme_farm_case1_question">谁放走了母鸡？</string>
+    <string name="whodidit_theme_farm_case1_culprit">肇事者</string>
+    <string name="whodidit_theme_farm_case1_crime_place">肇事者在%2$s%1$s时，母鸡逃走了</string>
+    <string name="whodidit_theme_farm_case1_crime_item">栅栏门是用%1$s打开的</string>
+    <string name="whodidit_theme_farm_case1_crime_motive">肇事者的动机是%1$s</string>
+    <string name="whodidit_theme_farm_case1_reveal">%1$s在%3$s%2$s，并使用%4$s放走了母鸡。</string>
+    <string name="whodidit_theme_farm_case1_reveal_motive">%1$s出于%5$s，在%3$s%2$s，并使用%4$s放走了母鸡。</string>
+    <string name="whodidit_theme_castle_title">城堡盗窃案</string>
+    <string name="whodidit_theme_castle_case1_title">王室珠宝</string>
+    <string name="whodidit_theme_castle_case1_question">谁偷走了王室珠宝？</string>
+    <string name="whodidit_theme_castle_case1_culprit">窃贼</string>
+    <string name="whodidit_theme_castle_case1_crime_place">王室珠宝在%2$s被盗</string>
+    <string name="whodidit_theme_castle_case1_crime_item">窃贼使用了%1$s</string>
+    <string name="whodidit_theme_castle_case1_crime_motive">窃贼的动机是%1$s</string>
+    <string name="whodidit_theme_castle_case1_reveal">%1$s使用%4$s从%3$s偷走了王室珠宝。</string>
+    <string name="whodidit_theme_castle_case1_reveal_motive">%1$s出于%5$s，使用%4$s从%3$s偷走了王室珠宝。</string>
+    <string name="whodidit_theme_museum_title">博物馆盗窃案</string>
+    <string name="whodidit_theme_museum_case1_title">消失的画作</string>
+    <string name="whodidit_theme_museum_case1_question">谁偷走了画作？</string>
+    <string name="whodidit_theme_museum_case1_culprit">窃贼</string>
+    <string name="whodidit_theme_museum_case1_crime_place">画作从%2$s消失了</string>
+    <string name="whodidit_theme_museum_case1_crime_item">窃贼使用了%1$s</string>
+    <string name="whodidit_theme_museum_case1_crime_motive">窃贼的动机是%1$s</string>
+    <string name="whodidit_theme_museum_case1_reveal">%1$s使用%4$s从%3$s偷走了画作。</string>
+    <string name="whodidit_theme_museum_case1_reveal_motive">%1$s出于%5$s，使用%4$s从%3$s偷走了画作。</string>
+    <string name="whodidit_theme_hotel_title">酒店盗窃案</string>
+    <string name="whodidit_theme_hotel_case1_title">失踪的项链</string>
+    <string name="whodidit_theme_hotel_case1_question">谁偷走了项链？</string>
+    <string name="whodidit_theme_hotel_case1_culprit">窃贼</string>
+    <string name="whodidit_theme_hotel_case1_crime_place">项链从%2$s消失了</string>
+    <string name="whodidit_theme_hotel_case1_crime_item">窃贼使用了%1$s</string>
+    <string name="whodidit_theme_hotel_case1_crime_motive">窃贼的动机是%1$s</string>
+    <string name="whodidit_theme_hotel_case1_reveal">%1$s使用%4$s从%3$s偷走了项链。</string>
+    <string name="whodidit_theme_hotel_case1_reveal_motive">%1$s出于%5$s，使用%4$s从%3$s偷走了项链。</string>
+    <string name="whodidit_theme_manor_title">庄园谜案</string>
+    <string name="whodidit_theme_manor_case1_title">沃布尔叔叔遇袭案</string>
+    <string name="whodidit_theme_manor_case1_question">谁袭击了沃布尔叔叔？</string>
+    <string name="whodidit_theme_manor_case1_culprit">肇事者</string>
+    <string name="whodidit_theme_manor_case1_crime_place">沃布尔叔叔被发现在%1$s%2$s</string>
+    <string name="whodidit_theme_manor_case1_crime_item">沃布尔叔叔被%1$s击中</string>
+    <string name="whodidit_theme_manor_case1_crime_motive">肇事者的动机是%1$s</string>
+    <string name="whodidit_theme_manor_case1_reveal">%1$s在%2$s%3$s用%4$s击中了沃布尔叔叔。</string>
+    <string name="whodidit_theme_manor_case1_reveal_motive">%1$s出于%5$s，在%2$s%3$s用%4$s击中了沃布尔叔叔。</string>
+    <string name="whodidit_theme_train_title">列车谜案</string>
+    <string name="whodidit_theme_train_case1_title">克拉姆伯爵的最后一站</string>
+    <string name="whodidit_theme_train_case1_question">谁袭击了克拉姆伯爵？</string>
+    <string name="whodidit_theme_train_case1_culprit">肇事者</string>
+    <string name="whodidit_theme_train_case1_crime_place">克拉姆伯爵被发现在%1$s%2$s</string>
+    <string name="whodidit_theme_train_case1_crime_item">克拉姆伯爵被%1$s击中</string>
+    <string name="whodidit_theme_train_case1_crime_motive">肇事者的动机是%1$s</string>
+    <string name="whodidit_theme_train_case1_reveal">%1$s在%2$s%3$s用%4$s击中了克拉姆伯爵。</string>
+    <string name="whodidit_theme_train_case1_reveal_motive">%1$s出于%5$s，在%2$s%3$s用%4$s击中了克拉姆伯爵。</string>
+    <string name="whodidit_rel_place">当时在%1$s%2$s</string>
+    <string name="whodidit_rel_place_not">当时不在%1$s%2$s</string>
+    <string name="whodidit_rel_place_either">当时在%1$s%2$s或%3$s%4$s</string>
+    <string name="whodidit_rel1_place">我当时在%1$s%2$s</string>
+    <string name="whodidit_rel1_place_not">我当时不在%1$s%2$s</string>
+    <string name="whodidit_rel1_place_either">我当时在%1$s%2$s或%3$s%4$s</string>
+    <string name="whodidit_either_suspects_place">%1$s或%2$s当时在%3$s%4$s</string>
+    <string name="whodidit_either_suspects_item">%1$s或%2$s持有%3$s</string>
+    <string name="whodidit_either_suspects_motive">%1$s或%2$s的动机是%3$s</string>
+    <string name="whodidit_rel_item">持有%1$s</string>
+    <string name="whodidit_rel_item_not">没有持有%1$s</string>
+    <string name="whodidit_rel_item_either">持有%1$s或%2$s</string>
+    <string name="whodidit_rel1_item">我持有%1$s</string>
+    <string name="whodidit_rel1_item_not">我没有持有%1$s</string>
+    <string name="whodidit_rel1_item_either">我持有%1$s或%2$s</string>
+    <string name="whodidit_rel_motive">动机是%1$s</string>
+    <string name="whodidit_rel_motive_not">动机不是%1$s</string>
+    <string name="whodidit_rel_motive_either">动机是%1$s或%2$s</string>
+    <string name="whodidit_rel1_motive">我的动机是%1$s</string>
+    <string name="whodidit_rel1_motive_not">我的动机不是%1$s</string>
+    <string name="whodidit_rel1_motive_either">我的动机是%1$s或%2$s</string>
+    <string name="whodidit_subject_place">当时在%1$s%2$s的人</string>
+    <string name="whodidit_subject_item">持有%1$s的人</string>
+    <string name="whodidit_subject_motive">动机是%1$s的人</string>
+    <string name="whodidit_sentence">%1$s%2$s。</string>
+    <string name="whodidit_statement">%1$s：“%2$s。”</string>
+    <string name="whodidit_crime_suspect">%1$s是%2$s</string>
+    <string name="whodidit_trait_suspect_tall_label">高个子</string>
+    <string name="whodidit_trait_suspect_tall_predicate">个子高</string>
+    <string name="whodidit_trait_suspect_tall_neg">个子不高</string>
+    <string name="whodidit_trait_suspect_tall_first">我个子高</string>
+    <string name="whodidit_trait_suspect_tall_first_neg">我个子不高</string>
+    <string name="whodidit_trait_suspect_short_label">矮个子</string>
+    <string name="whodidit_trait_suspect_short_predicate">个子矮</string>
+    <string name="whodidit_trait_suspect_short_neg">个子不矮</string>
+    <string name="whodidit_trait_suspect_short_first">我个子矮</string>
+    <string name="whodidit_trait_suspect_short_first_neg">我个子不矮</string>
+    <string name="whodidit_trait_suspect_glasses_label">眼镜</string>
+    <string name="whodidit_trait_suspect_glasses_predicate">戴眼镜</string>
+    <string name="whodidit_trait_suspect_glasses_neg">不戴眼镜</string>
+    <string name="whodidit_trait_suspect_glasses_first">我戴眼镜</string>
+    <string name="whodidit_trait_suspect_glasses_first_neg">我不戴眼镜</string>
+    <string name="whodidit_trait_suspect_hat_label">帽子</string>
+    <string name="whodidit_trait_suspect_hat_predicate">戴帽子</string>
+    <string name="whodidit_trait_suspect_hat_neg">不戴帽子</string>
+    <string name="whodidit_trait_suspect_hat_first">我戴帽子</string>
+    <string name="whodidit_trait_suspect_hat_first_neg">我不戴帽子</string>
+    <string name="whodidit_trait_suspect_scarf_label">围巾</string>
+    <string name="whodidit_trait_suspect_scarf_predicate">戴围巾</string>
+    <string name="whodidit_trait_suspect_scarf_neg">不戴围巾</string>
+    <string name="whodidit_trait_suspect_scarf_first">我戴围巾</string>
+    <string name="whodidit_trait_suspect_scarf_first_neg">我不戴围巾</string>
+    <string name="whodidit_trait_place_indoor_label">室内</string>
+    <string name="whodidit_trait_place_indoor_predicate">当时在室内某处</string>
+    <string name="whodidit_trait_place_indoor_neg">当时不在室内</string>
+    <string name="whodidit_trait_place_indoor_first">我当时在室内某处</string>
+    <string name="whodidit_trait_place_indoor_first_neg">我当时不在室内</string>
+    <string name="whodidit_trait_place_outdoor_label">室外</string>
+    <string name="whodidit_trait_place_outdoor_predicate">当时在室外某处</string>
+    <string name="whodidit_trait_place_outdoor_neg">当时不在室外</string>
+    <string-array name="whodidit_theme_bakery_suspects">
+        <item>皮普</item>
+        <item>罗莎</item>
+        <item>米洛</item>
+        <item>蒂莉</item>
+        <item>奥托</item>
+        <item>妮娜</item>
+        <item>布拉姆</item>
+    </string-array>
+    <string-array name="whodidit_theme_bakery_places">
+        <item>食品储藏室</item>
+        <item>庭院</item>
+        <item>储物间</item>
+        <item>屋顶</item>
+        <item>后室</item>
+        <item>花园</item>
+        <item>冷藏室</item>
+    </string-array>
+    <string-array name="whodidit_theme_bakery_place_preps">
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+    </string-array>
+    <string-array name="whodidit_theme_bakery_items">
+        <item>面粉桶</item>
+        <item>打蛋器</item>
+        <item>围裙</item>
+        <item>蛋糕架</item>
+        <item>面粉袋</item>
+        <item>勺子</item>
+        <item>烤盘</item>
+    </string-array>
+    <string-array name="whodidit_theme_bakery_motives">
+        <item>饥饿</item>
+        <item>无聊</item>
+        <item>自负</item>
+        <item>怨恨</item>
+        <item>嫉妒</item>
+        <item>恶作剧</item>
+        <item>贪婪</item>
+    </string-array>
+    <string-array name="whodidit_theme_farm_suspects">
+        <item>黑泽尔</item>
+        <item>库珀</item>
+        <item>黛西</item>
+        <item>沃尔特</item>
+        <item>梅布尔</item>
+        <item>杰德</item>
+        <item>克洛弗</item>
+    </string-array>
+    <string-array name="whodidit_theme_farm_places">
+        <item>谷仓</item>
+        <item>草地</item>
+        <item>筒仓</item>
+        <item>果园</item>
+        <item>鸡舍</item>
+        <item>池塘</item>
+        <item>马厩</item>
+    </string-array>
+    <string-array name="whodidit_theme_farm_place_preps">
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+    </string-array>
+    <string-array name="whodidit_theme_farm_items">
+        <item>奶桶</item>
+        <item>水桶</item>
+        <item>耙子</item>
+        <item>饲料袋</item>
+        <item>套索</item>
+        <item>铲子</item>
+        <item>木板</item>
+    </string-array>
+    <string-array name="whodidit_theme_farm_motives">
+        <item>饥饿</item>
+        <item>无聊</item>
+        <item>恶作剧</item>
+        <item>怨恨</item>
+        <item>羡慕</item>
+        <item>好奇</item>
+        <item>贪婪</item>
+    </string-array>
+    <string-array name="whodidit_theme_castle_suspects">
+        <item>奥斯温</item>
+        <item>雷恩</item>
+        <item>格温</item>
+        <item>霍布</item>
+        <item>埃达</item>
+        <item>托林</item>
+        <item>莫德</item>
+    </string-array>
+    <string-array name="whodidit_theme_castle_places">
+        <item>塔楼</item>
+        <item>护城河</item>
+        <item>地牢</item>
+        <item>庭院</item>
+        <item>大厅</item>
+        <item>花园</item>
+        <item>军械库</item>
+    </string-array>
+    <string-array name="whodidit_theme_castle_place_preps">
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+    </string-array>
+    <string-array name="whodidit_theme_castle_items">
+        <item>钥匙串</item>
+        <item>高脚杯</item>
+        <item>挂毯</item>
+        <item>旗帜</item>
+        <item>箱子</item>
+        <item>手杖</item>
+        <item>炮弹</item>
+    </string-array>
+    <string-array name="whodidit_theme_castle_motives">
+        <item>贪婪</item>
+        <item>绝望</item>
+        <item>羡慕</item>
+        <item>复仇</item>
+        <item>自负</item>
+        <item>恐惧</item>
+        <item>野心</item>
+    </string-array>
+    <string-array name="whodidit_theme_museum_suspects">
+        <item>伊沃</item>
+        <item>佩特拉</item>
+        <item>格斯</item>
+        <item>莉娜</item>
+        <item>斯文</item>
+        <item>多拉</item>
+        <item>雨果</item>
+    </string-array>
+    <string-array name="whodidit_theme_museum_places">
+        <item>中庭</item>
+        <item>展厅</item>
+        <item>保险库</item>
+        <item>广场</item>
+        <item>屋顶平台</item>
+        <item>咖啡馆</item>
+        <item>码头</item>
+    </string-array>
+    <string-array name="whodidit_theme_museum_place_preps">
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+    </string-array>
+    <string-array name="whodidit_theme_museum_items">
+        <item>雕像</item>
+        <item>面具</item>
+        <item>卷轴</item>
+        <item>木箱</item>
+        <item>奖章</item>
+        <item>地毯</item>
+        <item>图腾</item>
+    </string-array>
+    <string-array name="whodidit_theme_museum_motives">
+        <item>虚荣</item>
+        <item>贪婪</item>
+        <item>无聊</item>
+        <item>怨恨</item>
+        <item>好奇</item>
+        <item>羡慕</item>
+        <item>嫉妒</item>
+    </string-array>
+    <string-array name="whodidit_theme_hotel_suspects">
+        <item>雷米</item>
+        <item>奥帕尔</item>
+        <item>费利克斯</item>
+        <item>格蕾塔</item>
+        <item>尼科</item>
+        <item>维拉</item>
+        <item>拉尔斯</item>
+    </string-array>
+    <string-array name="whodidit_theme_hotel_places">
+        <item>大堂</item>
+        <item>泳池</item>
+        <item>套房</item>
+        <item>露台</item>
+        <item>洗衣房</item>
+        <item>屋顶</item>
+        <item>电梯</item>
+    </string-array>
+    <string-array name="whodidit_theme_hotel_place_preps">
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+    </string-array>
+    <string-array name="whodidit_theme_hotel_items">
+        <item>行李箱</item>
+        <item>铃铛</item>
+        <item>推车</item>
+        <item>毛巾</item>
+        <item>衣架</item>
+        <item>大箱子</item>
+        <item>托盘</item>
+    </string-array>
+    <string-array name="whodidit_theme_hotel_motives">
+        <item>贪婪</item>
+        <item>绝望</item>
+        <item>复仇</item>
+        <item>无聊</item>
+        <item>羡慕</item>
+        <item>虚荣</item>
+        <item>怨恨</item>
+    </string-array>
+    <string-array name="whodidit_theme_manor_suspects">
+        <item>普鲁姨妈</item>
+        <item>奎尔博士</item>
+        <item>斯努特勋爵</item>
+        <item>格鲁姆博士</item>
+        <item>莫思夫人</item>
+        <item>弗恩小姐</item>
+        <item>皮克尔先生</item>
+    </string-array>
+    <string-array name="whodidit_theme_manor_places">
+        <item>阁楼</item>
+        <item>地下墓室</item>
+        <item>树篱迷宫</item>
+        <item>凉亭</item>
+        <item>食品储藏室</item>
+        <item>楼梯间</item>
+        <item>墓地</item>
+    </string-array>
+    <string-array name="whodidit_theme_manor_place_preps">
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+    </string-array>
+    <string-array name="whodidit_theme_manor_items">
+        <item>煎锅</item>
+        <item>茶壶</item>
+        <item>枕头</item>
+        <item>地毯</item>
+        <item>手杖</item>
+        <item>木槌</item>
+        <item>哑铃</item>
+    </string-array>
+    <string-array name="whodidit_theme_manor_motives">
+        <item>复仇</item>
+        <item>贪婪</item>
+        <item>嫉妒</item>
+        <item>羞愧</item>
+        <item>愤怒</item>
+        <item>羡慕</item>
+        <item>怨恨</item>
+    </string-array>
+    <string-array name="whodidit_theme_train_suspects">
+        <item>祖夫人</item>
+        <item>科尔先生</item>
+        <item>斯蒂姆博士</item>
+        <item>苏特小姐</item>
+        <item>韦克斯男爵</item>
+        <item>莉尔护士</item>
+        <item>拉维厨师</item>
+    </string-array>
+    <string-array name="whodidit_theme_train_places">
+        <item>餐车</item>
+        <item>守车</item>
+        <item>机车</item>
+        <item>车顶</item>
+        <item>站台</item>
+        <item>桥梁</item>
+        <item>卧铺车厢</item>
+    </string-array>
+    <string-array name="whodidit_theme_train_place_preps">
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+        <item>在</item>
+    </string-array>
+    <string-array name="whodidit_theme_train_items">
+        <item>铲子</item>
+        <item>哨子</item>
+        <item>行李箱</item>
+        <item>毯子</item>
+        <item>木板</item>
+        <item>短棍</item>
+        <item>提灯</item>
+    </string-array>
+    <string-array name="whodidit_theme_train_motives">
+        <item>复仇</item>
+        <item>贪婪</item>
+        <item>嫉妒</item>
+        <item>羞愧</item>
+        <item>恐惧</item>
+        <item>愤怒</item>
+        <item>绝望</item>
+    </string-array>
+    <string name="whodidit_trait_place_outdoor_first">我当时在室外</string>
+    <string name="whodidit_trait_place_outdoor_first_neg">我当时不在室外</string>
+    <string name="whodidit_trait_item_wood_label">木制</string>
+    <string name="whodidit_trait_item_wood_predicate">持有木制物品</string>
+    <string name="whodidit_trait_item_wood_neg">没有持有木制物品</string>
+    <string name="whodidit_trait_item_wood_first">我持有木制物品</string>
+    <string name="whodidit_trait_item_wood_first_neg">我没有持有木制物品</string>
+    <string name="whodidit_trait_item_metal_label">金属</string>
+    <string name="whodidit_trait_item_metal_predicate">持有金属物品</string>
+    <string name="whodidit_trait_item_metal_neg">没有持有金属物品</string>
+    <string name="whodidit_trait_item_metal_first">我持有金属物品</string>
+    <string name="whodidit_trait_item_metal_first_neg">我没有持有金属物品</string>
+    <string name="whodidit_trait_item_cloth_label">布制</string>
+    <string name="whodidit_trait_item_cloth_predicate">持有布制物品</string>
+    <string name="whodidit_trait_item_cloth_neg">没有持有布制物品</string>
+    <string name="whodidit_trait_item_cloth_first">我持有布制物品</string>
+    <string name="whodidit_trait_item_cloth_first_neg">我没有持有布制物品</string>
+    <string name="whodidit_trait_item_heavy_label">重物</string>
+    <string name="whodidit_trait_item_heavy_predicate">持有重物</string>
+    <string name="whodidit_trait_item_heavy_neg">没有持有重物</string>
+    <string name="whodidit_trait_item_heavy_first">我持有重物</string>
+    <string name="whodidit_trait_item_heavy_first_neg">我没有持有重物</string>
+    <string name="whodidit_trait_item_light_predicate">持有轻便物品</string>
+    <string name="whodidit_trait_item_light_neg">没有持有轻便物品</string>
+    <string name="whodidit_trait_item_light_first">我持有轻便物品</string>
+    <string name="whodidit_trait_item_light_first_neg">我没有持有轻便物品</string>
+    <string name="whodidit_category_suspect">嫌疑人</string>
+    <string name="whodidit_category_place">地点</string>
+    <string name="whodidit_category_item">物品</string>
+    <string name="whodidit_category_motive">动机</string>
+    <string name="whodidit_hint_clue_direct_title">一条线索即可确定</string>
+    <string name="whodidit_hint_trait_direct_title">一项特征即可确定</string>
+    <string name="whodidit_hint_single_title">只剩一个匹配项</string>
+    <string name="whodidit_hint_transitive_title">沿着推理链寻找答案</string>
+    <string name="whodidit_hint_clue_propagation_title">结合线索</string>
+    <string name="whodidit_hint_incompatible_title">这两项不能匹配</string>
+    <string name="whodidit_hint_statement_check_title">证词暴露了破绽</string>
+    <string name="whodidit_hint_liar_hypothesis_title">假设有人说谎</string>
+    <string name="whodidit_hint_contradiction_title">尝试假设并验证</string>
+    <string name="whodidit_hint_body_clues">线索：%1$s</string>
+    <string name="whodidit_hint_body_statements">证词：%1$s</string>
+    <string name="whodidit_hint_body_grid">答案就在表格中。仔细观察已经标记的格子。</string>
+    <string name="whodidit_hint_wrong_marks">注意：有一处标记不正确。</string>
+    <string name="whodidit_hint_first">首先：%1$s。%2$s</string>
+    <string name="whodidit_hint_action_yes">标记匹配（O）</string>
+    <string name="whodidit_hint_action_no">排除（X）</string>
+    <string name="whodidit_hint_none">目前没有可用提示。</string>
+    <string name="whodidit_tab_clues">线索</string>
+    <string name="whodidit_tab_suspects">嫌疑人</string>
+    <string name="whodidit_tab_places">地点</string>
+    <string name="whodidit_tab_items">物品</string>
+    <string name="whodidit_tab_statements">证词</string>
+    <string name="whodidit_not_quite">还不完全正确，表格中有错误。</string>
+    <string name="whodidit_hint_show">显示提示</string>
+    <string name="whodidit_hint_hide">隐藏提示</string>
+    <string name="whodidit_title">谁是凶手？</string>
+    <string name="whodidit_tagline">用逻辑破解案件</string>
+    <string name="whodidit_difficulty_easy">3 名嫌疑人</string>
+    <string name="whodidit_difficulty_medium">4 名嫌疑人</string>
+    <string name="whodidit_difficulty_hard">4 名嫌疑人及动机</string>
+    <string name="whodidit_difficulty_expert">5 名嫌疑人及说谎者</string>
+    <string name="whodidit_difficulty_desc_easy">三名嫌疑人、三个地点、三件物品</string>
+    <string name="whodidit_difficulty_desc_medium">将四名嫌疑人与地点及物品匹配</string>
+    <string name="whodidit_difficulty_desc_hard">为每名嫌疑人增加一项动机</string>
+    <string name="whodidit_difficulty_desc_expert">五名嫌疑人及动机，其中一条证词为谎言</string>
+    <string name="whodidit_quickstart_goal">利用线索填写表格，直到所有嫌疑人均已匹配。正确填完整张表格即可破案。</string>
+    <string name="whodidit_quickstart_bullet_1">点击格子标记排除，再点击一次标记匹配。</string>
+    <string name="whodidit_quickstart_bullet_2">标记匹配后，同一行和列的其他格子将被排除。</string>
+    <string name="whodidit_quickstart_bullet_3">仔细阅读线索，每条线索都能缩小推理范围。</string>
+    <string name="whodidit_quickstart_hook">每个案件只有一个解。</string>
+    <string name="whodidit_how_to_play_goal">利用线索确定每名嫌疑人对应的地点、物品和动机，再找出真凶。</string>
+    <string name="whodidit_how_to_play_controls">点击空格标记 X（排除），点击 X 标记 O（匹配），点击 O 清除标记。标记 O 后，同一行和列的其他格子将被排除。</string>
+    <string name="whodidit_how_to_play_wrong_move">简单和中等难度下，错误的 O 标记会抖动并取消。困难和专家难度下，游戏过程中不检查错误；填满表格后若有错误，会提示尚未完全正确。</string>
+    <string name="whodidit_rule_1_title">每行每列只有一个匹配项</string>
+    <string name="whodidit_rule_1_body">每名嫌疑人、每个地点、每件物品及每项动机，都与其他各类别中的唯一一项匹配。</string>
+    <string name="whodidit_rule_2_title">线索始终为真</string>
+    <string name="whodidit_rule_2_body">案卷中的每条线索都符合正确答案。</string>
+    <string name="whodidit_rule_3_title">专家难度的证词</string>
+    <string name="whodidit_rule_3_body">专家难度下，嫌疑人会提供证词，只有真凶说谎。</string>
+    <string name="whodidit_rule_4_title">指出真凶</string>
+    <string name="whodidit_rule_4_body">正确匹配整张表格并揭晓真凶后，即可破案。</string>
+    <string name="quick_play_widget_description">一键开始游戏</string>
+    <string name="quick_play_continue">继续</string>
+    <string name="mix_widget_label">游戏组合</string>
+    <string name="mix_widget_description">一键畅玩游戏组合</string>
+    <string name="mix_widget_create_hint">选择游戏，然后一键开始</string>
+    <string name="sequencememory_title">顺序记忆</string>
+    <string name="sequencememory_tagline">观察按键依次亮起，然后按相同顺序重复。</string>
+    <string name="sequencememory_difficulty_desc_easy">4 个按键，节奏舒缓，最多重复 8 步。</string>
+    <string name="sequencememory_difficulty_desc_medium">4 个按键，闪烁较快，最多重复 12 步。</string>
+    <string name="sequencememory_difficulty_desc_hard">6 个按键，速度更快，最多重复 14 步。</string>
+    <string name="sequencememory_difficulty_desc_expert">9 个按键，最快速度，最多重复 16 步。</string>
+    <string name="sequencememory_quickstart_goal">观察按键亮起的顺序，然后按相同顺序点击。</string>
+    <string name="sequencememory_quickstart_bullet_1">每轮在序列末尾增加一步。</string>
+    <string name="sequencememory_quickstart_bullet_2">按错一个按键即告失败。</string>
+    <string name="sequencememory_quickstart_bullet_3">完整重复整个序列即可通关。</string>
+    <string name="sequencememory_quickstart_hook">难度越高，按键越多、闪烁越快、序列越长。</string>
+    <string name="sequencememory_how_to_play_goal">重复不断增长的亮灯序列，直到达到当前难度要求的完整长度。</string>
+    <string name="sequencememory_how_to_play_controls">观察按键逐个亮起。出现“轮到你了”时，按相同顺序点击。播放序列时不能点击。</string>
+    <string name="sequencememory_how_to_play_wrong_move">按错按键会立即结束游戏。正确的按键会亮起，帮助你找出错误。</string>
+    <string name="sequencememory_rule_1_title">观察序列</string>
+    <string name="sequencememory_rule_1_body">按键逐个亮起，同一个按键可能亮起多次。</string>
+    <string name="sequencememory_rule_2_title">从头重复</string>
+    <string name="sequencememory_rule_2_body">每轮都要从第一步开始重复整个序列，而不只是最新一步。</string>
+    <string name="sequencememory_rule_3_title">每轮增加一步</string>
+    <string name="sequencememory_rule_3_body">序列保留此前所有步骤，并在末尾增加一步。完整重复即可通关。</string>
+    <string name="sequencememory_tip_1_title">分组记忆</string>
+    <string name="sequencememory_tip_1_body">将步骤分成每组三到四步来记忆，而不是记住一长串步骤。</string>
+    <string name="sequencememory_tip_2_title">为位置命名</string>
+    <string name="sequencememory_tip_2_body">按键亮起时，在心中默念其位置，例如左上角或中央，更容易回忆。</string>
+    <string name="sequencememory_how_to_play_scoring">每完成一轮即可获得积分，因此序列越长，得分越高，即使最终失败也是如此。</string>
+    <string name="sequencememory_round_label">第 %1$d / %2$d 轮</string>
+    <string name="sequencememory_status_watch">观察序列</string>
+    <string name="sequencememory_status_repeat">轮到你了</string>
+    <string name="sequencememory_status_wrong">按键错误</string>
+    <string name="sequencememory_pad_content_description">按键 %1$d</string>
+    <string name="sequencememory_loss_rule_failure_body">你按错了按键。</string>
+    <string name="hashi_title">搭桥</string>
+    <string name="hashi_tagline">用桥梁将岛屿连成一个网络</string>
+    <string name="hashi_difficulty_desc_easy">小型地图，只需数桥即可解题</string>
+    <string name="hashi_difficulty_desc_medium">避免岛屿群彼此隔绝</string>
+    <string name="hashi_difficulty_desc_hard">较大的地图，需要提前推演几步</string>
+    <string name="hashi_difficulty_desc_expert">大型地图，需要深入的假设推理</string>
+    <string name="hashi_quickstart_goal">用桥连接所有岛屿，使每座岛的桥数恰好等于岛上的数字。</string>
+    <string name="hashi_quickstart_bullet_1">点击一座岛，再点击相邻岛屿即可添加桥梁。</string>
+    <string name="hashi_quickstart_bullet_2">再次点击相邻岛屿可添加第二座桥，第三次点击则移除桥梁。</string>
+    <string name="hashi_quickstart_bullet_3">桥梁只能沿直线延伸，不能相交。</string>
+    <string name="hashi_quickstart_hook">所有岛屿最终必须连成一个网络。</string>
+    <string name="hashi_how_to_play_goal">用桥连接所有岛屿，使每座岛的桥数恰好等于其数字，并使所有岛屿形成一个连通网络。</string>
+    <string name="hashi_how_to_play_controls">点击岛屿选中它，虚线表示仍可连接的岛屿。点击其中一座可添加桥梁，再点一次添加第二座桥，再点一次移除。也可以从岛屿向相邻岛屿滑动，或点击两岛之间的空隙。</string>
+    <string name="hashi_how_to_play_wrong_move">没有生命次数限制。桥数过多的岛屿会变暗，相交的桥梁无法放置。提示会显示下一座可推导出的桥，或将错误的桥变为虚线。</string>
+    <string name="hashi_how_to_play_scoring">初始为10000分。简单每秒扣10分，中等扣5分，困难扣4分，专家扣3分。每次提示扣1000分。</string>
+    <string name="hashi_rule_1_title">匹配数字</string>
+    <string name="hashi_rule_1_body">每座岛的桥数必须恰好等于岛上的数字。</string>
+    <string name="hashi_rule_2_title">只能沿直线连接</string>
+    <string name="hashi_rule_2_body">桥梁只能水平或垂直连接两座岛，同一对岛屿之间最多两座桥。</string>
+    <string name="hashi_rule_3_title">不得相交</string>
+    <string name="hashi_rule_3_body">桥梁不能与其他桥相交，也不能穿过岛屿。</string>
+    <string name="hashi_rule_4_title">单一网络</string>
+    <string name="hashi_rule_4_body">完成时，从任意岛屿都必须能够到达其他所有岛屿。</string>
+    <string name="hashi_islands_done">%1$d / %2$d 座岛屿</string>
+    <string name="circuit_title">电路连接</string>
+    <string name="circuit_tagline">旋转方块，让所有导线通电</string>
+    <string name="circuit_difficulty_desc_easy">小型网格，可从边缘入手</string>
+    <string name="circuit_difficulty_desc_medium">较大的网格，有些位置需要提前推演</string>
+    <string name="circuit_difficulty_desc_hard">导线可跨越边缘连接，无法依赖边界推理</string>
+    <string name="circuit_difficulty_desc_expert">大型环绕网格，需要多步假设推理</string>
+    <string name="circuit_quickstart_goal">旋转方块，使所有导线连成一个网络。</string>
+    <string name="circuit_quickstart_bullet_1">点击方块，使其顺时针旋转90度。</string>
+    <string name="circuit_quickstart_bullet_2">长按方块可将其锁定。</string>
+    <string name="circuit_quickstart_bullet_3">导线连接到电源方块后就会亮起。</string>
+    <string name="circuit_quickstart_hook">点亮所有方块，不留断头，也不形成闭环。</string>
+    <string name="circuit_how_to_play_goal">旋转方块，使每根导线与相邻方块上的导线相接，整个网格形成一个网络。所有方块亮起即解题成功。</string>
+    <string name="circuit_how_to_play_controls">点击方块使其顺时针旋转90度。长按可锁定方块，避免误触旋转，再次长按即可解锁。连接到中央电源方块的导线会亮起。</string>
+    <string name="circuit_how_to_play_wrong_move">没有生命次数限制，可以任意旋转。点击锁定的方块时它会抖动。提示会将一个方块旋转到正确位置并锁定，解释原因，或纠正方向错误的已锁定方块。</string>
+    <string name="circuit_rule_1_title">连接所有导线</string>
+    <string name="circuit_rule_1_body">每根导线都必须与相邻方块上的导线相接。</string>
+    <string name="circuit_rule_2_title">不留断头</string>
+    <string name="circuit_rule_2_body">导线不能指向网格边缘或没有对应导线的方块。</string>
+    <string name="circuit_rule_3_title">不得形成闭环</string>
+    <string name="circuit_rule_3_body">导线不能形成封闭的环路。</string>
+    <string name="circuit_rule_4_title">边缘环绕</string>
+    <string name="circuit_rule_4_body">困难和专家难度的网格带有虚线边框：从一侧边缘伸出的导线会从对侧边缘接入。</string>
+    <string name="circuit_how_to_play_scoring">初始为10000分。每秒扣10分，较大网格扣分较少。每次提示扣1000分。</string>
+    <string name="circuit_tiles_lit">已点亮 %1$d / %2$d</string>
+    <string name="circuit_turns">旋转次数：%1$d</string>
+    <string name="circuit_hint_hide">隐藏提示</string>
+    <string name="circuit_hint_title_turn">此方块已调整到正确位置</string>
+    <string name="circuit_hint_title_mistake">此锁定方块的方向原先有误</string>
+    <string name="circuit_hint_body_edge_match">根据边缘和已锁定的方块，此处只有一种方向符合条件。</string>
+    <string name="circuit_hint_body_no_loop">其他符合条件的方向都会形成闭环。</string>
+    <string name="circuit_hint_body_dead_end">其他符合条件的方向都会使一组方块与电源断开。</string>
+    <string name="circuit_hint_body_what_if">其他符合条件的方向都会在几步之后导致矛盾。</string>
+    <string name="circuit_hint_body_mistake">现已旋转到正确位置，并保持锁定。</string>
+    <string name="circuit_hint_body_fallback">这是该方块在答案中的方向。</string>
+    <string name="killersudoku_title">杀手数独</string>
+    <string name="killersudoku_tagline">没有已知数字，仅靠笼格总和解题。</string>
+    <string name="killersudoku_difficulty_desc_easy">小型笼格，求和组合较少。</string>
+    <string name="killersudoku_difficulty_desc_medium">较大的笼格，初次运用45法则。</string>
+    <string name="killersudoku_difficulty_desc_hard">需要跨越多行或多列进行求和推理。</string>
+    <string name="killersudoku_difficulty_desc_expert">大型笼格，没有直接可填的数字，需要多步求和推理。</string>
+    <string name="killersudoku_quickstart_goal">在每格填入1至9，没有初始数字。</string>
+    <string name="killersudoku_quickstart_bullet_2">每个虚线笼格内的数字之和等于标注的小数字，且数字不得重复。</string>
+    <string name="killersudoku_quickstart_hook">每行、每列和每宫的数字之和都是45，利用这一点推理。</string>
+    <string name="killersudoku_how_to_play_goal">在每行、每列和每个3×3宫内各填入一次1至9，使每个虚线笼格内的数字之和等于其角落标注的数字。</string>
+    <string name="killersudoku_how_to_play_controls">点击格子选中，再点击数字填入。切换到候选数模式可记录可能的数字，或开启自动候选数模式，由系统根据笼格总和筛选并填写候选数。</string>
+    <string name="killersudoku_how_to_play_wrong_move">填满一行、一列或一宫时，若其中有错误数字，该区域会闪烁。使用提示可查看下一个可推导出的数字，或发现无法达到指定总和的笼格。</string>
+    <string name="killersudoku_rule_1_title">经典数独规则</string>
+    <string name="killersudoku_rule_1_body">同一行、列或宫内不得出现重复数字。</string>
+    <string name="killersudoku_rule_2_title">笼格总和</string>
+    <string name="killersudoku_rule_2_body">虚线笼格内的数字之和等于角落标注的小数字。</string>
+    <string name="killersudoku_rule_3_title">笼格内不得重复</string>
+    <string name="killersudoku_rule_3_body">每个笼格内的数字只能出现一次，即使笼格跨越宫的边界。</string>
+    <string name="killersudoku_technique_1_title">笼格组合</string>
+    <string name="killersudoku_technique_1_body">某些总和只有一种数字组合。例如，两格总和为3只能是1和2，两格总和为17只能是8和9。</string>
+    <string name="killersudoku_technique_2_title">45法则</string>
+    <string name="killersudoku_technique_2_body">每行、每列和每宫的数字之和都是45。将完全位于其中的笼格总和相加，伸入或伸出的格子必须补足相应差值。</string>
+    <string name="killersudoku_technique_3_title">笼格锁定单元</string>
+    <string name="killersudoku_technique_3_body">如果某笼格必含某个数字，且该数字的所有可能位置都在同一行、列或宫内，则该数字不能出现在该单元的其他位置。</string>
+    <string name="killersudoku_hint_unsupported_body">当前局面可能需要 Quiet Grid 尚未提供的更高级杀手数独技巧，或者棋盘上存在错误数字。</string>
+    <string name="killersudoku_hint_cage_conflict_body">高亮笼格内现有数字无法凑出 %1$d。请先纠正，再请求下一步提示。</string>
+    <string name="killersudoku_hint_technique_cage_last_cell">笼格最后一格</string>
+    <string name="killersudoku_hint_technique_cage_combination">笼格组合</string>
+    <string name="killersudoku_hint_technique_cage_permutation">笼格排列</string>
+    <string name="killersudoku_hint_technique_cage_house_interaction">笼格锁定单元</string>
+    <string name="killersudoku_hint_technique_innie_outie">内外格法</string>
+    <string name="killersudoku_hint_technique_rule_of_45">45法则</string>
+    <string name="killersudoku_hint_technique_rule_of_45_multi_house">跨单元45法则</string>
+    <string name="killersudoku_hint_cage_last_cell_body">总和为 %1$d 的高亮笼格只剩一个空格，因此 %2$s 必须为 %3$d。</string>
+    <string name="killersudoku_hint_cage_combination_body">在 %2$d 个格子内凑出 %1$d 只有少数数字组合。排除其他组合后，%4$s 只能填 %3$d。</string>
+    <string name="killersudoku_hint_cage_permutation_body">尝试总和为 %1$d 的高亮笼格的所有填法后，%3$s 只能填 %2$d。</string>
+    <string name="killersudoku_hint_cage_house_interaction_body">总和为 %1$d 的高亮笼格必含一个锁定在某行、列或宫内的数字。进一步推理可知 %3$s 只能填 %2$d。</string>
+    <string name="killersudoku_hint_rule_of_45_body">每行、每列和每宫的总和都是45。从 %1$s 中减去内部笼格的总和，可得伸入或伸出的格子的差值，因此 %3$s 为 %2$d。</string>
+    <string name="killersudoku_hint_rule_of_45_multi_house_body">%1$s 的总和为 %2$d。减去其中笼格的总和，可得伸入或伸出的格子的差值，因此 %4$s 为 %3$d。</string>
+    <string name="killersudoku_hint_classic_body">在高亮格子应用 %1$s 后，%3$s 只能填 %2$d。</string>
+    <plurals name="mix_card_game_count">
+        <item quantity="one">%1$d 个游戏</item>
+        <item quantity="other">%1$d 个游戏</item>
+    </plurals>
+<string name="killersudoku_how_to_play_scoring">初始分数为 10,000 分，随计时逐渐减少。每填错一行、一列或一个宫扣 500 分。难度越高，分数下降越慢。</string>
+    <string name="links_title">连线</string>
+    <string name="links_tagline">连接所有成对圆点并填满网格</string>
+    <string name="links_difficulty_desc_easy">5×5 网格，只有少量配对</string>
+    <string name="links_difficulty_desc_medium">7×7 网格，部分路线需要提前规划</string>
+    <string name="links_difficulty_desc_hard">9×9 网格，需要试探并排除路线</string>
+    <string name="links_difficulty_desc_expert">11×11 网格，需要进行长链推理</string>
+    <string name="links_quickstart_goal">用管线连接每对相同圆点，并填满所有格子。</string>
+    <string name="links_quickstart_bullet_1">从圆点拖动，画出通往另一同色圆点的管线。</string>
+    <string name="links_quickstart_bullet_2">沿管线反向拖动可缩短它，穿过其他管线则会将其截断。</string>
+    <string name="links_quickstart_bullet_3">每次切换到另一种颜色都计为一步。</string>
+    <string name="links_quickstart_hook" formatted="false">每对圆点一次连成，即可达到 100% 准确率。</string>
+    <string name="links_how_to_play_goal">用管线连接每对相同圆点。当所有配对均已连接且网格全部填满时，即可通关。</string>
+    <string name="links_how_to_play_controls">从圆点拖动以绘制管线。沿管线反向拖动可缩短它，也可按住管线任意位置重新绘制。穿过其他管线会将其截断；在同一次拖动中退回，被截断的管线便会恢复。仅点击而不拖动不会产生变化。大网格可用双指缩放和平移视图。</string>
+    <string name="links_how_to_play_wrong_move">没有生命值限制。每次开始绘制与上次不同颜色的管线计为一步，准确率为配对数除以步数。提示会修正走错的管线，或绘制下一对可推导出的连线，并计为两步。</string>
+    <string name="links_how_to_play_scoring">初始为 10,000 分。简单每秒扣 10 分，中等扣 5 分，困难扣 4 分，专家扣 3 分。每次提示扣 1,000 分，每超出配对数一步扣 200 分。</string>
+    <string name="links_rule_1_title">连接配对</string>
+    <string name="links_rule_1_body">用一条管线连接每对同色圆点。</string>
+    <string name="links_rule_2_title">禁止交叉</string>
+    <string name="links_rule_2_body">管线只能经过相邻格子，不可交叉或共用格子。</string>
+    <string name="links_rule_3_body">完成时，每个格子都必须属于一条管线。</string>
+    <string name="links_pairs_done">配对 %1$d / %2$d</string>
+    <string name="links_moves">步数 %1$d</string>
+    <string name="links_filled">已填充 %1$d%</string>
+    <string name="links_hint_content_description">绘制一对连线</string>
+    <string name="settings_seasonal_label">节日点缀</string>
+    <string name="settings_seasonal_detail">10 月 31 日的小小万圣节装饰：低调的胜利动画和南瓜提醒。</string>
+    <string name="settings_be_quiet_section">安静模式</string>
+    <string name="settings_be_quiet_label">安静模式</string>
+    <string name="settings_be_quiet_detail">解题结束后不显示额外内容</string>
+    <string name="settings_suggestions_label">建议</string>
+    <string name="settings_suggestions_detail">偶尔提供简短建议，让应用更适合你的玩法</string>
+    <string name="settings_milestones_label">里程碑</string>
+    <string name="settings_milestones_detail">获得徽章时在结算界面显示，并在统计中展示里程碑页面。</string>
+    <string name="badge_new_line">新徽章：%1$s</string>
+    <string name="milestones_title">徽章</string>
+    <string name="milestones_intro">记录你完成的谜题的小小纪念。不会过期或重置，无需着急。</string>
+    <string name="milestones_earned_total">/ %1$d</string>
+    <string name="milestones_earned_label">已获得徽章</string>
+    <string name="milestones_group_across">跨游戏</string>
+    <string name="milestones_group_journeys">旅程</string>
+    <string name="milestones_group_patience">耐心</string>
+    <string name="milestones_group_seasonal">节日</string>
+    <string name="milestones_earned_on">获得于 %1$s</string>
+    <string name="milestones_not_yet">尚未获得</string>
+    <string name="milestones_stats_row_empty">暂无徽章。徽章不会过期或重置。</string>
+    <string name="milestones_recent">最近获得</string>
+    <string name="stats_badges_title">徽章</string>
+    <string name="stats_badges_see_all">查看全部</string>
+    <string name="badge_full_tour_name">全游戏巡礼</string>
+    <string name="badge_full_tour_desc">每种游戏至少完成一次。</string>
+    <string name="badge_expert_of_many_name">多项专家</string>
+    <string name="badge_expert_of_many_desc">在 5 种不同游戏中完成专家难度谜题。</string>
+    <string name="badge_mixed_bag_name">多彩组合</string>
+    <string name="badge_mixed_bag_desc">游玩组合时，完成其中每种游戏的一个谜题。</string>
+    <string name="badge_all_journeys_name">全部旅程</string>
+    <string name="badge_all_journeys_desc">完成所有旅程的每个章节。</string>
+    <string name="badge_starry_road_name">星光之路</string>
+    <string name="badge_starry_road_desc">在所有旅程的每一站获得全部 3 颗星。</string>
+    <string name="badge_slow_and_steady_name">慢而稳</string>
+    <string name="badge_slow_and_steady_desc">完成一个耗时超过 30 分钟的谜题。</string>
+    <string name="badge_picked_back_up_name">重拾旧题</string>
+    <string name="badge_picked_back_up_desc">在开始解题之后的另一天完成该未完成谜题。</string>
+    <string name="badge_pumpkin_patch_name">南瓜园</string>
+    <string name="badge_pumpkin_patch_desc">完成一个万圣节谜题。仅限 10 月 31 日。</string>
+    <string name="badge_chapter_one_name">第一章</string>
+    <string name="badge_chapter_one_desc">完成旅程的任意章节。</string>
+    <string name="badge_journey_end_name">旅程终点</string>
+    <string name="badge_journey_end_desc">完成旅程的每个章节。</string>
+    <string name="badge_every_star_name">满天星</string>
+    <string name="badge_every_star_desc">在旅程的每一站获得全部 3 颗星。</string>
+    <string name="badge_sudoku_summit_name">登顶</string>
+    <string name="badge_sudoku_summit_desc">不使用提示完成专家难度数独。</string>
+    <string name="badge_killersudoku_cage_keeper_name">笼格守护者</string>
+    <string name="badge_killersudoku_cage_keeper_desc">不使用提示完成专家难度杀手数独。</string>
+    <string name="badge_minisudoku_small_summit_name">小小巅峰</string>
+    <string name="badge_minisudoku_small_summit_desc">不使用提示完成专家难度迷你数独。</string>
+    <string name="badge_animaldoku_top_of_the_herd_name">动物之王</string>
+    <string name="badge_animaldoku_top_of_the_herd_desc">不使用提示完成专家难度动物数独。</string>
+    <string name="badge_arrowescape_no_bumps_name">畅通无阻</string>
+    <string name="badge_arrowescape_no_bumps_desc">不犯错、不使用提示，清空专家难度棋盘。</string>
+    <string name="badge_starbattle_night_owl_name">夜猫子</string>
+    <string name="badge_starbattle_night_owl_desc">不使用提示完成专家难度星星大战。</string>
+    <string name="badge_takuzu_even_keel_name">平衡大师</string>
+    <string name="badge_takuzu_even_keel_desc">不使用提示完成专家难度二进制数独。</string>
+    <string name="badge_nonogram_full_picture_name">完整画卷</string>
+    <string name="badge_nonogram_full_picture_desc">不使用提示完成专家难度数织。</string>
+    <string name="badge_blockescape_clear_way_name">开辟通路</string>
+    <string name="badge_blockescape_clear_way_desc">不使用提示完成专家难度方块逃脱。</string>
+    <string name="badge_circuit_live_wire_name">通电高手</string>
+    <string name="badge_circuit_live_wire_desc">不使用提示完成专家难度电路连接。</string>
+    <string name="badge_links_unbroken_name">一线到底</string>
+    <string name="badge_links_unbroken_desc">不使用提示完成专家难度连线谜题。</string>
+    <string name="badge_wordswap_word_perfect_name">完美词序</string>
+    <string name="badge_wordswap_word_perfect_desc">不使用提示完成专家难度单词交换。</string>
+    <string name="badge_matchingpairs_perfect_recall_name">完美记忆</string>
+    <string name="badge_matchingpairs_perfect_recall_desc">不犯错，清空专家难度棋盘。</string>
+    <string name="badge_hashi_far_shore_name">遥远彼岸</string>
+    <string name="badge_hashi_far_shore_desc">不使用提示完成专家难度搭桥。</string>
+    <string name="badge_minesweeper_clean_sweep_name">横扫千雷</string>
+    <string name="badge_minesweeper_clean_sweep_desc">完成困难难度的雷区。</string>
+    <string name="badge_minesweeper_every_flag_name">无一漏标</string>
+    <string name="badge_minesweeper_every_flag_desc">在完成游戏前标出所有地雷。</string>
+    <string name="badge_minesweeper_wide_open_name">一览无余</string>
+    <string name="badge_minesweeper_wide_open_desc">完成专家难度的雷区。</string>
+    <string name="badge_wordsearch_hidden_word_name">隐藏单词</string>
+    <string name="badge_wordsearch_hidden_word_desc">找出额外单词。</string>
+    <string name="badge_wordsearch_every_corner_name">不留死角</string>
+    <string name="badge_wordsearch_every_corner_desc">完成专家难度的网格。</string>
+    <string name="badge_wordsearch_bright_eyes_name">火眼金睛</string>
+    <string name="badge_wordsearch_bright_eyes_desc">不使用提示，完成专家难度网格并找出额外单词。</string>
+    <string name="badge_wordguess_last_line_name">最后一行</string>
+    <string name="badge_wordguess_last_line_desc">在第六次尝试时猜中单词。</string>
+    <string name="badge_wordguess_in_three_name">三次猜中</string>
+    <string name="badge_wordguess_in_three_desc">在三次尝试内猜中单词。</string>
+    <string name="badge_wordguess_in_two_name">两次猜中</string>
+    <string name="badge_wordguess_in_two_desc">在两次尝试内猜中单词。</string>
+    <string name="badge_guessbynumbers_cracked_open_name">破解谜题</string>
+    <string name="badge_guessbynumbers_cracked_open_desc">破解专家难度的单词。</string>
+    <string name="badge_guessbynumbers_few_clues_name">寥寥线索</string>
+    <string name="badge_guessbynumbers_few_clues_desc">在四次或更少的猜测内破解单词。</string>
+    <string name="badge_guessbynumbers_three_clues_name">三条线索</string>
+    <string name="badge_guessbynumbers_three_clues_desc">在三次或更少的猜测内破解单词。</string>
+    <string name="badge_themeclear_spotless_name">一尘不染</string>
+    <string name="badge_themeclear_spotless_desc">不使用提示完成网格。</string>
+    <string name="badge_themeclear_deep_theme_name">深入主题</string>
+    <string name="badge_themeclear_deep_theme_desc">完成专家难度的网格。</string>
+    <string name="badge_themeclear_deep_and_spotless_name">完美通关</string>
+    <string name="badge_themeclear_deep_and_spotless_desc">不使用提示完成专家难度的网格。</string>
+    <string name="badge_blockfill_two_at_once_name">一举两得</string>
+    <string name="badge_blockfill_two_at_once_desc">用一个方块消除两行或列。</string>
+    <string name="badge_blockfill_three_at_once_name">一举三得</string>
+    <string name="badge_blockfill_three_at_once_desc">用一个方块消除三行或列。</string>
+    <string name="badge_blockfill_clean_board_name">清空棋盘</string>
+    <string name="badge_blockfill_clean_board_desc">让网格完全清空。</string>
+    <string name="badge_game2048_1024_name">1024</string>
+    <string name="badge_game2048_1024_desc">合成一个1024方块。</string>
+    <string name="badge_game2048_2048_desc">合成2048方块。</string>
+    <string name="badge_game2048_4096_name">4096</string>
+    <string name="badge_game2048_4096_desc">继续合成4096方块。</string>
+    <string name="badge_chimptest_twelve_name">十二</string>
+    <string name="badge_chimptest_twelve_desc">达到12个数字。</string>
+    <string name="badge_chimptest_sixteen_name">十六</string>
+    <string name="badge_chimptest_sixteen_desc">达到16个数字。</string>
+    <string name="badge_chimptest_twenty_name">二十</string>
+    <string name="badge_chimptest_twenty_desc">达到20个数字。</string>
+    <string name="badge_sequencememory_twelve_name">十二</string>
+    <string name="badge_sequencememory_twelve_desc">重复12步序列。</string>
+    <string name="badge_sequencememory_sixteen_name">十六</string>
+    <string name="badge_sequencememory_sixteen_desc">重复16步序列。</string>
+    <string name="badge_sequencememory_twenty_name">二十</string>
+    <string name="badge_sequencememory_twenty_desc">重复20步序列。</string>
+    <string name="tip_eyebrow">温馨提示</string>
+    <string name="tip_open_content_description">显示提示</string>
+    <string name="tip_be_quiet">静音提示</string>
+    <string name="tip_rotation_body_portrait">玩%1$s时，屏幕曾多次转为横屏，你又立即转了回来。要让%1$s保持竖屏吗？</string>
+    <string name="tip_rotation_body_landscape">玩%1$s时，屏幕曾多次转为竖屏，你又立即转了回来。要让%1$s保持横屏吗？</string>
+    <string name="tip_rotation_action_portrait">让%1$s保持竖屏</string>
+    <string name="tip_rotation_action_landscape">让%1$s保持横屏</string>
+    <string name="tip_rotation_done_portrait">%1$s现在将保持竖屏。你可以在%1$s的设置选项卡中更改此项。</string>
+    <string name="tip_rotation_done_landscape">%1$s现在将保持横屏。你可以在%1$s的设置选项卡中更改此项。</string>
+    <string name="tip_keep_awake_body">玩%1$s时屏幕熄灭了。要在游戏期间保持屏幕常亮吗？</string>
+    <string name="tip_keep_awake_action">保持屏幕常亮</string>
+    <string name="tip_keep_awake_done">玩%1$s时屏幕将保持常亮。你可以在%1$s的设置选项卡中更改此项。</string>
+    <string name="tip_reduce_motion_body">赶时间？减少动态效果可以跳过较长的动画。</string>
+    <string name="tip_reduce_motion_done">动画已缩短。你可以在设置中更改此项。</string>
+    <string name="tip_mix_body">你喜欢切换游戏。游戏组合会从你喜欢的游戏中选择下一道谜题，无需返回菜单即可继续。</string>
+    <string name="tip_mix_action">创建此组合</string>
+    <string name="tip_daily_body">你几乎每天都来玩。每日挑战每天提供新谜题，并记录连续挑战天数。</string>
+    <string name="tip_daily_action">打开每日挑战</string>
+    <string name="tip_sheet_title">不再提醒……</string>
+    <string name="tip_sheet_subtitle">Quiet Grid将减少打扰。</string>
+    <string name="tip_sheet_this_label">此条提示</string>
+    <string name="tip_sheet_this_detail">不再显示此提示。</string>
+    <string name="tip_sheet_all_label">所有建议</string>
+    <string name="tip_sheet_all_detail">解谜结束后不再显示提示。可在设置的静音提示中重新开启。</string>
+    <string name="tip_sheet_later_label">暂时不要</string>
+    <string name="tip_sheet_later_detail">过一段时间再提醒我。</string>
+    <string name="halloween_line_pumpkin">解得惊人地好！</string>
+    <string name="halloween_line_cat">九条命，一次完美通关。</string>
+    <string name="halloween_line_owl">每一步都充满智慧。</string>
+    <string name="halloween_line_ghost">幽灵也为你喝彩！</string>
+    <string name="halloween_line_bat">午夜前成功解谜。</string>
+    <string name="halloween_line_moon">在月光下完成解谜。</string>
+    <string name="halloween_character_pumpkin">南瓜灯</string>
+    <string name="halloween_character_cat">月亮前的黑猫</string>
+    <string name="halloween_character_owl">树枝上的猫头鹰</string>
+    <string name="halloween_character_ghost">友善的幽灵</string>
+    <string name="halloween_character_bat">小蝙蝠</string>
+    <string name="halloween_character_moon">昏昏欲睡的满月</string>
+    <string name="daily_reminder_title_halloween">万圣节谜题</string>
+    <string name="daily_reminder_text_halloween">万圣节的几道安静谜题：%1$s</string>
+    <string name="journey_title">闯关之旅</string>
+    <string name="journey_chapter">第%1$d章</string>
+    <string name="journey_stop">第%1$d关</string>
+    <string name="journey_continue">继续</string>
+    <string name="journey_skipped">已跳过</string>
+    <string name="journey_up_next">即将挑战</string>
+    <string name="journey_replay">重玩</string>
+    <string name="journey_skip">跳过</string>
+    <string name="journey_card_position">第%1$d章 · 第%2$d关</string>
+    <string name="journey_card_stars">%1$d/%2$d颗星</string>
+    <string name="journey_stop_description">第%1$d关，%2$s，%3$s，获得%4$d/3颗星</string>
+    <string name="journey_state_cleared">已通关</string>
+    <string name="journey_state_open">已开放</string>
+    <string name="journey_state_later">稍后开放</string>
+    <string name="journey_complete">所有关卡均已通过</string>
+    <string name="journey_board_cleared">棋盘已完成</string>
+    <string name="journey_goal_clear">完成棋盘</string>
+    <string name="journey_goal_clean">不使用提示且不出错</string>
+    <string name="journey_goal_time">用时少于%1$s</string>
+    <string name="journey_next_stop">下一关</string>
+    <string name="journey_replay_stars">重玩以获得3颗星</string>
+    <string name="journey_map">地图</string>
+    <string name="journey_back_to_map">返回地图</string>
+    <string name="journey_new_puzzle">新谜题</string>
+    <string name="journey_best_stars">最佳：%1$d/3颗星</string>
+    <string name="journey_star_earned">已获得星星</string>
+    <string name="journey_star_missed">未获得星星</string>
+    <string name="journey_goal_met">已达成</string>
+    <string name="journey_goal_missed">未达成</string>
+    <plurals name="journey_hints">
+        <item quantity="one">%1$d次提示</item>
+        <item quantity="other">%1$d次提示</item>
+    </plurals>
+    <plurals name="journey_mistakes">
+        <item quantity="one">%1$d次错误</item>
+        <item quantity="other">%1$d次错误</item>
+    </plurals>
+    <plurals name="journey_chapter_stop_count">
+        <item quantity="one">%1$d个关卡</item>
+        <item quantity="other">%1$d个关卡</item>
+    </plurals>
+    <string name="journey_chapter_tiers">%1$s至%2$s</string>
+    <string name="journey_chapter_complete">已完成</string>
+    <string name="journey_chapter_in_progress">进行中</string>
+    <string name="journey_chapter_open">已开放</string>
+    <string name="journey_open_note">所有章节均已开放。</string>
+    <string name="journey_chapter_description">第%1$d章，%2$s，获得%3$d/%4$d颗星</string>
+    <string name="journey_map_star_count">%1$d/%2$d</string>
+    <string name="journey_stop_target">目标%1$s</string>
+    <plurals name="journey_stop_best">
+        <item quantity="one">最佳%1$s · %2$d颗星</item>
+        <item quantity="other">最佳%1$s · %2$d颗星</item>
+    </plurals>
+    <string name="journey_stop_skipped_now">暂时跳过</string>
+    <string name="journey_goal_chip_clean">无失误</string>
+    <string name="journey_chapter_complete_title">第%1$d章已完成</string>
+    <string name="journey_chapter_mastered_title">第%1$d章全星达成</string>
+    <string name="journey_chapter_complete_label">%1$s · 闯关之旅 · 第%2$d章</string>
+    <string name="journey_chapter_all_cleared">全部%1$d关已通过</string>
+    <string name="journey_start_chapter">开始第%1$d章</string>
+    <string name="journey_replay_for_stars">重玩以获得星星</string>
+    <string name="journey_stat_stars">星星</string>
+    <string name="journey_stat_clean_boards">无失误棋盘</string>
+    <string name="journey_stat_total_time">总用时</string>
+    <string name="journey_chapter_road_description">第%1$d章，已通过%2$d/%3$d关</string>
+    <string name="journey_road_description">闯关地图，已通过%1$d/%2$d关</string>
+    <string name="journey_complete_title">旅程完成</string>
+    <plurals name="journey_stars_to_gold">
+        <item quantity="one">距离金牌还差%1$d颗星</item>
+        <item quantity="other">距离金牌还差%1$d颗星</item>
+    </plurals>
+    <string name="journey_mastered_title">已集齐所有星星</string>
+    <string name="journey_mastered_label">%1$s · 闯关之旅</string>
+    <string name="journey_mastered_all_stops">全部%1$d关均获得三颗星</string>
+    <string name="journey_view_map">查看地图</string>
+    <string name="journey_mastered_badge">已集齐所有星星</string>
+    <string name="blockescape_title">方块逃脱</string>
+    <string name="blockescape_tagline">移开其他方块，让珊瑚色方块逃脱</string>
+    <string name="blockescape_difficulty_desc_easy">4至8步可解，每个方块只需移动一次</string>
+    <string name="blockescape_difficulty_desc_medium">需要8至13步，部分方块需来回移动</string>
+    <string name="blockescape_difficulty_desc_hard">需要18至26步，并需要一些回退操作</string>
+    <string name="blockescape_difficulty_desc_expert">需要30步或更多，需依次移开多个方块</string>
+    <string name="blockescape_quickstart_goal">移开挡路的方块，让珊瑚色方块从出口滑出。</string>
+    <string name="blockescape_quickstart_bullet_1">拖动方块使其滑动。横向方块左右移动，纵向方块上下移动。</string>
+    <string name="blockescape_quickstart_bullet_2">方块不能跳跃、旋转或穿过彼此。</string>
+    <string name="blockescape_quickstart_bullet_3">无论滑动多远，每次滑动都计为一步。</string>
+    <string name="blockescape_quickstart_hook">逆向思考：什么挡住了出口？又是什么挡住了它？</string>
+    <string name="blockescape_how_to_play_goal">让珊瑚色方块从网格右侧的出口滑出。到达出口即完成谜题。</string>
+    <string name="blockescape_how_to_play_controls">沿方块的长度方向拖动。方块会在网格边缘或其他方块处停止，松手时自动对齐最近的格子。撤销可取消上一次滑动。</string>
+    <string name="blockescape_how_to_play_wrong_move">没有生命次数限制。每次滑动计为一步，信息栏显示谜题的最少解题步数。提示会指出应移动哪个方块及移动方向。</string>
+    <string name="blockescape_how_to_play_scoring">初始分数为10000分。简单、普通、困难和专家难度每秒分别扣10、5、4和3分。每次提示扣1000分，每超出最少步数一步扣100分。</string>
+    <string name="blockescape_rule_1_title">沿长度方向滑动</string>
+    <string name="blockescape_rule_1_body">横向方块只能左右移动，纵向方块只能上下移动。</string>
+    <string name="blockescape_rule_2_title">不可穿越</string>
+    <string name="blockescape_rule_2_body">方块不能跳跃、旋转、穿过其他方块或滑出网格。</string>
+    <string name="blockescape_rule_3_title">解救珊瑚色方块</string>
+    <string name="blockescape_rule_3_body">清出一条通道，让珊瑚色方块滑向右侧出口。</string>
+    <string name="blockescape_moves">步数 %1$d</string>
+    <string name="blockescape_fewest">最少步数 %1$d</string>
+    <string name="blockescape_hint_content_description">显示下一步</string>
+    <string name="wordswap_title">单词交换</string>
+    <string name="wordswap_tagline">交换字母方块，让每条有效连线组成单词</string>
+    <string name="wordswap_difficulty_desc_easy">小型网格，使用常见单词，部分字母已就位</string>
+    <string name="wordswap_difficulty_desc_medium">5×5网格，交换10至15次可解</string>
+    <string name="wordswap_difficulty_desc_hard">5×5和6×6网格，交换16至20次可解</string>
+    <string name="wordswap_difficulty_desc_expert">6×6网格，需要交换21次或更多</string>
+    <string name="wordswap_quickstart_goal">交换字母方块，将列表中的每个单词放到网格中的正确位置。</string>
+    <string name="wordswap_quickstart_bullet_1">点击一个方块，再点击另一个方块即可交换。</string>
+    <string name="wordswap_quickstart_bullet_2">横向或纵向每条由三个或更多方块组成的连续线都是列表中的一个单词。部分网格还包含对角线单词。</string>
+    <string name="wordswap_quickstart_bullet_3">正确拼出的单词会高亮显示。尽量以最少交换次数完成谜题。</string>
+    <string name="wordswap_quickstart_hook">从单词交叉处入手：同一个字母必须同时符合两个单词。</string>
+    <string name="wordswap_how_to_play_goal">将列表中的每个单词放到网格中的正确位置。所有单词均正确拼出即完成谜题。</string>
+    <string name="wordswap_how_to_play_controls">点击一个方块选中，再点击任意其他方块进行交换。再次点击同一方块可取消选中。撤销可取消上次交换，重新开始可将所有方块恢复原位。</string>
+    <string name="wordswap_how_to_play_wrong_move">没有生命次数限制。每次交换都会计数，信息栏显示最少交换次数。提示会指出某条连线应填入哪个单词及其原因。</string>
+    <string name="wordswap_how_to_play_scoring">初始分数为10000分。简单、普通、困难和专家难度每秒分别扣10、5、4和3分。每次提示扣1000分，每超出最少交换次数一次扣100分。</string>
+    <string name="wordswap_rule_1_title">交换任意两个方块</string>
+    <string name="wordswap_rule_1_body">两个方块无需相邻。网格中的空隙保持为空。</string>
+    <string name="wordswap_rule_2_title">每条有效连线组成一个单词</string>
+    <string name="wordswap_rule_2_body">横向或纵向每条由三个或更多方块组成的连续线都拼出列表中的一个单词。更短的连线不计入。对角线列表中的单词位于网格的某条对角线上，找出其位置也是谜题的一部分。</string>
+    <string name="wordswap_rule_3_title">正确单词会高亮</string>
+    <string name="wordswap_rule_3_body">完全就位的单词会变色，并在列表中被划去。</string>
+    <string name="support_info_licenses_body_3">猜单词和单词交换的词表来自 Hunspell 拼写词典：LibreOffice 的 en_US 词典（LGPL/BSD）、RLA-ES 的 es_ES 词典（LGPL）、Dicollecte 法语词典（MPL 2.0）、OpenTaal 荷兰语词典（BSD/CC BY 3.0）、Björn Jacke 和 Franz Michael Baumann 的 de_DE_frami 词典（GPL）、Gianluca Turconi 和 Davide Prina 的 it_IT 词典（GPL）、SJP.PL 波兰语词典（GPL/LGPL/MPL/Apache 2.0/CC BY-SA）、Raimundo Moura 的 VERO pt_BR 词典（LGPL/MPL）以及米尼奥大学信息学系的 pt_PT 词典（GPL/LGPL/MPL）。单词还依据 FrequencyWords 项目（GitHub 上的 hermitdave/FrequencyWords）的词频数据排序，该数据采用 CC BY-SA 3.0 许可证。</string>
+    <string name="wordswap_swaps">交换次数 %1$d</string>
+    <string name="wordswap_fewest">最少次数 %1$d</string>
+    <string name="wordswap_across">横向</string>
+    <string name="wordswap_down">纵向</string>
+    <string name="wordswap_diagonal">对角线</string>
+    <string name="wordswap_words_title">单词</string>
+    <string name="wordswap_restart">重新开始</string>
+    <string name="wordswap_hint_show">显示提示</string>
+    <string name="wordswap_hint_hide">隐藏提示</string>
+    <string name="wordswap_hint_place_title">在此处放置 %1$s</string>
+    <string name="wordswap_hint_length_single">这是该方向唯一剩余的 %1$d 字母单词。</string>
+    <string name="wordswap_hint_crossing_single">这是唯一符合已有字母的单词。</string>
+    <string name="wordswap_hint_only_slot">这是唯一能放入该单词的行。</string>
+    <string name="wordswap_hint_cross_check">比较交叉行后，可以排除其他所有选项。</string>
+    <string name="wordswap_hint_swap_title">交换这两个方块</string>
+    <string name="wordswap_hint_swap_body">这是最短解法中的一步。</string>
+    <string name="matchingpairs_title">记忆配对</string>
+    <string name="matchingpairs_tagline">每次翻开两张牌，找出所有配对。</string>
+    <string name="matchingpairs_difficulty_desc_easy">混合主题的图片卡牌，8 或 10 对。</string>
+    <string name="matchingpairs_difficulty_desc_medium">同一主题的图片卡牌，10 或 12 对。</string>
+    <string name="matchingpairs_difficulty_desc_hard">图案卡牌，每张都有一张极为相似的卡牌，12 或 15 对。</string>
+    <string name="matchingpairs_difficulty_desc_expert">单色圆点图案，仅相差一个圆点，15 或 18 对。</string>
+    <string name="matchingpairs_quickstart_goal">每次翻开两张牌，找出所有配对。</string>
+    <string name="matchingpairs_quickstart_bullet_1">图案相同的两张牌会保持翻开。</string>
+    <string name="matchingpairs_quickstart_bullet_2">不匹配的卡牌会重新盖上。</string>
+    <string name="matchingpairs_quickstart_bullet_3">错过之前已经见过的配对算作一次失误。</string>
+    <string name="matchingpairs_quickstart_hook">失误越少、完成越快，得分越高。</string>
+    <string name="matchingpairs_rule_1_title">翻开两张牌</string>
+    <string name="matchingpairs_rule_1_body">点击一张牌将其翻开，再点击第二张牌。</string>
+    <string name="matchingpairs_rule_2_title">相同图案保持翻开</string>
+    <string name="matchingpairs_rule_2_body">两张牌图案相同时保持翻开，否则重新盖上。</string>
+    <string name="matchingpairs_rule_3_title">记住见过的图案</string>
+    <string name="matchingpairs_rule_3_body">只有此前见过第一张牌的配对牌时，配对失败才算失误。首次查看不算失误。</string>
+    <string name="matchingpairs_how_to_play_goal">找出所有图案相同的卡牌配对。</string>
+    <string name="matchingpairs_how_to_play_controls">点击一张牌将其翻开，再点击第二张牌。如果匹配，两张牌保持翻开；否则稍后盖上，或在你点击下一张牌时立即盖上。</string>
+    <string name="matchingpairs_how_to_play_wrong_move">游戏不会失败。只有此前见过第一张牌的配对牌时，配对失败才算失误。失误会降低得分和准确率。</string>
+    <string name="matchingpairs_tip_1_title">先回想已知信息</string>
+    <string name="matchingpairs_tip_1_body">翻开一张牌后，先回想是否见过它的配对牌，再选择下一张。</string>
+    <string name="matchingpairs_tip_2_title">观察整张卡牌</string>
+    <string name="matchingpairs_tip_2_body">困难和专家难度下，相似卡牌可能仅相差一个圆点或形状。点击前请仔细比较整张牌。</string>
+    <string name="matchingpairs_how_to_play_scoring">初始得分为 10,000 分，耗时和失误都会扣分。</string>
+    <string name="matchingpairs_pairs_found">配对 %1$d / %2$d</string>
+    <string name="matchingpairs_mistakes">失误 %1$d</string>
+    <string name="matchingpairs_card_face_down">第 %1$d 张牌，背面朝上</string>
+    <string name="matchingpairs_card_face_up">第 %1$d 张牌，正面朝上</string>
+    <string name="matchingpairs_card_matched">第 %1$d 张牌，已配对</string>
+    <string name="cryptarithm_title">字母算式</string>
+    <string name="cryptarithm_tagline">破解字母组成的算式</string>
+    <string name="cryptarithm_difficulty_desc_easy">可逐列推算的简短字母算式</string>
+    <string name="cryptarithm_difficulty_desc_medium">较长的字母算式，需要考虑进位或简单分类讨论</string>
+    <string name="cryptarithm_difficulty_desc_hard">更复杂的算式，需要检验若干假设</string>
+    <string name="cryptarithm_difficulty_desc_expert">长字母算式、连续进位及深入假设推理</string>
+    <string name="cryptarithm_letters_filled">已填写 %1$d / %2$d 个字母</string>
+    <string name="cryptarithm_many_answers">存在多个有效答案</string>
+    <string name="cryptarithm_notice_not_true">算式尚不成立</string>
+    <string name="cryptarithm_notice_not_true_body">请重新检查每一列，或使用提示。</string>
+    <string name="cryptarithm_quickstart_goal">将每个字母替换为数字，使算式成立。</string>
+    <string name="cryptarithm_quickstart_bullet_1">点击一个字母，再点击数字键盘上的数字。</string>
+    <string name="cryptarithm_quickstart_bullet_2">每个字母代表一个数字，所有相同字母的数字一致。</string>
+    <string name="cryptarithm_quickstart_bullet_3">任何多位数都不能以 0 开头。</string>
+    <string name="cryptarithm_quickstart_hook">从最左列开始：位数增加一位的加法结果以 1 开头。</string>
+    <string name="cryptarithm_quickstep_1_title">首位为 1</string>
+    <string name="cryptarithm_quickstep_1_body">两个一位数相加得到的两位数以 1 开头，因此 D 为 1。</string>
+    <string name="cryptarithm_quickstep_2_title">推算剩余数字</string>
+    <string name="cryptarithm_quickstep_2_body">7 + 7 = 14，因此 F 为 4。所有算式均成立，解题完成。</string>
+    <string name="cryptarithm_challenger_result_hearts_exhausted_body">三次算式错误结束了本次挑战。</string>
+    <string name="cryptarithm_notes">笔记</string>
+    <string name="cryptarithm_hint_broken_title">此算式无法成立</string>
+    <string name="cryptarithm_hint_broken_body">使用你填写的数字无法使此等式成立。</string>
+    <string name="cryptarithm_hint_dead_end_title">推理陷入矛盾</string>
+    <string name="cryptarithm_hint_dead_end_body">你填写的数字不可能全部正确。试着修改 %1$s。</string>
+    <string name="cryptarithm_hint_free_choice_body">%1$s 的任意剩余候选数字均可成立。试试 %2$d。</string>
+    <string name="cryptarithm_hint_fixed_body">在 %1$s 中，%2$s 为 %3$d。</string>
+    <string name="cryptarithm_hint_fixed_plain_body">%1$s 为 %2$d。</string>
+    <string name="cryptarithm_hint_removed_body">在 %1$s 中，%2$s 不可能为 %3$s。</string>
+    <string name="cryptarithm_hint_removed_plain_body">%1$s 不可能为 %2$s。</string>
+    <string name="cryptarithm_hint_derived_body">在 %1$s 中，利用此技巧可得 %2$s。</string>
+    <string name="cryptarithm_hint_what_if_body">假设 %1$s 为 %2$d，则可推出 %3$s，且 %4$s 无法成立，因此 %1$s 不为 %2$d。</string>
+    <string name="cryptarithm_hint_what_if_direct_body">假设 %1$s 为 %2$d，则 %3$s 无法成立，因此 %1$s 不为 %2$d。</string>
+    <string name="cryptarithm_hint_what_if_stuck_body">假设 %1$s 为 %2$d，则某个字母将没有可用数字，因此 %1$s 不为 %2$d。</string>
+    <string name="cryptarithm_technique_only_digit_left">唯一剩余数字</string>
+    <string name="cryptarithm_technique_only_letter_left">唯一剩余字母</string>
+    <string name="cryptarithm_technique_work_it_out">直接推算</string>
+    <string name="cryptarithm_technique_column_work_out">逐列推算</string>
+    <string name="cryptarithm_technique_column_check">逐列检查</string>
+    <string name="cryptarithm_technique_leading_one">首位为 1</string>
+    <string name="cryptarithm_technique_reversal">逆序数技巧</string>
+    <string name="cryptarithm_technique_zero_and_one">零与一</string>
+    <string name="cryptarithm_technique_squares">平方数</string>
+    <string name="cryptarithm_technique_units_digit">个位数字</string>
+    <string name="cryptarithm_technique_odd_and_even">奇偶性</string>
+    <string name="cryptarithm_technique_letter_pair">字母对</string>
+    <string name="cryptarithm_technique_carry_cases">进位分类讨论</string>
+    <string name="cryptarithm_technique_size_check">大小判断</string>
+    <string name="cryptarithm_technique_case_check">简单分类讨论</string>
+    <string name="cryptarithm_technique_same_digit_numbers">重复数字组成的数</string>
+    <string name="cryptarithm_technique_divisibility">整除性</string>
+    <string name="cryptarithm_technique_casting_out_nines">弃九法</string>
+    <string name="cryptarithm_technique_carry_chain">连续进位</string>
+    <string name="cryptarithm_technique_power_digits">幂的数字特征</string>
+    <string name="cryptarithm_technique_free_choice">自由选择</string>
+    <string name="cryptarithm_how_to_play_goal">每个字母代表一个数字。找出使字母算式成立的数字，不同字母必须对应不同数字。</string>
+    <string name="cryptarithm_how_to_play_controls">点击棋盘或表格中的字母进行选择，再点击数字键盘上的数字。该数字会显示在此字母出现的所有位置。如果另一个字母已使用该数字，数字将转移至新选中的字母。使用笔记记录候选数字；清除可清空选中字母，撤销可取消上一次修改。</string>
+    <string name="cryptarithm_how_to_play_wrong_move">没有生命值限制。开启“实时检查算式”后，填写完成但不成立的算式会抖动，并计为一次失误。关闭后不会实时检查；当所有字母均已填写但算式不成立时，会显示提示信息。使用提示可查看下一步逻辑推理，不会自动填入数字。</string>
+    <string name="cryptarithm_rule_one_digit_title">一个字母对应一个数字</string>
+    <string name="cryptarithm_rule_one_digit_body">每个字母代表一个数字，两个不同字母不能共用同一数字。</string>
+    <string name="cryptarithm_rule_same_letter_title">相同字母对应相同数字</string>
+    <string name="cryptarithm_rule_same_letter_body">同一字母在所有出现位置都代表相同数字。</string>
+    <string name="cryptarithm_rule_no_leading_zero_title">多位数不能以 0 开头</string>
+    <string name="cryptarithm_rule_no_leading_zero_body">由两个或更多字母组成的数不能以 0 开头。</string>
+    <string name="cryptarithm_rule_order_title">运算顺序</string>
+    <string name="cryptarithm_rule_order_body">先计算括号，再计算 × 和 ÷，最后计算 + 和 −。竖式中的数字按列进行加减运算。</string>
+    <string name="cryptarithm_how_to_play_tricks_title">常用技巧</string>
+    <string name="cryptarithm_trick_leading_one_title">首位为 1</string>
+    <string name="cryptarithm_trick_leading_one_body">两个数相加，若结果比两个加数都多一位，则结果首位为 1。</string>
+    <string name="cryptarithm_trick_reversal_title">逆序数</string>
+    <string name="cryptarithm_trick_reversal_body">CD + DC 恒等于 11 × (C + D)，CD − DC 恒等于 9 × (C − D)。</string>
+    <string name="cryptarithm_trick_zero_one_title">零与一</string>
+    <string name="cryptarithm_trick_zero_one_body">C + D = C 表示 D 为 0。C × D = D 表示 C 为 1，或 D 为 0。</string>
+    <string name="cryptarithm_trick_units_title">个位数字</string>
+    <string name="cryptarithm_trick_units_body">和或积的个位数字仅取决于参与运算的数字的个位。</string>
+    <string name="cryptarithm_how_to_play_scoring">初始得分为 10,000 分。简单难度每秒扣 10 分，中等扣 5 分，困难扣 4 分，专家扣 3 分。每次提示和失误均扣 1,000 分。</string>
+    <string name="settings_language_chinese_detail">以简体中文显示应用。</string>
+</resources>

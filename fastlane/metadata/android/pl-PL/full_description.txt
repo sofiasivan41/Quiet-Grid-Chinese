@@ -1,0 +1,58 @@
+<p>Quiet Grid to spokojna kolekcja łamigłówek logicznych i gier słownych: Sudoku, Nonogram, Takuzu, Saper, Bitwa gwiazd, Wykreślanka, 2048 i więcej. Bez reklam, bez konta, bez internetu. Wszystko zostaje na Twoim urządzeniu.</p>
+
+<p><b>NOWA ŁAMIGŁÓWKA CODZIENNIE</b><br>
+Wybierz, które gry mają codziennie dawać Ci nową łamigłówkę, na każdym poziomie trudności. Udostępnij wynik i włącz opcjonalne przypomnienie.</p>
+
+<p><b>PODRÓŻ</b><br>
+Przemierzaj rozdziały coraz trudniejszych łamigłówek i zdobywaj do trzech gwiazdek na każdym przystanku. W 14 grach.</p>
+
+<p><b>UCZCIWE ŁAMIGŁÓWKI</b></p>
+<ul>
+<li>Cztery poziomy: Łatwy, Średni, Trudny i Ekspert, oceniane według logiki, jakiej wymaga łamigłówka, a nie liczby pustych pól.</li>
+<li>Brak pomysłu? Podpowiedź pokaże Ci następny krok.</li>
+<li>Tryb Pretendent: rozwiąż jak najwięcej łamigłówek, zanim skończy się czas.</li>
+<li>Twórz Miksy ulubionych gier i poziomów trudności i graj w nie jedna po drugiej.</li>
+<li>Śledź zwycięstwa, serie i wyniki dla każdej gry i poziomu, z pełną historią.</li>
+</ul>
+
+<p><b>ŁAMIGŁÓWKI LOGICZNE</b></p>
+<ul>
+<li><b>Sudoku</b> — Każda cyfra 1–9 raz w wierszu, kolumnie i bloku 3×3.</li>
+<li><b>Killer Sudoku</b> — Bez cyfr startowych: sumy w przerywanych klatkach podpowiadają, co gdzie wpisać.</li>
+<li><b>Mini Sudoku</b> — Szybkie sudoku 4×4 i 6×6 na krótką przerwę.</li>
+<li><b>Takuzu (Binairo)</b> — Wypełnij siatkę zerami i jedynkami, bez trzech z rzędu i identycznych wierszy.</li>
+<li><b>Nonogram (Hanjie)</b> — Odkryj ukryty obrazek dzięki wskazówkom liczbowym.</li>
+<li><b>Saper</b> — Odkryj bezpieczne pola, nie trafiając na minę. Bez zgadywania, z trybem bez końca.</li>
+<li><b>Saper heksagonalny</b> — Saper na sześciokątnych polach.</li>
+<li><b>Bitwa gwiazd</b> — Rozmieść gwiazdy w każdym wierszu, kolumnie i obszarze tak, aby żadne dwie się nie stykały.</li>
+<li><b>Zwierzęce Doku</b> — Jedno zwierzę w każdym wierszu, kolumnie i kolorowym obszarze, bez stykania się, nawet po przekątnej.</li>
+<li><b>Połączenia</b> — Połącz każdą parę kropek i wypełnij siatkę.</li>
+<li><b>Obwód</b> — Obracaj kafelki, aż każdy przewód będzie pod napięciem.</li>
+<li><b>Hashi</b> — Połącz wyspy w jedną sieć.</li>
+</ul>
+
+<p><b>GRY SŁOWNE</b></p>
+<ul>
+<li><b>Wykreślanka</b> — Znajdź ukryte słowa w tematycznych siatkach.</li>
+<li><b>Zgadnij słowo</b> — Odgadnij ukryte słowo w sześciu próbach.</li>
+<li><b>Zgadnij po liczbach</b> — Odgadnij słowo w dziesięciu próbach; dwie liczby pokazują, jak blisko jesteś.</li>
+<li><b>Wyczyść temat</b> — Układaj słowa z jednego tematu, aż wykorzystasz wszystkie litery.</li>
+<li><b>Zamiana słów</b> — Zamieniaj kafelki z literami, aż każda linia utworzy słowo.</li>
+</ul>
+
+<p><b>PAMIĘĆ, LICZBY I KLOCKI</b></p>
+<ul>
+<li><b>Test szympansa</b> — Stukaj liczby po kolei, zanim znikną.</li>
+<li><b>Pamięć sekwencji</b> — Patrz, jak pola się podświetlają, i powtórz coraz dłuższą sekwencję.</li>
+<li><b>2048</b> — Przesuwaj i łącz kafelki, aż osiągniesz 2048.</li>
+<li><b>Układanka z klocków</b> — Przeciągaj klocki na planszę i oczyszczaj pełne wiersze i kolumny. Z trybem bez końca.</li>
+<li><b>Ucieczka strzałek</b> — Stuknij strzałkę, aby zsunąć ją z planszy. Wyjdzie tylko, gdy nic nie blokuje jej drogi.</li>
+<li><b>Ucieczka klocków</b> — Przesuń klocki na bok i uwolnij koralowy klocek.</li>
+<li><b>Znajdź pary</b> — Odkrywaj po dwie karty i znajdź wszystkie pary.</li>
+</ul>
+
+<p><b>PO SWOJEMU</b><br>
+Siedem motywów kolorystycznych, w tym Ołówek w szarościach jak papier, przyjazny dla osób z daltonizmem. Ulubione gry, ustawienia dla każdej gry i widżet na ekranie głównym. Graj w 8 językach, z osobnym językiem gier słownych.</p>
+
+<p><b>SPOKOJNIE, PRYWATNIE I OPEN SOURCE</b><br>
+Stworzone z myślą o spokojnej grze: presja czasu pojawia się tylko, gdy samodzielnie włączysz tryb Pretendent. Bez reklam, bez śledzenia, bez konta i bez uprawnienia do internetu. Jedyne uprawnienie: powiadomienia, do opcjonalnych przypomnień. Open source na licencji GPLv3.</p>

@@ -1,0 +1,58 @@
+<p>Quiet Grid is een rustige verzameling logicapuzzels en woordspellen: Sudoku, Nonogram, Takuzu, Mijnenveger, Star Battle, Woordzoeker, 2048 en meer. Geen advertenties, geen account, geen internet. Alles blijft op je apparaat.</p>
+
+<p><b>ELKE DAG EEN NIEUWE PUZZEL</b><br>
+Kies welke spellen je elke dag een nieuwe puzzel geven, in elke moeilijkheidsgraad. Deel je resultaat en krijg een optionele herinnering.</p>
+
+<p><b>REIS</b><br>
+Reis door hoofdstukken met puzzels die langzaam moeilijker worden, en verdien tot drie sterren per halte. In 14 spellen.</p>
+
+<p><b>EERLIJKE PUZZELS</b></p>
+<ul>
+<li>Vier niveaus, van Makkelijk tot Expert, ingedeeld op de logica die een puzzel vraagt, niet op het aantal lege vakjes.</li>
+<li>Vast? Een hint laat je de volgende stap zien.</li>
+<li>Challenger-modus: los zoveel mogelijk puzzels op voordat de tijd om is.</li>
+<li>Stel Mixen samen van je favoriete spellen en moeilijkheidsgraden en speel ze achter elkaar.</li>
+<li>Houd overwinningen, streaks en scores bij voor elk spel en elke moeilijkheidsgraad, met een volledige geschiedenis.</li>
+</ul>
+
+<p><b>LOGICAPUZZELS</b></p>
+<ul>
+<li><b>Sudoku</b> — Elk cijfer 1–9 één keer per rij, kolom en 3×3-blok.</li>
+<li><b>Killer Sudoku</b> — Geen startcijfers: de sommen in de gestippelde kooien vertellen wat waar hoort.</li>
+<li><b>Mini Sudoku</b> — Snelle 4×4- en 6×6-sudoku's voor een korte pauze.</li>
+<li><b>Takuzu (Binairo)</b> — Vul het raster met nullen en enen. Evenveel van elk, nooit drie op een rij, geen gelijke rijen.</li>
+<li><b>Nonogram (Hanjie)</b> — Onthul een verborgen afbeelding met de cijferhints bij elke rij en kolom.</li>
+<li><b>Mijnenveger</b> — Open elk veilig vakje zonder een mijn te raken. Nooit gokken, en een eindeloze modus.</li>
+<li><b>Hex-Mijnenveger</b> — Mijnenveger op zeshoekige vakjes.</li>
+<li><b>Star Battle</b> — Plaats sterren in elke rij, kolom en regio, zonder dat twee sterren elkaar raken.</li>
+<li><b>Animal Doku</b> — Eén dier per rij, kolom en gekleurde regio, nooit naast elkaar, ook niet diagonaal.</li>
+<li><b>Verbinden</b> — Verbind elk paar stippen en vul het raster.</li>
+<li><b>Stroomkring</b> — Draai de tegels tot elke draad onder stroom staat.</li>
+<li><b>Hashi</b> — Verbind de eilanden tot één netwerk.</li>
+</ul>
+
+<p><b>WOORDSPELLEN</b></p>
+<ul>
+<li><b>Woordzoeker</b> — Vind verborgen woorden in rasters met een thema.</li>
+<li><b>Woord Raden</b> — Raad het verborgen woord in zes pogingen.</li>
+<li><b>Cijfers Raden</b> — Raad het woord in tien pogingen; twee getallen laten zien hoe dichtbij je bent.</li>
+<li><b>Thema Wissen</b> — Vorm woorden uit één thema tot elke letter is gebruikt.</li>
+<li><b>Woordwissel</b> — Wissel lettertegels tot elke regel een woord vormt.</li>
+</ul>
+
+<p><b>GEHEUGEN, GETALLEN EN BLOKKEN</b></p>
+<ul>
+<li><b>Chimp Test</b> — Tik de cijfers op volgorde aan voordat ze verdwijnen.</li>
+<li><b>Reeks Onthouden</b> — Kijk hoe de vakjes oplichten en tik de groeiende reeks na.</li>
+<li><b>2048</b> — Schuif en voeg tegels samen tot je 2048 bereikt.</li>
+<li><b>Block Fill</b> — Sleep stukken op het bord en maak volle rijen en kolommen leeg. Met eindeloze modus.</li>
+<li><b>Pijlenvlucht</b> — Tik een pijl aan. Hij komt alleen vrij als niets in de weg zit.</li>
+<li><b>Blokkenvlucht</b> — Schuif de blokken opzij en bevrijd het koraalrode blok.</li>
+<li><b>Paren zoeken</b> — Draai steeds twee kaarten om en vind elk paar.</li>
+</ul>
+
+<p><b>HELEMAAL VAN JOU</b><br>
+Zeven kleurthema's, waaronder Potlood in grijstinten als op papier, prettig bij kleurenblindheid. Favoriete spellen, instellingen per spel en een widget op je startscherm. Speel in 8 talen, met een eigen taal voor woordpuzzels.</p>
+
+<p><b>RUSTIG, PRIVÉ EN OPEN SOURCE</b><br>
+Gemaakt voor rustige puzzeltijd: tijdsdruk is er alleen als je zelf de Challenger-modus start. Geen advertenties, geen tracking, geen account en geen internettoestemming. Enige toestemming: meldingen, voor optionele herinneringen. Open source onder GPLv3.</p>
