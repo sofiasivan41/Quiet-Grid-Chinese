@@ -1,3 +1,37 @@
+# Quiet Grid 简体中文版 | Simplified Chinese Edition
+
+> **非官方汉化项目 / Unofficial localization**
+>
+> 基于 [lendl/quiet-grid](https://github.com/lendl/quiet-grid)。感谢原作者及所有开源贡献者。本项目与原作者无官方隶属关系。
+
+## 中文版说明
+
+- 基础应用版本：1.18.0；当前汉化面向 Android。
+- 主要修改：简体中文界面、游戏说明及语言适配；独立应用包名 `com.quietgrid.chinese`；APK 自动构建流程。
+- 目标是保留原版玩法，而非重新开发游戏。英文单词类谜题不保证已转换为中文词库。
+- 已在 Redmi K70（Android 15）安装并打开中文界面；尚未完成全部游戏测试。
+- 文档更新日期：2026-12-21。
+
+## 下载与安装
+
+前往 [Actions](https://github.com/sofiasivan41/Quiet-Grid-Chinese/actions/workflows/chinese-apk.yml)，选择成功的 Build Chinese APK 任务，下载 Artifacts 中的 Quiet-Grid-Chinese-APK，解压后安装 APK。下载可能需要登录 GitHub，构建产物有保留期限。
+
+目前提供 Debug 构建，尚未建立固定发布签名；后续版本可能无法直接覆盖安装。原版与中文版使用不同包名，游戏记录不会自动迁移。
+
+## 反馈与许可
+
+欢迎通过 [Issues](https://github.com/sofiasivan41/Quiet-Grid-Chinese/issues) 反馈翻译问题。项目沿用 [GPL-3.0](LICENSE)，保留原项目版权与许可声明。原版功能问题可参考上游项目。
+
+## English notice
+
+This is an unofficial Android Simplified Chinese localization of Quiet Grid by [lendl](https://github.com/lendl/quiet-grid). Changes focus on localization, a separate Android application ID and an APK build workflow. It is not endorsed by the upstream developer. The project remains licensed under GPL-3.0. Full gameplay and translation coverage have not yet been verified.
+
+---
+
+## 原版项目介绍 / Upstream project information
+
+以下保留原项目 README 作为参考。下方商店链接、版本徽章、截图和签名指纹均属于**原版**，不是本汉化 APK 的下载入口或签名。
+
 <p align="center"><img src="assets/banner.png" alt="Quiet Grid" width="100%"></p>
 
 <p align="center"><b>Calm logic and word puzzles for Android, iPhone and iPad. No ads, no account, no internet.</b></p>
